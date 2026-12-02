@@ -1,14 +1,176 @@
-import { createClient } from "@retconned/kick-js";
+import { Centrifuge } from "centrifuge";
+
+// Kick realtime protokolü (Centrifugo tabanlı):
+// 1. kick.com/api/v2/channels/{slug}  → kanal + chatroom bilgisi
+// 2. web.kick.com/api/v1/realtime/auth/connection → JWT
+// 3. web.kick.com/api/v1/realtime/channels/{id}/chat/connection → WS URL
+// 4. WS'e bağlan, chatrooms.{chatroomId}.v2 kanalına abone ol
+
+const BROWSER_UA =
+  "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36";
+
+const CHAT_MESSAGE_EVENT = "App\\Events\\ChatMessageEvent";
+
+/**
+ * Kanal bilgisini çeker (id, chatroom.id, followers_count, livestream).
+ * @param {string} username
+ */
+export async function fetchChannelInfo(username) {
+  const res = await fetch(`https://kick.com/api/v2/channels/${encodeURIComponent(username)}`, {
+    headers: { accept: "application/json" },
+  });
+  if (!res.ok) {
+    throw new Error(`Kanal bilgisi alınamadı (${username}): HTTP ${res.status}`);
+  }
+  return res.json();
+}
+
+/**
+ * Realtime bağlantısı için JWT token alır.
+ * @param {string} clientId
+ * @returns {Promise<string>}
+ */
+export async function fetchConnectionToken(clientId) {
+  const res = await fetch("https://web.kick.com/api/v1/realtime/auth/connection", {
+    method: "POST",
+    headers: {
+      accept: "application/json",
+      "content-type": "application/json",
+      "user-agent": BROWSER_UA,
+      origin: "https://kick.com",
+      referer: "https://kick.com/",
+      "x-app-platform": "web",
+    },
+    body: JSON.stringify({ client_id: clientId }),
+  });
+  if (!res.ok) {
+    throw new Error(`Realtime token alınamadı: HTTP ${res.status}`);
+  }
+  const json = await res.json();
+  const token = json?.data?.token;
+  if (!token) {
+    throw new Error("Realtime token yanıtı boş");
+  }
+  return token;
+}
+
+/**
+ * Kanal için realtime WebSocket URL'sini alır.
+ * @param {number} channelId
+ * @param {string} clientId
+ * @returns {Promise<string>}
+ */
+export async function fetchChatConnection(channelId, clientId) {
+  const res = await fetch(`https://web.kick.com/api/v1/realtime/channels/${channelId}/chat/connection`, {
+    method: "POST",
+    headers: {
+      accept: "application/json",
+      "content-type": "application/json",
+      "user-agent": BROWSER_UA,
+      origin: "https://kick.com",
+      referer: "https://kick.com/",
+      "x-app-platform": "web",
+    },
+    body: JSON.stringify({
+      client: { id: clientId, type: "web" },
+      capabilities: { accepted_providers: [{ provider: "pusher" }, { provider: "centrifugo" }] },
+    }),
+  });
+  if (!res.ok) {
+    throw new Error(`Chat connection alınamadı (channel ${channelId}): HTTP ${res.status}`);
+  }
+  const json = await res.json();
+  const url = json?.data?.connections?.[0]?.credentials?.url;
+  if (!url) {
+    throw new Error("Chat connection yanıtında WS URL yok");
+  }
+  return url;
+}
+
+/**
+ * Tek bir streamer kanalına bağlanır.
+ * @param {string} username
+ * @param {(msg: KickMessage) => void} onMessage
+ * @param {object} [options]
+ * @param {boolean} [options.logger]
+ * @returns {Promise<{ disconnect: () => void }>}
+ */
+async function connectStreamer(username, onMessage, options = {}) {
+  const log = options.logger ? console.log : () => {};
+
+  const info = await fetchChannelInfo(username);
+  const channelId = info?.id;
+  const chatroomId = info?.chatroom?.id;
+  if (!channelId || !chatroomId) {
+    throw new Error(`Kanal/sohbet odası id'si bulunamadı (${username})`);
+  }
+
+  const clientId = crypto.randomUUID();
+  const token = await fetchConnectionToken(clientId);
+  const wsUrl = await fetchChatConnection(channelId, clientId);
+
+  const centrifuge = new Centrifuge(wsUrl, {
+    token,
+    // Yeniden bağlanırken taze JWT al (token ~45 dk geçerli)
+    getToken: () => fetchConnectionToken(clientId),
+  });
+
+  const channelName = `chatrooms.${chatroomId}.v2`;
+
+  centrifuge.on("connected", () => {
+    log(`✅ Bağlandı: ${username} (${channelName})`);
+  });
+  centrifuge.on("disconnected", (ctx) => {
+    console.log(`🔌 Bağlantı koptu (${username}): ${ctx?.reason ?? "bilinmiyor"}, yeniden bağlanıyor...`);
+  });
+  centrifuge.on("error", (err) => {
+    console.error(`❌ Hata (${username}):`, err?.message ?? JSON.stringify(err));
+  });
+
+  const sub = centrifuge.newSubscription(channelName);
+  sub.on("subscribed", () => {
+    log(`📥 Abone olundu: ${username}`);
+  });
+  sub.on("unsubscribed", (ctx) => {
+    console.error(`⚠️  Abonelik kaldırıldı (${username}):`, JSON.stringify(ctx));
+  });
+  sub.on("publication", (ctx) => {
+    try {
+      const payload = ctx?.data;
+      if (payload?.event !== CHAT_MESSAGE_EVENT) return; // diğer event'leri yoksay
+      const rawData = typeof payload.data === "string" ? JSON.parse(payload.data) : payload.data;
+      const msg = normalizeMessage(username, rawData);
+      onMessage(msg);
+    } catch (err) {
+      console.error(`⚠️  Mesaj işleme hatası (${username}):`, err.message);
+    }
+  });
+
+  centrifuge.connect();
+  sub.subscribe();
+
+  return {
+    disconnect() {
+      try {
+        centrifuge.disconnect();
+      } catch {
+        // zaten kapalı olabilir
+      }
+    },
+  };
+}
 
 /**
  * Kick chat dinleyicisi oluşturur.
- * Her streamer için read-only bir client bağlanır.
+ * Her streamer için ayrı bir realtime bağlantısı kurar.
+ *
+ * Bağlantılar asenkron kurulur; hatalar konsola yazılır.
  *
  * @param {string[]} streamers - İzlenecek Kick kullanıcı adları
  * @param {(msg: KickMessage) => void} onMessage - Mesaj geldiğinde çağrılır
  * @param {object} [options]
- * @param {boolean} [options.logger] - kick-js loglarını aç
- * @returns {{ disconnect: () => void, clients: Map<string, object> }}
+ * @param {boolean} [options.logger] - bağlantı loglarını aç
+ * @returns {{ disconnect: () => void, clients: Map<string, Promise<object>> }}
  */
 export function createListener(streamers, onMessage, options = {}) {
   if (!Array.isArray(streamers) || streamers.length === 0) {
@@ -19,54 +181,33 @@ export function createListener(streamers, onMessage, options = {}) {
   }
 
   const clients = new Map();
+  const handles = [];
 
   for (const username of streamers) {
-    const client = createClient(username, {
-      readOnly: true,
-      plainEmote: true,
-      logger: options.logger ?? false,
-    });
-
-    client.on("ready", () => {
-      console.log(`✅ Bağlandı: ${username}`);
-    });
-
-    client.on("ChatMessage", (data) => {
-      try {
-        const msg = normalizeMessage(username, data);
-        onMessage(msg);
-      } catch (err) {
-        console.error(`⚠️  Mesaj işleme hatası (${username}):`, err.message);
-      }
-    });
-
-    client.on("error", (error) => {
-      console.error(`❌ Hata (${username}):`, error?.message ?? error);
-    });
-
-    client.on("disconnect", () => {
-      console.log(`🔌 Bağlantı koptu (${username}), yeniden bağlanıyor...`);
-    });
-
-    clients.set(username, client);
+    const promise = connectStreamer(username, onMessage, options)
+      .then((handle) => {
+        handles.push(handle);
+        return handle;
+      })
+      .catch((err) => {
+        console.error(`❌ Bağlantı hatası (${username}):`, err.message);
+        return null;
+      });
+    clients.set(username, promise);
   }
 
   return {
     clients,
     disconnect() {
-      for (const [username, client] of clients) {
+      for (const handle of handles) {
         try {
-          if (typeof client.disconnect === "function") {
-            client.disconnect();
-          } else if (typeof client.destroy === "function") {
-            client.destroy();
-          }
-          console.log(`🔌 Kapatıldı: ${username}`);
+          handle.disconnect();
+          console.log(`🔌 Kapatıldı`);
         } catch (err) {
-          console.error(`⚠️  Kapatma hatası (${username}):`, err.message);
+          console.error(`⚠️  Kapatma hatası:`, err.message);
         }
       }
-      clients.clear();
+      handles.length = 0;
     },
   };
 }
@@ -75,7 +216,7 @@ export function createListener(streamers, onMessage, options = {}) {
  * Ham Kick mesajını normalize eder
  *
  * @param {string} channel - Hangi kanaldan geldi
- * @param {object} data - kick-js ChatMessage verisi
+ * @param {object} data - Kick ChatMessageEvent verisi
  * @returns {KickMessage}
  */
 export function normalizeMessage(channel, data) {

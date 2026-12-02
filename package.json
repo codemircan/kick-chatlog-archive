@@ -13,10 +13,10 @@
     "node": ">=22.13.0"
   },
   "dependencies": {
-    "@retconned/kick-js": "^0.8.0",
-    "octokit": "^4.0.0",
+    "centrifuge": "^5.8.0",
+    "dotenv": "^16.4.0",
     "node-cron": "^4.0.0",
-    "dotenv": "^16.4.0"
+    "octokit": "^4.0.0"
   },
   "license": "MIT"
 }

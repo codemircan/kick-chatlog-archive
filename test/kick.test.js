@@ -17,9 +17,9 @@ describe("kick listener", () => {
     assert.throws(() => createListener(["xqc"], "not-a-function"), /onMessage bir function/);
   });
 
-  test("kick-js bağımlılığı yüklenebilir", async () => {
-    const kick = await import("@retconned/kick-js");
-    assert.equal(typeof kick.createClient, "function");
+  test("centrifuge bağımlılığı yüklenebilir", async () => {
+    const centrifuge = await import("centrifuge");
+    assert.equal(typeof centrifuge.Centrifuge, "function");
   });
 });
 

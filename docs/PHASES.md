@@ -36,12 +36,21 @@ Her faz tamamlandığında test edilerek doğrulanır. Sıradaki faza geçmek i�
 ## Faz 3: Kick Dinleyici ✅
 
 **Kapsam:**
-- [x] `src/kick/listener.js` — kick-js createClient (readOnly)
-- [x] ChatMessage event'i dinleme
+- [x] `src/kick/listener.js` — Kick realtime (Centrifugo) dinleyicisi
+- [x] ChatMessage event'i dinleme (`App\Events\ChatMessageEvent`)
 - [x] Birden fazla streamer'a aynı anda bağlanma
-- [x] Bağlantı hata yönetimi ve reconnect (kick-js otomatik)
+- [x] Bağlantı hata yönetimi ve reconnect (centrifuge + taze JWT)
+- [x] Cloudflare workaround (artık gerekmedi — yeni API Cloudflare'sız)
 
-**Test:** 16/16 birim test geçti (`npm test`). normalizeMessage şeması doğrulandı.
+**Not:** Kick, eski Pusher sistemini bırakıp Centrifugo tabanlı yeni bir
+realtime altyapısına geçmiştir (`wss://realtime.*.platform.kick.com`).
+`@retconned/kick-js` bu yüzden kaldırıldı; yerine resmi `centrifuge`
+client'ı kullanılıyor. Akış: kanal bilgisi → JWT → WS URL → abonelik.
+
+**Test:**
+- 16/16 birim test geçti (`npm test`). normalizeMessage şeması doğrulandı.
+- Canlı kabul testi: `node live-test.js` → canlı kanala bağlandı, 45 sn'de
+  61 mesaj alındı (user, message, timestamp, reply alanları dolu).
 
 ---
 

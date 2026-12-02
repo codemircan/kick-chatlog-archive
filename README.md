@@ -13,7 +13,7 @@ Kick streamer sohbet kayıtlarını toplayan ve GitHub'a arşivleyen Node.js uyg
 | Katman | Teknoloji |
 |--------|-----------|
 | Runtime | Node.js v22+ |
-| Kick Chat | `@retconned/kick-js` (read-only WebSocket) |
+| Kick Chat | `centrifuge` (Kick realtime / Centrifugo WebSocket) |
 | GitHub Push | `octokit` (PAT ile) |
 | Zamanlayıcı | `node-cron` (15 dk aralıkla) |
 | Config | `dotenv` |

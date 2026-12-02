@@ -1,23 +1,28 @@
-// Faz 3 canlı bağlantı testi
-import { loadConfig } from "../src/config/index.js";
-import { createListener } from "../src/kick/listener.js";
+// Faz 3 canlı test - canlı kanal ile
+import { createListener } from "./src/kick/listener.js";
 
-const config = loadConfig();
-console.log("Streamerlar:", config.streamers.join(", "));
+const STREAMERS = ["paymoneywubby"];
+
+console.log("Canlı test:", STREAMERS.join(", "));
+console.log("Tarih:", new Date().toISOString());
 
 let messageCount = 0;
+
 const listener = createListener(
-  config.streamers.slice(0, 2), // İlk 2 streamer ile test
+  STREAMERS,
   (msg) => {
     messageCount++;
-    console.log(`[${msg.channel}] ${msg.user}: ${msg.message.substring(0, 50)}`);
+    console.log(`✅ MESAJ #${messageCount} [${msg.channel}] ${msg.user}: ${msg.message.substring(0, 100)}`);
+    console.log(`   timestamp: ${msg.timestamp} | reply: ${msg.reply}`);
   },
   { logger: true }
 );
 
-// 10 saniye sonra kapat
+// 45 saniye bekle, mesaj topla
 setTimeout(() => {
-  console.log(`\n📊 Toplam mesaj: ${messageCount}`);
+  console.log(`\n📊 SONUÇ:`);
+  console.log(`   Toplam mesaj: ${messageCount}`);
+  console.log(`   Süre: 45 sn`);
   listener.disconnect();
-  process.exit(0);
-}, 10000);
+  process.exit(messageCount > 0 ? 0 : 1);
+}, 45000);

@@ -33,15 +33,16 @@ versiyonlu, sorgulanabilir, yeniden üretilebilir bir biçimde saklamak.
 
 ## 5. Kısıtlar
 
-- Node.js v22+ (kick-js minimum gereksinimi)
+- Node.js v22+
 - GitHub API rate limit (5000 saatlik, PAT ile)
-- Kick WebSocket reconnect (kick-js dahili)
+- Kick WebSocket reconnect (centrifuge dahili, JWT otomatik yenilenir)
 
 ## 6. Yaklaşımlar
 
-### Seçilen Yaklaşım: kick-js + Octokit + node-cron
+### Seçilen Yaklaşım: centrifuge + Octokit + node-cron
 
-- `@retconned/kick-js` → Kick'e özel, credential gerektirmeyen read-only WebSocket
+- `centrifuge` → Kick'in güncel realtime altyapısı (Centrifugo) için resmi client;
+  credential gerektirmeyen read-only abonelik
 - `octokit` → Resmi GitHub SDK, PAT ile dosya oluştur/güncelle
 - `node-cron` → 15 dakikada bir push zamanlaması
 
@@ -49,7 +50,8 @@ versiyonlu, sorgulanabilir, yeniden üretilebilir bir biçimde saklamak.
 
 | Yaklaşım | Neden reddedildi |
 |----------|-----------------|
-| Ham `ws` + Pusher | kick-js zaten bu detayı soyutluyor, tekrar yazmak gereksiz |
+| `@retconned/kick-js` | Eski Pusher altyapısına bağlı; Kick yeni sisteme geçince app key geçersizleşti |
+| Ham `ws` + Pusher | Kick Pusher'ı bıraktı; Centrifugo protokolü elle uygulamak gereksiz risk |
 | `simple-git` + lokal klon | Git bağımlılığı ağır, sunucu ortamında kurulum zorlaşır |
 | `setInterval` | node-cron daha esnek, cron ifadeleri destekler |
 | API polling | WebSocket gerçek zamanlı, polling mesaj kaçırır |
@@ -60,7 +62,7 @@ versiyonlu, sorgulanabilir, yeniden üretilebilir bir biçimde saklamak.
 src/
 ├── config/          # .env yükleme, streamer listesi
 │   └── index.js
-├── kick/            # kick-js bağlantısı, chat dinleyici
+├── kick/            # Kick realtime bağlantısı, chat dinleyici
 │   └── listener.js
 ├── collector/       # Mesaj toplama, normalizasyon
 │   └── index.js
@@ -76,7 +78,7 @@ src/
 ### Veri Akışı
 
 ```
-kick-js WebSocket
+kick realtime WebSocket (centrifuge)
        ↓
   collector (normalize: user, message, timestamp, reply)
        ↓
@@ -117,4 +119,4 @@ kick-js WebSocket
 
 - Birim test: collector, storage, config
 - Entegrasyon test: mock WebSocket + mock GitHub API
-- Manuel test: canlı kick-js bağlantısı ile doğrulama
+- Manuel test: canlı Kick realtime bağlantısı ile doğrulama
