@@ -70,15 +70,22 @@ client'ı kullanılıyor. Akış: kanal bilgisi → JWT → WS URL → abonelik.
 
 ---
 
-## Faz 5: Storage (Yerel Yazma)
+## Faz 5: Storage (Yerel Yazma) ✅
 
 **Kapsam:**
-- [ ] `src/storage/writer.js` — `/chatlogs/username/year/month/day/` yolu
-- [ ] `messages.json` yazma (append)
-- [ ] `messages.md` yazma (human-readable)
-- [ ] Klasör oluşturma (recursive)
+- [x] `src/storage/writer.js` — `chatlogs/username/year/month/day/` yolu
+- [x] `messages.json` yazma (append, pretty-print JSON array)
+- [x] `messages.md` yazma (human-readable, başlık + `HH:MM:SS **user**: mesaj`)
+- [x] Klasör oluşturma (recursive, `mkdir { recursive: true }`)
+- [x] Tarih UTC (mesaj timestamp'inden), ay/gün sıfır dolgulu
+- [x] `readMessages()` — push için geri okuma (Faz 6 beslenir)
+- [x] Path traversal koruması (kanal adı doğrulama)
+- [x] `chatlogs/` → .gitignore + .agentignore'a eklendi
 
-**Test:** Örnek veri → doğru yolda dosya oluşur, içerik doğru.
+**Test:** 43/43 birim test geçti (`npm test`) — 16'sı storage testi
+(geçici dizinde). Canlı uçtan uca: `node e2e-test.js` → 26 canlı mesaj
+yazıldı, ikinci append ile 31 kayıt, `readMessages` round-trip başarılı,
+şema doğrulaması `true`.
 
 ---
 

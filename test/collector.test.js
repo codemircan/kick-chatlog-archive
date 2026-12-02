@@ -45,7 +45,11 @@ describe("collector normalizeMessage", () => {
     assert.ok(!Number.isNaN(Date.parse(result)));
     const ts = Date.parse(result);
     assert.ok(ts >= before - 1000 && ts <= after + 1000);
-    assert.equal(toIso8601(undefined), toIso8601(null)); // ikisi de şimdi'ye yakın
+    // undefined/null/boş string → şimdi'ye yakın geçerli zaman
+    for (const v of [undefined, null, "", "not-a-date"]) {
+      const t = Date.parse(toIso8601(v));
+      assert.ok(t >= before - 1000 && t <= after + 1000, `geçersiz değer şimdi'ye yakın olmalı: ${v}`);
+    }
   });
 
   test("reply objesi content ile alınır", async () => {

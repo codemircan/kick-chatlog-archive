@@ -23,6 +23,7 @@ logs/
 coverage/
 .tmp/
 temp/
+chatlogs/
 
 # Lock files (büyük, okunmaz)
 package-lock.json

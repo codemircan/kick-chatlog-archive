@@ -1,49 +1,70 @@
-// Faz 4 uçtan uca doğrulama: canlı Kick akışı → listener → collector normalize
+// Faz 5 uçtan uca doğrulama: canlı Kick akışı → collector → storage writer
+import { mkdtemp, readFile } from "node:fs/promises";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
 import { createListener } from "./src/kick/listener.js";
-import { createCollector } from "./src/collector/index.js";
+import { appendMessages, readMessages } from "./src/storage/writer.js";
 
 const STREAMERS = ["paymoneywubby"];
-const collector = createCollector();
+const base = await mkdtemp(join(tmpdir(), "chatlog-e2e-"));
+console.log("Staging dizini:", base);
 
-console.log("Canlı collector testi:", STREAMERS.join(", "));
+let received = 0;
+const buffer = [];
 
 const listener = createListener(
   STREAMERS,
   (msg) => {
-    // msg zaten normalize (listener collector'ı kullanıyor) — collector'a tekrar geçirmeden
-    // ham veriyi collector üzerinden de doğrulamak için normalizeMessage ile karşılaştır
-    collector.collect(msg.channel, {
-      content: msg.message,
-      created_at: msg.timestamp,
-      sender: { username: msg.user },
-      reply: msg.reply ? { content: msg.reply } : undefined,
-    });
+    received++;
+    buffer.push(msg);
   },
   { logger: true }
 );
 
-setTimeout(() => {
-  const all = collector.drain();
-  console.log(`\n📊 SONUÇ: ${all.length} mesaj collector'da`);
-  console.log("\nİlk 3 normalize mesaj (JSON):");
-  for (const m of all.slice(0, 3)) {
-    console.log(JSON.stringify(m));
-  }
+setTimeout(async () => {
+  console.log(`\n1. ${buffer.length} mesaj toplandı, diske yazılıyor...`);
+
+  const result = await appendMessages(buffer, { baseDir: base });
+  console.log("   appendMessages:", JSON.stringify(result));
+
+  // 2. Aynı gün ikinci append (Faz 6 push senaryosu: gün içinde biriken veri)
+  await appendMessages(buffer.slice(0, 5), { baseDir: base });
+
+  const dir = result.files[0].dir;
+  const jsonRaw = await readFile(join(dir, "messages.json"), "utf-8");
+  const mdRaw = await readFile(join(dir, "messages.md"), "utf-8");
+  const parsed = JSON.parse(jsonRaw);
+
+  console.log(`\n2. Dosyalar:`);
+  console.log(`   ${join(dir, "messages.json")} → ${parsed.length} mesaj`);
+  console.log(`   ${join(dir, "messages.md")} → ${mdRaw.split("\n").length} satır`);
+
+  console.log(`\n3. messages.json ilk 2 kayıt:`);
+  for (const m of parsed.slice(0, 2)) console.log("   ", JSON.stringify(m));
+
+  console.log(`\n4. messages.md ilk 6 satır:`);
+  for (const line of mdRaw.split("\n").slice(0, 6)) console.log("   ", line);
+
+  // 5. readMessages round-trip
+  const reread = await readMessages(result.files[0].channel, result.files[0].date, { baseDir: base });
+  console.log(`\n5. readMessages round-trip: ${reread.length} mesaj`);
 
   // Şema doğrulaması
   const valid =
-    all.length > 0 &&
-    all.every(
+    received > 0 &&
+    parsed.length === buffer.length + 5 &&
+    parsed.every(
       (m) =>
         typeof m.channel === "string" &&
         typeof m.user === "string" &&
         typeof m.message === "string" &&
         !Number.isNaN(Date.parse(m.timestamp)) &&
-        m.timestamp.endsWith("Z") &&
-        (m.reply === null || typeof m.reply === "string")
-    );
-  console.log("\nŞema geçerli:", valid);
+        m.timestamp.endsWith("Z")
+    ) &&
+    mdRaw.startsWith("# paymoneywubby") &&
+    reread.length === parsed.length;
 
+  console.log(`\n📊 SONUÇ: alınan=${received} yazılan=${parsed.length} şema_geçerli=${valid}`);
   listener.disconnect();
-  process.exit(all.length > 0 && valid ? 0 : 1);
+  process.exit(valid ? 0 : 1);
 }, 30000);
