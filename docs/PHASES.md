@@ -1,0 +1,129 @@
+# Faz Planı — Kick Chatlog Archive
+
+Her faz tamamlandığında test edilerek doğrulanır. Sıradaki faza geçmek için
+öncekinin geçtiği kanıtlanır.
+
+---
+
+## Faz 1: İskelet ve Yapılandırma ✅ (Bu dosya)
+
+**Kapsam:**
+- [x] Proje dizin yapısı
+- [x] `package.json`
+- [x] `.gitignore` (node_modules, .env, loglar)
+- [x] `.agentignore` (agent token israfını önler)
+- [x] `.env.example` şablonu
+- [x] `README.md`
+- [x] Tasarım dokümanı
+- [x] Faz planı (bu dosya)
+
+**Test:** `npm install` çalışır, dosya yapısı doğru.
+
+---
+
+## Faz 2: Config Modülü ✅
+
+**Kapsam:**
+- [x] `src/config/index.js` — .env yükleme, validasyon
+- [x] `config/streamers.json` — izlenecek streamer listesi
+- [x] Zorunlu alan kontrolü (GITHUB_TOKEN vb.)
+- [x] Hata mesajları (eksik config → açıklayıcı hata)
+
+**Test:** 9/9 birim test geçti (`npm test`). Eksik .env → hata fırlatır. Dolu .env → doğru değerleri döner.
+
+---
+
+## Faz 3: Kick Dinleyici ✅
+
+**Kapsam:**
+- [x] `src/kick/listener.js` — kick-js createClient (readOnly)
+- [x] ChatMessage event'i dinleme
+- [x] Birden fazla streamer'a aynı anda bağlanma
+- [x] Bağlantı hata yönetimi ve reconnect (kick-js otomatik)
+
+**Test:** 16/16 birim test geçti (`npm test`). normalizeMessage şeması doğrulandı.
+
+---
+
+## Faz 4: Collector (Normalizasyon)
+
+**Kapsam:**
+- [ ] `src/collector/index.js` — ham mesajı normalize etme
+- [ ] Alanlar: `user`, `message`, `timestamp`, `reply`
+- [ ] Eksik alanlar için varsayılan (reply: null)
+- [ ] Timestamp formatını ISO 8601'e çevirme
+
+**Test:** Örnek ham mesaj → doğru şema döner.
+
+---
+
+## Faz 5: Storage (Yerel Yazma)
+
+**Kapsam:**
+- [ ] `src/storage/writer.js` — `/chatlogs/username/year/month/day/` yolu
+- [ ] `messages.json` yazma (append)
+- [ ] `messages.md` yazma (human-readable)
+- [ ] Klasör oluşturma (recursive)
+
+**Test:** Örnek veri → doğru yolda dosya oluşur, içerik doğru.
+
+---
+
+## Faz 6: GitHub Push
+
+**Kapsam:**
+- [ ] `src/github/pusher.js` — Octokit client
+- [ ] Dosya oluşturma/güncelleme (PUT /repos/{owner}/{repo}/contents/{path})
+- [ ] Base64 encoding
+- [ ] Commit mesajı: `chatlogs: username - YYYY-MM-DD`
+- [ ] Hata yönetimi (rate limit, 404, vs.)
+
+**Test:** Sahte token → hata döner. Geçerli token → dosya GitHub'da görünür.
+
+---
+
+## Faz 7: Scheduler (Zamanlayıcı)
+
+**Kapsam:**
+- [ ] `src/scheduler/index.js` — node-cron `*/15 * * * *`
+- [ ] Storage'daki bekleyen verileri GitHub'a push
+- [ ] Push sonrası yerel dosyaları temizleme (opsiyonel)
+- [ ] Çakışma önleme (noOverlap)
+
+**Test:** Cron tetiklenir, push çağrısı yapılır.
+
+---
+
+## Faz 8: Entegrasyon ve Ana Giriş
+
+**Kapsam:**
+- [ ] `src/index.js` — tüm modülleri bağlama
+- [ ] Startup logları
+- [ ] Graceful shutdown (SIGINT/SIGTERM)
+- [ ] `npm start` ile tam akış çalışır
+
+**Test:** `npm start` → kick bağlanır → mesaj toplar → 15 dk sonra push eder.
+
+---
+
+## Faz 9: Test ve Doğrulama
+
+**Kapsam:**
+- [ ] Birim testler (node:test)
+- [ ] Mock WebSocket testi
+- [ ] Mock GitHub API testi
+- [ ] Manuel canlı test raporu
+
+**Test:** `npm test` → tüm testler geçer.
+
+---
+
+## Faz 10: Dokümantasyon ve Teslim
+
+**Kapsam:**
+- [ ] README güncelleme
+- [ ] Kurulum rehberi
+- [ ] Sorun giderme rehberi
+- [ ] Son kod incelemesi
+
+**Test:** Yeni biri README'den kurup çalıştırabilir.

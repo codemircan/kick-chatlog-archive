@@ -1,0 +1,22 @@
+{
+  "name": "kick-chatlog-archive",
+  "version": "0.1.0",
+  "description": "Kick streamer chat log collector - archives to GitHub",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "test": "node --test test/"
+  },
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "dependencies": {
+    "@retconned/kick-js": "^0.8.0",
+    "octokit": "^4.0.0",
+    "node-cron": "^4.0.0",
+    "dotenv": "^16.4.0"
+  },
+  "license": "MIT"
+}

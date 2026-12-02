@@ -1,0 +1,63 @@
+# AI Agent Ignore - Bu dosya agent'ın büyük/karmaşık klasörleri okuyup token harcamasını önler
+# .gitignore'dan bağımsız çalışır, sadece agent okuma behavior'ını etkiler
+
+# Dependencies - asla okunmasın
+node_modules/
+.pnp/
+
+# Build output
+dist/
+build/
+out/
+.next/
+.nuxt/
+
+# Git internals
+.git/
+.git/objects/
+.git/refs/
+
+# Large data / logs
+logs/
+*.log
+coverage/
+.tmp/
+temp/
+
+# Lock files (büyük, okunmaz)
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Secrets - asla okunmasın
+.env
+.env.*
+*.key
+*.pem
+secrets/
+credentials/
+
+# Binary / non-text files
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.ico
+*.svg
+*.woff
+*.woff2
+*.ttf
+*.eot
+*.mp4
+*.zip
+*.tar
+*.gz
+*.rar
+*.7z
+*.pdf
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
