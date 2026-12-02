@@ -1,4 +1,8 @@
 import { Centrifuge } from "centrifuge";
+import { normalizeMessage } from "../collector/index.js";
+
+// Normalizasyon tek kaynaktan: src/collector/index.js
+export { normalizeMessage };
 
 // Kick realtime protokolü (Centrifugo tabanlı):
 // 1. kick.com/api/v2/channels/{slug}  → kanal + chatroom bilgisi
@@ -209,23 +213,6 @@ export function createListener(streamers, onMessage, options = {}) {
       }
       handles.length = 0;
     },
-  };
-}
-
-/**
- * Ham Kick mesajını normalize eder
- *
- * @param {string} channel - Hangi kanaldan geldi
- * @param {object} data - Kick ChatMessageEvent verisi
- * @returns {KickMessage}
- */
-export function normalizeMessage(channel, data) {
-  return {
-    channel,
-    user: data?.sender?.username ?? "unknown",
-    message: data?.content ?? "",
-    timestamp: data?.created_at ?? new Date().toISOString(),
-    reply: data?.reply?.content ?? null,
   };
 }
 

@@ -54,15 +54,19 @@ client'ı kullanılıyor. Akış: kanal bilgisi → JWT → WS URL → abonelik.
 
 ---
 
-## Faz 4: Collector (Normalizasyon)
+## Faz 4: Collector (Normalizasyon) ✅
 
 **Kapsam:**
-- [ ] `src/collector/index.js` — ham mesajı normalize etme
-- [ ] Alanlar: `user`, `message`, `timestamp`, `reply`
-- [ ] Eksik alanlar için varsayılan (reply: null)
-- [ ] Timestamp formatını ISO 8601'e çevirme
+- [x] `src/collector/index.js` — ham mesajı normalize etme
+- [x] Alanlar: `user`, `message`, `timestamp`, `reply`
+- [x] Eksik alanlar için varsayılan (reply: null, user: "unknown", message: "")
+- [x] Timestamp formatını ISO 8601'e çevirme (`+00:00` → `Z`, geçersiz → şimdi)
+- [x] `createCollector()` — bellek buffer'ı (collect / peek / drain)
+- [x] Listener normalizasyonu collector'a taşındı (tek kaynak)
 
-**Test:** Örnek ham mesaj → doğru şema döner.
+**Test:** 27/27 birim test geçti (`npm test`) — 11'i collector testi.
+Örnek ham mesaj → doğru şema. Canlı uçtan uca: `node e2e-test.js` →
+30 sn'de 193 mesaj normalize edildi, şema doğrulaması `true`.
 
 ---
 
