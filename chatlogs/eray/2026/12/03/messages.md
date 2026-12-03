@@ -1,0 +1,30 @@
+# eray — 2026-12-03
+
+- `16:13:46` **Iuent**: tuhaf bi durum
+- `16:13:49` **TaxxedTR**: sa
+- `16:13:49` **astendsavage**: @AK2W chat ikizin kim?
+- `16:13:51` **meysai**: @KayseriliYaglama38 [emote:5747876:collectiblesGAGAGA]
+- `16:13:56` **AK2W**: yorma ya
+- `16:13:57` **Iuent**: as
+- `16:13:59` **meysai**: as
+- `16:13:59` **KayseriliYaglama38**: ?
+- `16:14:08` **KKerimx**: rp varmı
+- `16:14:08` **Paksona0**: lol
+- `16:14:08` **astendsavage**: hevesim gitti ya
+- `16:14:10` **meysai**: [emote:5747964:collectiblesmid]
+- `16:14:18` **AK2W**: sana demedim
+- `16:14:21` **KayseriliYaglama38**: hadi valo oynamaya git sen
+- `16:14:23` **astendsavage**: 💚
+- `16:14:26` **Iuent**: :d
+- `16:14:33` **KKerimx**: rp uokmu
+- `16:14:35` **KayseriliYaglama38**: 🤣
+- `16:14:35` **Jestouch**: düne tövbe bıg
+- `16:14:37` **atakanc32**: 857 saat izlemişim erayı
+- `16:14:41` **Iuent**: var
+- `16:14:42` **meysai**: cs gelcenmi[emote:5747876:collectiblesGAGAGA]
+- `16:14:46` **Jestouch**: Sa
+- `16:14:49` **meysai**: as
+- `16:14:53` **astendsavage**: sa
+- `16:14:56` **Jestouch**: as
+- `16:14:58` **meysai**: as
+- `16:14:58` **KayseriliYaglama38**: ordada 1 vuruyon
