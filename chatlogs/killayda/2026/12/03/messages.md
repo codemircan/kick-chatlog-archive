@@ -1352,3 +1352,4 @@
 - `17:10:21` **Dogacann**: Görüşmek üzere kendinize iyi bakın
 - `17:11:54` **BotRix**: Beni instagramdan takip etmek için: https://www.instagram.com/ilaydasasmaz/
 - `17:13:05` **canerdindar**: [emote:5748119:collectiblespeepoWave]
+- `17:15:16` **MithrandirKick**: [emote:2296106:Killaydasevgi][emote:3390342:KillaydaMLady]
