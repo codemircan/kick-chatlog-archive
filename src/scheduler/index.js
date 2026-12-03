@@ -16,6 +16,23 @@ import { buildRepoPath, buildCommitMessage } from "../github/pusher.js";
 const SEGMENT_RE = /^[A-Za-z0-9._-]+$/;
 
 /**
+ * Dakika aralığından cron ifadesi üretir.
+ * Örnek: 15 dakika → her 15 dakikada bir çalışan ifade
+ * (dönen değer: yıldız- bölü N, ardından saat alanları).
+ *
+ * @param {number} minutes - 1-59 arası tam sayı dakika
+ * @returns {string} cron ifadesi
+ * @throws {Error} 1-59 arası tam sayı değilse
+ */
+export function intervalToCron(minutes) {
+  const n = Number(minutes);
+  if (!Number.isInteger(n) || n < 1 || n > 59) {
+    throw new Error(`Aralık 1-59 arası tam sayı dakika olmalı (alan: ${JSON.stringify(minutes)})`);
+  }
+  return `*/${n} * * * *`;
+}
+
+/**
  * baseDir altındaki bekleyen log dosyalarını toplar.
  *
  * Beklenen yapı: <baseDir>/<channel>/<yyyy>/<mm>/<dd>/messages.{json,md}

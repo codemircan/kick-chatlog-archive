@@ -369,3 +369,22 @@ describe("createScheduler", () => {
     }
   });
 });
+
+// ---- intervalToCron ------------------------------------------------------
+
+describe("intervalToCron", () => {
+  test("1-59 arası tam sayıdan */N * * * * üretir", async () => {
+    const { intervalToCron } = await import("../src/scheduler/index.js");
+    assert.equal(intervalToCron(1), "*/1 * * * *");
+    assert.equal(intervalToCron(15), "*/15 * * * *");
+    assert.equal(intervalToCron(59), "*/59 * * * *");
+    assert.equal(intervalToCron("5"), "*/5 * * * *", "sayı string'e çevrilebilir");
+  });
+
+  test("geçersiz değerleri reddeder", async () => {
+    const { intervalToCron } = await import("../src/scheduler/index.js");
+    for (const bad of [0, 60, 90, -1, 15.5, "abc", null, undefined, NaN]) {
+      assert.throws(() => intervalToCron(bad), /1-59 arası tam sayı/, `değer: ${String(bad)}`);
+    }
+  });
+});

@@ -130,15 +130,39 @@ olmaması, `start()` sonrası tekrar tetiklenmesi.
 
 ---
 
-## Faz 8: Entegrasyon ve Ana Giriş
+## Faz 8: Entegrasyon ve Ana Giriş ✅
 
 **Kapsam:**
-- [ ] `src/index.js` — tüm modülleri bağlama
-- [ ] Startup logları
-- [ ] Graceful shutdown (SIGINT/SIGTERM)
-- [ ] `npm start` ile tam akış çalışır
+- [x] `src/app.js` — tüm modülleri bağlar (`createApp`): listener →
+  buffer → storage → scheduler → GitHub push; tüm fabrikalar
+  bağımlılık olarak enjekte edilebilir (test edilebilirlik)
+- [x] `src/index.js` — ince giriş: `loadConfig()` → `createApp()` →
+  sinyal/akış dinleyicileri → `start()`
+- [x] Startup logları (repo, streamerlar, push aralığı, staging, ilk
+  push zamanı, bağlantı logları)
+- [x] Graceful shutdown: SIGINT/SIGTERM + stdin `q` → `app.stop()`
+  (timer kapat → scheduler destroy → devam eden push'u bekle → son
+  flush → disconnect); idempotent
+- [x] Buffer flush: 30 sn arayla / 200 mesajda / push öncesi /
+  kapanışta; yazım hatasında batch geri alınır (sıra korunur);
+  flush'ler zincirle serileştirilir (eşzamanlı yazım kaybı yok)
+- [x] `intervalToCron()` — 1-59 dk → cron ifadesi (geçersiz değer hata)
+- [x] `STAGING_DIR` env ile staging kökü değiştirilebilir
+- [x] `npm start` ile tam akış çalışır
 
-**Test:** `npm start` → kick bağlanır → mesaj toplar → 15 dk sonra push eder.
+**Test:** 108/108 birim test geçti (`npm test`) — 27'si Faz 8'de
+(25 app testi + 2 intervalToCron). Canlı kabul:
+`node live-app-test.js` → **17/17 kontrol geçti**:
+- Aşama A: gerçek `npm start` → startup logları ✓, **10 kanal Kick'e
+  bağlandı** ✓, `q`+Enter ile graceful shutdown, çıkış kodu 0 ✓
+  (Windows'ta `child.kill()` sinyal handler'ı tetiklemediği için
+  stdin `q` aynı stop() yolunu kullanır — sinyal handler'ları kodda)
+- Aşama B: canlı kanal `paymoneywubby` → **44 gerçek mesaj** toplandı,
+  6 flush ile yerel staging'e yazıldı, cron `*/1` tetiklendi → 2 dosya
+  GitHub'a push edildi (`chatlogs: paymoneywubby - 2026-12-03` commit
+  biçimi ✓), GitHub'da 40 mesaj doğrulandı (push anındaki içerik yerel
+  dosyanın prefix'i ✓ — push sonrası4 mesaj daha geldi), temizlikle
+  test dosyaları silindi ✓
 
 ---
 
