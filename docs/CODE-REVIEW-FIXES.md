@@ -69,4 +69,4 @@ Yaklaşım: TDD (önce failing test / RED, sonra implementasyon / GREEN).
 
 - [x] Tüm `npm test` yeşil (141/141: 117 mevcut + 24 yeni)
 - [x] PHASES.md Faz 10 ✅ + karar notları
-- [ ] Commit + push
+- [x] Commit + push (`1a381e1`)
