@@ -12,3 +12,6 @@
 - `17:02:05` **2iremhan**: bu bilgi gercek mi
 - `17:02:06` **BotRix**: twitterdan takibinizi alırım. https://www.twitter.com/aynisinemalar/
 - `17:09:25` **KickBot**: Knight Online'a dair aradığın her şey ByNoGame'de https://byno.game/hype
+- `17:15:53` **poyrazblt0_0**: varmı yayın
+- `17:18:54` **diablo_adriano**: yok
+- `17:19:01` **nazlingsby**: .
