@@ -17,3 +17,11 @@
 - `16:26:45` **DannielDizzy**: [emote:3084113:Jahreinbaldwin]
 - `16:26:46` **DannielDizzy**: [emote:3084113:Jahreinbaldwin]
 - `16:26:47` **BotRix**: Kermese katılmak için abone olmanız ve discorddan abone yetkisini almanız yeterlidir. Abone yetkisini almak için https://discord.gg/jahrein adresinden dc'ye katılıp #✅kick-abonelik kanalındaki tutoriala bakınız. Sonuçlar #kermes kanalında yayınlanacaktır. Gündem kermes ürünü Soundcore Space 2 https://app.hb.biz/AflDIoXLmI3J
+- `16:31:56` **Flam3ss**: amo burda mı amo
+- `16:31:58` **Flam3ss**: chat buddyim çıktı
+- `16:33:09` **Fluxsu**: AHA
+- `16:33:11` **Fluxsu**: ACİL
+- `16:33:11` **Fluxsu**: F5
+- `16:33:12` **BotRix**: Jaharia özel blerp listesinden istediğin görsel ve sesi yayına göndermek için -> https://blerp.com/x/jahrein
+- `16:38:25` **Fluxsu**: [emote:5747883:collectiblesaga]
+- `16:41:10` **DannielDizzy**: [emote:2376860:grimnax2]
