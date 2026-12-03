@@ -46,8 +46,34 @@ function loadStreamers() {
 }
 
 /**
+ * Ortam değişkenini tam sayı olarak okur ve doğrular.
+ * parseInt tuzağına ("15abc" → 15, "abc" → NaN) karşı tam sayı kalıbı
+ * ve aralık kontrolü yapılır; açıklayıcı Türkçe hata fırlatılır.
+ *
+ * @param {string} key - hata mesajında görünecek ad
+ * @param {string|undefined} raw - ham ortam değeri
+ * @param {number} fallback - değer yoksa
+ * @param {number} min - alt sınır (dahil)
+ * @param {number|null} max - üst sınır (dahil); null ise sınırsız
+ * @returns {number}
+ * @throws {Error}
+ */
+function parseIntEnv(key, raw, fallback, min, max) {
+  const str = String(raw ?? fallback).trim();
+  const range = max == null ? `${min}+` : `${min}-${max}`;
+  if (!/^-?\d+$/.test(str)) {
+    throw new Error(`Geçersiz ${key}: ${JSON.stringify(str)} — ${range} arası tam sayı gerekli (.env dosyası)`);
+  }
+  const n = Number(str);
+  if (n < min || (max != null && n > max)) {
+    throw new Error(`Geçersiz ${key}: ${str} — ${range} arası tam sayı gerekli (.env dosyası)`);
+  }
+  return n;
+}
+
+/**
  * Yapılandırmayı yükle ve doğrula
- * @throws {Error} Eksik zorunlu alan varsa
+ * @throws {Error} Eksik zorunlu alan varsa veya sayısal alanlar geçersizse
  * @returns {{ githubToken: string, repoOwner: string, repoName: string, pushIntervalMinutes: number, minFollowers: number, streamers: string[] }}
  */
 export function loadConfig() {
@@ -63,8 +89,16 @@ export function loadConfig() {
     githubToken: process.env.GITHUB_TOKEN,
     repoOwner: process.env.GITHUB_REPO_OWNER,
     repoName: process.env.GITHUB_REPO_NAME,
-    pushIntervalMinutes: parseInt(process.env.PUSH_INTERVAL_MINUTES || DEFAULTS.PUSH_INTERVAL_MINUTES, 10),
-    minFollowers: parseInt(process.env.MIN_FOLLOWERS || DEFAULTS.MIN_FOLLOWERS, 10),
+    pushIntervalMinutes: parseIntEnv(
+      "PUSH_INTERVAL_MINUTES",
+      process.env.PUSH_INTERVAL_MINUTES,
+      DEFAULTS.PUSH_INTERVAL_MINUTES,
+      1,
+      59
+    ),
+    // MIN_FOLLOWERS bilgi amaçlıdır: uygulama filtreleme yapmaz
+    // (sabit streamers.json listesi dinlenir) — bkz. PHASES.md Faz 10 kararı
+    minFollowers: parseIntEnv("MIN_FOLLOWERS", process.env.MIN_FOLLOWERS, DEFAULTS.MIN_FOLLOWERS, 0, null),
     streamers: loadStreamers(),
   };
 }

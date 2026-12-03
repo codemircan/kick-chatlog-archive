@@ -18,13 +18,16 @@ const CHAT_MESSAGE_EVENT = "App\\Events\\ChatMessageEvent";
 /**
  * Kanal bilgisini çeker (id, chatroom.id, followers_count, livestream).
  * @param {string} username
+ * @returns {Promise<object>} hata durumunda `err.status` atanır (yeniden deneme kararı için)
  */
 export async function fetchChannelInfo(username) {
   const res = await fetch(`https://kick.com/api/v2/channels/${encodeURIComponent(username)}`, {
     headers: { accept: "application/json" },
   });
   if (!res.ok) {
-    throw new Error(`Kanal bilgisi alınamadı (${username}): HTTP ${res.status}`);
+    const err = new Error(`Kanal bilgisi alınamadı (${username}): HTTP ${res.status}`);
+    err.status = res.status;
+    throw err;
   }
   return res.json();
 }
@@ -48,7 +51,9 @@ export async function fetchConnectionToken(clientId) {
     body: JSON.stringify({ client_id: clientId }),
   });
   if (!res.ok) {
-    throw new Error(`Realtime token alınamadı: HTTP ${res.status}`);
+    const err = new Error(`Realtime token alınamadı: HTTP ${res.status}`);
+    err.status = res.status;
+    throw err;
   }
   const json = await res.json();
   const token = json?.data?.token;
@@ -81,7 +86,9 @@ export async function fetchChatConnection(channelId, clientId) {
     }),
   });
   if (!res.ok) {
-    throw new Error(`Chat connection alınamadı (channel ${channelId}): HTTP ${res.status}`);
+    const err = new Error(`Chat connection alınamadı (channel ${channelId}): HTTP ${res.status}`);
+    err.status = res.status;
+    throw err;
   }
   const json = await res.json();
   const url = json?.data?.connections?.[0]?.credentials?.url;
@@ -167,17 +174,76 @@ async function connectStreamer(username, onMessage, options = {}) {
   };
 }
 
+const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
+
+/** Durdurma nedeniyle fırlatılan işaretli hata (loglanmaz). */
+function cancelledError() {
+  const err = new Error("dinleyici durduruldu");
+  err.cancelled = true;
+  return err;
+}
+
+/**
+ * Hata geçici mi, yeniden denensin mi? (I3)
+ * Ağ/bilinmeyen hatalar, 5xx, 429 ve 408 yeniden denenir;
+ * 404 (kanal yok) ve diğer 4xx kalıcıdır, denenmez.
+ *
+ * @param {Error & {status?: number}} err
+ * @returns {boolean}
+ */
+function isRetryableError(err) {
+  const status = err?.status;
+  if (typeof status !== "number") return true; // ağ hatası / bilinmeyen
+  if (status === 408 || status === 429) return true;
+  return status >= 500;
+}
+
+/**
+ * Bağlantıyı üstel backoff ile yeniden dener (I3).
+ * Varsayılan: 5 yeniden deneme, 1 sn taban, 30 sn tavan.
+ *
+ * @param {string} username
+ * @param {(msg: KickMessage) => void} onMessage
+ * @param {object} options
+ * @param {() => boolean} isStopped - dinleyici durdurulduysa true
+ * @returns {Promise<{disconnect: () => void}>}
+ */
+async function connectWithRetry(username, onMessage, options, isStopped) {
+  const maxRetries = options.maxConnectRetries ?? 5;
+  const baseDelayMs = options.retryDelayMs ?? 1000;
+  let attempt = 0;
+  for (;;) {
+    if (isStopped()) throw cancelledError();
+    try {
+      return await connectStreamer(username, onMessage, options);
+    } catch (err) {
+      attempt++;
+      if (isStopped()) throw cancelledError();
+      if (attempt > maxRetries || !isRetryableError(err)) throw err;
+      const delayMs = Math.min(baseDelayMs * 2 ** (attempt - 1), 30_000);
+      console.error(
+        `⚠️ Bağlantı yeniden denenecek (${username}) ${attempt}/${maxRetries}, ${delayMs}ms sonra: ${err.message}`
+      );
+      await sleep(delayMs);
+    }
+  }
+}
+
 /**
  * Kick chat dinleyicisi oluşturur.
  * Her streamer için ayrı bir realtime bağlantısı kurar.
  *
- * Bağlantılar asenkron kurulur; hatalar konsola yazılır.
+ * Bağlantılar asenkron kurulur; geçici hatalar üstel backoff ile yeniden
+ * denenir (kalıcı 4xx denenmez), hatalar konsola yazılır.
+ * disconnect() sonrası kurulan bağlantılar anında kapatılır (WS sızıntısı yok).
  *
  * @param {string[]} streamers - İzlenecek Kick kullanıcı adları
  * @param {(msg: KickMessage) => void} onMessage - Mesaj geldiğinde çağrılır
  * @param {object} [options]
  * @param {boolean} [options.logger] - bağlantı loglarını aç
  * @param {Function} [options.centrifugeFactory] - test için mock WebSocket istemcisi
+ * @param {number} [options.maxConnectRetries] - yeniden deneme hakkı (varsayılan 5)
+ * @param {number} [options.retryDelayMs] - taban bekleme, ms (varsayılan 1000)
  * @returns {{ disconnect: () => void, clients: Map<string, Promise<object>> }}
  */
 export function createListener(streamers, onMessage, options = {}) {
@@ -190,14 +256,25 @@ export function createListener(streamers, onMessage, options = {}) {
 
   const clients = new Map();
   const handles = [];
+  let stopped = false;
 
   for (const username of streamers) {
-    const promise = connectStreamer(username, onMessage, options)
+    const promise = connectWithRetry(username, onMessage, options, () => stopped)
       .then((handle) => {
+        if (stopped) {
+          // connect sırasında duruldu → kurulan WS anında kapatılır (I7)
+          try {
+            handle.disconnect();
+          } catch {
+            // zaten kapalı olabilir
+          }
+          return null;
+        }
         handles.push(handle);
         return handle;
       })
       .catch((err) => {
+        if (err?.cancelled) return null; // normal durdurma, hata değil
         console.error(`❌ Bağlantı hatası (${username}):`, err.message);
         return null;
       });
@@ -207,6 +284,7 @@ export function createListener(streamers, onMessage, options = {}) {
   return {
     clients,
     disconnect() {
+      stopped = true;
       for (const handle of handles) {
         try {
           handle.disconnect();

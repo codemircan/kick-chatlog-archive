@@ -22,13 +22,15 @@ import { createApp } from "./src/app.js";
 import { createListener, fetchChannelInfo } from "./src/kick/listener.js";
 import { loadConfig } from "./src/config/index.js";
 
-const OWNER = process.env.GITHUB_REPO_OWNER || "codemircan";
-const REPO = process.env.GITHUB_REPO_NAME || "kick-chatlog-archive";
+// Repo bilgisi zorunlu env'den gelir (loadConfig da doğrular) —
+// varsayılan yok, test asla başka birinin reposuna dokunmaz.
+const OWNER = process.env.GITHUB_REPO_OWNER;
+const REPO = process.env.GITHUB_REPO_NAME;
 const TOKEN = process.env.GITHUB_TOKEN;
 const FULL_CONFIG = loadConfig(); // streamers.json + env doğrulaması
 
-if (!TOKEN) {
-  console.error("GITHUB_TOKEN ortam değişkeni gerekli");
+if (!TOKEN || !OWNER || !REPO) {
+  console.error("GITHUB_TOKEN, GITHUB_REPO_OWNER ve GITHUB_REPO_NAME ortam değişkenleri gerekli");
   process.exit(2);
 }
 
@@ -68,7 +70,7 @@ async function phaseA() {
     await sleep(250);
   }
   check("npm start startup logları yazdı", out.includes("kanal dinleniyor"));
-  check("config logu: repo", /Repo: codemircan\/kick-chatlog-archive/.test(out));
+  check("config logu: repo", out.includes(`Repo: ${OWNER}/${REPO}`));
   check("config logu: streamerlar", /Streamerlar:/.test(out));
   check("push aralığı logu", /Push aralığı: 59 dk \(\*\/59 \* \* \* \*\)/.test(out));
   check("staging env'i uygulandı", out.includes(staging));

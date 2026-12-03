@@ -194,6 +194,44 @@ describe("pushPendingLogs", () => {
     const info = await stat(oldDir);
     assert.ok(info.isDirectory(), "başarısız push sonrası dosya silinmemeli");
   });
+
+  test("pusher skipped dönerse dosya başarılı sayılır (inceleme C2)", async () => {
+    const { pushPendingLogs } = await import("../src/scheduler/index.js");
+    const base = await makeTempBase();
+    await seed(base, "xqc", "2026-12-03"); // json + md
+    const pusher = {
+      calls: [],
+      async pushFile(path, content, message) {
+        this.calls.push({ path, content, message });
+        return { ok: true, path, sha: "s", commitSha: "c", created: false, skipped: true };
+      },
+    };
+
+    const results = await pushPendingLogs({ pusher, baseDir: base, logger: silent });
+
+    assert.equal(results.pushed, 2, "skip = uzak zaten güncel = başarılı");
+    assert.equal(results.skipped, 2, "skipped sayacı raporlanmalı");
+    assert.equal(results.failed, 0);
+  });
+
+  test("skip edilen eski gün de cleanup ile silinir (inceleme C2)", async () => {
+    const { pushPendingLogs } = await import("../src/scheduler/index.js");
+    const base = await makeTempBase();
+    const yesterday = new Date(Date.now() - 86400000).toISOString().substring(0, 10);
+    const oldDir = await seed(base, "xqc", yesterday);
+    const pusher = {
+      calls: [],
+      async pushFile(path, content, message) {
+        this.calls.push({ path });
+        return { ok: true, path, sha: "s", commitSha: "", created: false, skipped: true };
+      },
+    };
+
+    const results = await pushPendingLogs({ pusher, baseDir: base, cleanup: true, logger: silent });
+
+    assert.equal(results.pushed, 2);
+    await assert.rejects(() => stat(oldDir), { code: "ENOENT" }, "uzak güncel → yerel temizlenir");
+  });
 });
 
 // ---- createScheduler -------------------------------------------------

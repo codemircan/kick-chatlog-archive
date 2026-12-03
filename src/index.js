@@ -9,8 +9,12 @@ import { createApp } from "./app.js";
 function main() {
   const config = loadConfig();
 
+  // Per-message loglar açıktır; LOG_MESSAGES=false ile susturulabilir
+  const logMessages = !["false", "0", "no"].includes(String(process.env.LOG_MESSAGES ?? "").toLowerCase());
+
   const app = createApp({
     config,
+    logMessages,
     ...(process.env.STAGING_DIR ? { baseDir: process.env.STAGING_DIR } : {}),
   });
 
@@ -19,10 +23,19 @@ function main() {
     if (shuttingDown) return;
     shuttingDown = true;
     console.log(`\n\n🔌 ${reason} alındı — kapatılıyor...`);
+
+    // Watchdog: stop() asılı kalırsa (ör. kilitli dosya) process zorla çıkar
+    const watchdog = setTimeout(() => {
+      console.error("⚠️ Kapatma 10 sn içinde tamamlanmadı — zorla çıkılıyor");
+      process.exit(1);
+    }, 10_000);
+
     try {
       await app.stop();
+      clearTimeout(watchdog);
       process.exit(0);
     } catch (err) {
+      clearTimeout(watchdog);
       console.error("⚠️ Kapatma hatası:", err.message);
       process.exit(1);
     }

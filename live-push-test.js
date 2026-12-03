@@ -3,15 +3,17 @@
 // 2) Geçerli token → dosya GitHub'da görünür (push → doğrula → temizle)
 //
 // Token ortam değişkeninden gelir (GITHUB_TOKEN), diske yazılmaz.
+// Repo bilgisi de zorunlu env'den gelir — varsayılan yok, böylece test
+// asla başka birinin reposuna push etmez.
 
 import { createPusher, buildRepoPath, buildCommitMessage, toBase64 } from "./src/github/pusher.js";
 
-const OWNER = process.env.GITHUB_REPO_OWNER || "codemircan";
-const REPO = process.env.GITHUB_REPO_NAME || "kick-chatlog-archive";
+const OWNER = process.env.GITHUB_REPO_OWNER;
+const REPO = process.env.GITHUB_REPO_NAME;
 const TOKEN = process.env.GITHUB_TOKEN;
 
-if (!TOKEN) {
-  console.error("GITHUB_TOKEN ortam değişkeni gerekli");
+if (!TOKEN || !OWNER || !REPO) {
+  console.error("GITHUB_TOKEN, GITHUB_REPO_OWNER ve GITHUB_REPO_NAME ortam değişkenleri gerekli");
   process.exit(2);
 }
 

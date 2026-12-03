@@ -6,7 +6,7 @@
 //
 // Tarih mesajın timestamp'inden (UTC) türetilir.
 
-import { mkdir, readFile, writeFile } from "node:fs/promises";
+import { mkdir, readFile, rename, unlink, writeFile } from "node:fs/promises";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -95,6 +95,61 @@ function assertValidMessage(msg, index) {
 }
 
 /**
+ * Atomik dosya yazar: önce geçici dosya, sonra rename (aynı dizin → atomik).
+ * Böylece okuyucu (push) hiçbir zaman yarım yazılmış dosya görmez.
+ *
+ * @param {string} filePath
+ * @param {string} content
+ */
+async function atomicWrite(filePath, content) {
+  const tmpPath = `${filePath}.tmp`;
+  try {
+    await writeFile(tmpPath, content, "utf-8");
+    await rename(tmpPath, filePath);
+  } catch (err) {
+    await unlink(tmpPath).catch(() => {}); // yarım temp'i temizle
+    throw err;
+  }
+}
+
+/**
+ * messages.json okur; bozuksa karantinaya alıp boş array döner.
+ *
+ * Karantina: dosya `messages.json.corrupt-<ts>` olarak yeniden adlandırılır
+ * (veri kaybolmaz), hata yüksek sesle loglanır, append sıfırdan sürer.
+ * IO hataları (yoksa ENOENT) fırlatılır — bozuk içerik karantinaya alınır.
+ *
+ * @param {string} jsonPath
+ * @param {object} logger
+ * @returns {Promise<object[]>}
+ */
+async function readExistingMessages(jsonPath, logger) {
+  let raw;
+  try {
+    raw = await readFile(jsonPath, "utf-8");
+  } catch (err) {
+    if (err.code === "ENOENT") return [];
+    throw err;
+  }
+  try {
+    const parsed = JSON.parse(raw);
+    if (!Array.isArray(parsed)) {
+      throw new Error("veri bir array değil");
+    }
+    return parsed;
+  } catch (parseErr) {
+    const stamp = new Date().toISOString().replace(/[:.]/g, "-");
+    const quarantinePath = `${jsonPath}.corrupt-${stamp}`;
+    await rename(jsonPath, quarantinePath); // başarısızsa yukarı fırlar (güvenli)
+    logger.error?.(
+      `🚨 BOZUK messages.json karantinaya alındı: ${quarantinePath} ` +
+        `(${parseErr.message}) — append sıfırdan sürüyor`
+    );
+    return [];
+  }
+}
+
+/**
  * Mesajları yerel diske yazar (append).
  *
  * Mesajlar kanal + UTC tarihine göre gruplanır; her grup için
@@ -104,11 +159,15 @@ function assertValidMessage(msg, index) {
  * @param {object[]} messages - KickMessage dizisi
  * @param {object} [options]
  * @param {string} [options.baseDir] - staging kök dizini
+ * @param {object} [options.logger] - karantina/uyarı logları için
  * @returns {Promise<{ total: number, files: Array<{channel: string, date: string, dir: string}> }>}
- * @throws {Error} messages bir array değilse veya bir mesaj geçersizse
+ * @throws {Error} messages bir array değilse veya bir mesaj geçersizse.
+ *   Kısmi grup hatasında hata `writtenMessages` (başarıyla yazılan) ve
+ *   `pendingMessages` (geri alınması gereken) alanlarını taşır.
  */
 export async function appendMessages(messages, options = {}) {
   const baseDir = options.baseDir ?? DEFAULT_BASE_DIR;
+  const logger = options.logger ?? console;
 
   if (!Array.isArray(messages)) {
     throw new Error("messages bir array olmalı");
@@ -131,39 +190,47 @@ export async function appendMessages(messages, options = {}) {
   }
 
   const files = [];
-  for (const group of groups.values()) {
-    await mkdir(group.dir, { recursive: true });
+  const writtenMessages = []; // json'a (kaynak gerçeklik) yazılmış mesajlar
+  try {
+    for (const group of groups.values()) {
+      await mkdir(group.dir, { recursive: true });
 
-    // messages.json: mevcut diziyi oku, ekle, yaz
-    const jsonPath = join(group.dir, "messages.json");
-    let existing = [];
-    try {
-      const raw = await readFile(jsonPath, "utf-8");
-      existing = JSON.parse(raw);
-      if (!Array.isArray(existing)) {
-        throw new Error(`${jsonPath} içindeki veri bir array değil`);
+      // messages.json: mevcut diziyi oku (bozuksa karantina), ekle, atomik yaz
+      const jsonPath = join(group.dir, "messages.json");
+      const existing = await readExistingMessages(jsonPath, logger);
+      await atomicWrite(jsonPath, `${JSON.stringify([...existing, ...group.messages], null, 2)}\n`);
+      writtenMessages.push(...group.messages); // grup buradan itibaren "yazıldı"
+
+      // messages.md türetilmiş bir görüntüdür: hatası loglanır, append'i
+      // durdurmaz (json = tek doğruluk kaynağı; tersi çoğalmaya yol açardı)
+      try {
+        const mdPath = join(group.dir, "messages.md");
+        let mdContent = "";
+        try {
+          mdContent = await readFile(mdPath, "utf-8");
+        } catch (err) {
+          if (err.code !== "ENOENT") throw err;
+        }
+        if (mdContent.length === 0) {
+          mdContent = `# ${group.channel} — ${group.dateStr}\n\n`;
+        }
+        mdContent += `${group.messages.map(toMarkdownLine).join("\n")}\n`;
+        await atomicWrite(mdPath, mdContent);
+      } catch (err) {
+        logger.error?.(
+          `⚠️ messages.md yazılamadı (${group.dir}): ${err.message} — json güncellendi, md bir sonraki eklemeyi bekler`
+        );
       }
-    } catch (err) {
-      if (err.code !== "ENOENT") throw err;
-    }
-    existing.push(...group.messages);
-    await writeFile(jsonPath, `${JSON.stringify(existing, null, 2)}\n`, "utf-8");
 
-    // messages.md: yoksa başlık yaz, satırları ekle
-    const mdPath = join(group.dir, "messages.md");
-    let mdContent = "";
-    try {
-      mdContent = await readFile(mdPath, "utf-8");
-    } catch (err) {
-      if (err.code !== "ENOENT") throw err;
+      files.push({ channel: group.channel, date: group.dateStr, dir: group.dir });
     }
-    if (mdContent.length === 0) {
-      mdContent = `# ${group.channel} — ${group.dateStr}\n\n`;
-    }
-    mdContent += `${group.messages.map(toMarkdownLine).join("\n")}\n`;
-    await writeFile(mdPath, mdContent, "utf-8");
-
-    files.push({ channel: group.channel, date: group.dateStr, dir: group.dir });
+  } catch (err) {
+    // Kısmi başarı: hangi mesajların gerçekten yazıldığı bildirilsin ki
+    // uygulama yalnızca yazılmayanları geri alsın (çoğalma olmasın)
+    const writtenSet = new Set(writtenMessages);
+    err.writtenMessages = writtenMessages;
+    err.pendingMessages = messages.filter((m) => !writtenSet.has(m));
+    throw err;
   }
 
   return { total: messages.length, files };

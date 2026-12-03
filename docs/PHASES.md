@@ -188,12 +188,30 @@ olmaması, `start()` sonrası tekrar tetiklenmesi.
 
 ---
 
-## Faz 10: Dokümantasyon ve Teslim
+## Faz 10: Dokümantasyon ve Teslim ✅
 
 **Kapsam:**
-- [ ] README güncelleme
-- [ ] Kurulum rehberi
-- [ ] Sorun giderme rehberi
-- [ ] Son kod incelemesi
+- [x] README güncelleme — sürüm durumu, yeni özellikler, env tablosu
+  (`LOG_MESSAGES`), PAT notu (ince ayarlı önerilir), büyüme
+  karakteristiği açıklaması
+- [x] Kurulum rehberi — `docs/SETUP.md` (fresh-clone ile doğrulandı)
+- [x] Sorun giderme rehberi — `docs/TROUBLESHOOTING.md` (gerçek hata
+  mesajlarıyla eşleşen belirti → neden → çözüm bölümleri)
+- [x] Son kod incelemesi — `4cbbe33..03c739b` aralığı incelendi; sonuç
+  **"With fixes"** → tüm bulgular `docs/CODE-REVIEW-FIXES.md`
+  kapsamında TDD ile düzeltildi (C1/C2, I3-I7, M1-M8)
 
-**Test:** Yeni biri README'den kurup çalıştırabilir.
+**Kod incelemesi kararları (kullanıcı onayı):**
+- `MIN_FOLLOWERS` yalnızca bilgi amaçlıdır — uygulama filtreleme yapmaz,
+  sabit `config/streamers.json` listesi dinlenir
+- Gün dosyasının her push'ta tamamen yeniden yazılmasına bağlı repo
+  büyümesi **kabul edildi** (şartname yolu `/chatlogs/username/year/month/day`
+  korunur; içerik değişmediyse push atlanır, GitHub delta sıkıştırması
+  gerçek büyümeyi sınırlar)
+- `createCollector` (Faz 4 şartname artefaktı) korunur; `createApp` kendi
+  buffer'ını kullanır (kısmi hata durumunda yalnızca pending geri
+  alınabilmesi için) — bkz. `docs/CODE-REVIEW-FIXES.md`
+
+**Test:** `npm test` → **141/141 test geçti** (0 başarısız; 117 mevcut +
+24 yeni inceleme düzeltmesi testi). Fresh-clone kurulum + `npm test`
+doğrulandı; eksik `.env` ile başlatma temiz şekilde exit 1 verir.

@@ -338,3 +338,142 @@ describe("mock WebSocket: publication işleme", () => {
     assert.equal(instances.every((c) => c.disconnectCalls >= 1), true, "hepsi kapatılmalı");
   });
 });
+
+describe("mock WebSocket: yeniden deneme ve kapanış (inceleme I3/I7)", () => {
+  const channelCallsOf = (fetchMock) =>
+    fetchMock.calls.filter((c) => c.url.includes("/api/v2/channels/")).length;
+
+  test("geçici hata (503) yeniden denenir ve bağlantı kurulur", async () => {
+    const base = makeFetchMock();
+    let channelCalls = 0;
+    globalThis.fetch = async (url, opts = {}) => {
+      if (String(url).includes("/api/v2/channels/")) {
+        channelCalls++;
+        if (channelCalls === 1) {
+          return { ok: false, status: 503, json: async () => ({ message: "unavailable" }) };
+        }
+      }
+      return base.impl(url, opts);
+    };
+    const { factory, instances } = makeCentrifugeFactory();
+    const cap = captureConsole();
+
+    try {
+      const { createListener } = await import("../src/kick/listener.js");
+      const listener = createListener(["testchan"], () => {}, {
+        centrifugeFactory: factory,
+        retryDelayMs: 1,
+      });
+      const handle = await listener.clients.get("testchan");
+
+      assert.ok(handle, "yeniden deneme sonrası bağlanmalı");
+      assert.equal(channelCalls, 2, "1 başarısız + 1 başarılı deneme");
+      assert.equal(instances.length, 1, "tek bağlantı kurulur");
+      assert.ok(
+        cap.errors.some((e) => e.includes("yeniden denenecek") && e.includes("testchan")),
+        `yeniden deneme logu beklenirdi: ${JSON.stringify(cap.errors)}`
+      );
+      listener.disconnect();
+    } finally {
+      cap.restore();
+    }
+  });
+
+  test("404 yeniden denenmez (kalıcı hata, tek deneme)", async () => {
+    const fetchMock = makeFetchMock({ channelStatus: 404 });
+    globalThis.fetch = fetchMock.impl;
+    const { factory } = makeCentrifugeFactory();
+    const cap = captureConsole();
+
+    try {
+      const { createListener } = await import("../src/kick/listener.js");
+      const listener = createListener(["yokkanal"], () => {}, {
+        centrifugeFactory: factory,
+        retryDelayMs: 1,
+      });
+      const handle = await listener.clients.get("yokkanal");
+
+      assert.equal(handle, null);
+      assert.equal(channelCallsOf(fetchMock), 1, "404 tek denemede kalmalı");
+      listener.disconnect();
+    } finally {
+      cap.restore();
+    }
+  });
+
+  test("maks deneme sınırında handle null döner", async () => {
+    const fetchMock = makeFetchMock({ channelStatus: 503 });
+    globalThis.fetch = fetchMock.impl;
+    const { factory, instances } = makeCentrifugeFactory();
+    const cap = captureConsole();
+
+    try {
+      const { createListener } = await import("../src/kick/listener.js");
+      const listener = createListener(["duskanal"], () => {}, {
+        centrifugeFactory: factory,
+        retryDelayMs: 1,
+        maxConnectRetries: 2,
+      });
+      const handle = await listener.clients.get("duskanal");
+
+      assert.equal(handle, null, "sınır dolunca handle null");
+      assert.equal(channelCallsOf(fetchMock), 3, "1 + 2 yeniden deneme");
+      assert.equal(instances.length, 0, "bağlantı hiç kurulmamalı");
+      listener.disconnect();
+    } finally {
+      cap.restore();
+    }
+  });
+
+  test("connect sürerken disconnect → kurulan WS anında kapatılır (sızıntı yok)", async () => {
+    let releaseChannel;
+    const gate = new Promise((r) => (releaseChannel = r));
+    const base = makeFetchMock();
+    globalThis.fetch = async (url, opts = {}) => {
+      if (String(url).includes("/api/v2/channels/")) await gate;
+      return base.impl(url, opts);
+    };
+    const { factory, instances } = makeCentrifugeFactory();
+
+    const { createListener } = await import("../src/kick/listener.js");
+    const listener = createListener(["testchan"], () => {}, {
+      centrifugeFactory: factory,
+      retryDelayMs: 1,
+    });
+
+    listener.disconnect(); // bağlantı hâlâ kuruluyor
+    releaseChannel();
+    const handle = await listener.clients.get("testchan");
+
+    assert.equal(handle, null, "durdurulmuş dinleyiciye handle verilmez");
+    assert.equal(instances.length, 1, "bağlantı kurulmuş olabilir ama...");
+    assert.equal(instances[0].disconnectCalls, 1, "...anında kapatılmalı (WS sızıntısı yok)");
+  });
+
+  test("retry sırasında disconnect → denemeler durur, hata loglanmaz", async () => {
+    const fetchMock = makeFetchMock({ channelStatus: 503 });
+    globalThis.fetch = fetchMock.impl;
+    const { factory } = makeCentrifugeFactory();
+    const cap = captureConsole();
+
+    try {
+      const { createListener } = await import("../src/kick/listener.js");
+      const listener = createListener(["testchan"], () => {}, {
+        centrifugeFactory: factory,
+        retryDelayMs: 50,
+        maxConnectRetries: 100,
+      });
+
+      await new Promise((r) => setTimeout(r, 10)); // ilk deneme başarısız, bekliyor
+      listener.disconnect();
+      const handle = await listener.clients.get("testchan");
+
+      assert.equal(handle, null);
+      // denemeler kesilmiş olmalı: uzun bekleme tamamlanmadan promise çözülmeli
+      assert.equal(fetchMock.calls.filter((c) => c.url.includes("/channels/")).length <= 2, true);
+      assert.ok(!cap.errors.some((e) => e.includes("Bağlantı hatası")), "durdurma hata gibi loglanmamalı");
+    } finally {
+      cap.restore();
+    }
+  });
+});

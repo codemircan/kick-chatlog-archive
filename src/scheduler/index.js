@@ -87,7 +87,9 @@ export async function collectPendingLogs(baseDir = DEFAULT_BASE_DIR) {
  * @param {string} [options.baseDir] - yerel staging kökü
  * @param {boolean} [options.cleanup] - push sonrası eski gün dosyalarını sil
  * @param {object} [options.logger]
- * @returns {Promise<{pushed: number, failed: number, errors: Array<{path: string, error: string}>, files: Array<{repoPath: string, sha: string, commitSha: string}>}>}
+ * @returns {Promise<{pushed: number, skipped: number, failed: number, errors: Array<{path: string, error: string}>, files: Array<{repoPath: string, sha: string, commitSha: string}>}>}
+ *   `skipped`: uzak içerik zaten güncel olduğu için yazımı atlanan dosyalar
+ *   (pushed'a dahildir — başarı sayılırlar)
  * @throws {Error} pusher yoksa
  */
 export async function pushPendingLogs({ pusher, baseDir = DEFAULT_BASE_DIR, cleanup = false, logger = console } = {}) {
@@ -96,7 +98,7 @@ export async function pushPendingLogs({ pusher, baseDir = DEFAULT_BASE_DIR, clea
   }
 
   const files = await collectPendingLogs(baseDir);
-  const results = { pushed: 0, failed: 0, errors: [], files: [] };
+  const results = { pushed: 0, skipped: 0, failed: 0, errors: [], files: [] };
   if (files.length === 0) return results;
 
   // Grup durumu: kanal + gün (cleanup için tam grup başarısı gerekli)
@@ -124,9 +126,14 @@ export async function pushPendingLogs({ pusher, baseDir = DEFAULT_BASE_DIR, clea
       const message = buildCommitMessage(f.channel, `${f.date}T00:00:00Z`);
       const res = await pusher.pushFile(f.repoPath, content, message);
       results.pushed++;
-      results.files.push({ repoPath: f.repoPath, sha: res.sha, commitSha: res.commitSha });
+      if (res?.skipped) {
+        results.skipped++;
+        logger.log?.(`⏭ Güncel, atlandı: ${f.repoPath}`);
+      } else {
+        results.files.push({ repoPath: f.repoPath, sha: res.sha, commitSha: res.commitSha });
+        logger.log?.(`📤 Push: ${f.repoPath}`);
+      }
       groups.get(key).pushedCount = (groups.get(key).pushedCount ?? 0) + 1;
-      logger.log?.(`📤 Push: ${f.repoPath}`);
     } catch (err) {
       results.failed++;
       results.errors.push({ path: f.repoPath, error: err.message });

@@ -67,6 +67,9 @@ export function toBase64(content) {
 
 /**
  * Yol parametresini doğrular (path traversal koruması).
+ * Kontrol alt dizi ("..") değil SEGMENT bazlı yapılır: "a..b" gibi
+ * geçerli adlar reddedilmez, "."/".." segmentleri reddedilir.
+ *
  * @param {string} path
  * @throws {Error}
  */
@@ -74,11 +77,11 @@ function assertValidPath(path) {
   if (typeof path !== "string" || path.length === 0) {
     throw new Error("path bir string olmalı");
   }
-  if (path.startsWith("/") || path.includes("\\") || path.includes("..")) {
+  if (path.startsWith("/") || path.includes("\\")) {
     throw new Error(`Geçersiz repo yolu: ${JSON.stringify(path)}`);
   }
   const segments = path.split("/");
-  if (segments.some((s) => !PATH_SEGMENT_RE.test(s))) {
+  if (segments.some((s) => s === "." || s === ".." || !PATH_SEGMENT_RE.test(s))) {
     throw new Error(`Geçersiz repo yolu: ${JSON.stringify(path)}`);
   }
 }
@@ -116,6 +119,154 @@ function mapError(err) {
   }
   mapped.cause = err;
   return mapped;
+}
+
+/**
+ * Uzak dosyanın metnini okur.
+ * Contents API büyük dosyalarda (>1 MB) içerik döndürmez → Git Blob API'ye düşülür.
+ *
+ * @param {object} client
+ * @param {string} owner
+ * @param {string} repo
+ * @param {string} path
+ * @param {{sha?: string, content?: string, encoding?: string}} data
+ * @returns {Promise<string>}
+ */
+async function readRemoteContent(client, owner, repo, path, data) {
+  if (data?.encoding === "base64" && typeof data.content === "string" && data.content.length > 0) {
+    return Buffer.from(data.content, "base64").toString("utf-8");
+  }
+  if (data?.sha) {
+    let blob;
+    try {
+      ({ data: blob } = await client.request("GET /repos/{owner}/{repo}/git/blobs/{sha}", {
+        owner,
+        repo,
+        sha: data.sha,
+      }));
+    } catch (err) {
+      throw mapError(err);
+    }
+    if (blob?.encoding === "base64" && typeof blob.content === "string") {
+      return Buffer.from(blob.content, "base64").toString("utf-8"); // boş dosya da geçerli
+    }
+  }
+  throw new Error(`Uzak dosya içeriği okunamadı (${path})`);
+}
+
+/**
+ * JSON array metnini ayrıştırır; bozuksa birleştirmeyi reddeder
+ * (uzak dosya asla ezilmez — hata fırlatılır).
+ *
+ * @param {string} text
+ * @param {string} side - "uzak" | "yerel"
+ * @returns {object[]}
+ */
+function parseJsonArray(text, side) {
+  try {
+    const parsed = JSON.parse(text);
+    if (!Array.isArray(parsed)) throw new Error("array değil");
+    return parsed;
+  } catch (err) {
+    throw new Error(`messages.json ${side} tarafı geçersiz, birleştirilemedi: ${err.message}`);
+  }
+}
+
+/**
+ * Çoklu birleşim (multiset union): her mesaja ait örnek sayısı
+ * max(uzak, yerel) olur — ne uzaktaki ne de yereldeki kaybolur,
+ * ne de çoğaltılır.
+ *
+ * @param {object[]} remote
+ * @param {object[]} local
+ * @returns {object[]}
+ */
+function unionMessages(remote, local) {
+  const key = (m) => JSON.stringify(m);
+  const counts = new Map();
+  const merged = [...remote];
+  for (const m of remote) {
+    counts.set(key(m), (counts.get(key(m)) ?? 0) + 1);
+  }
+  const localSeen = new Map();
+  for (const m of local) {
+    const k = key(m);
+    const seen = localSeen.get(k) ?? 0;
+    localSeen.set(k, seen + 1);
+    const remoteCount = counts.get(k) ?? 0;
+    if (seen >= remoteCount) {
+      // bu örneğin uzakta karşılığı yok → ekle
+      merged.push(m);
+      counts.set(k, remoteCount + 1);
+    }
+  }
+  return merged;
+}
+
+/**
+ * messages.json birleşimi: uzak ∪ yerel (çoklu birleşim), pretty-print.
+ *
+ * @param {string} remoteText
+ * @param {string} localText
+ * @returns {string}
+ */
+function mergeJsonContent(remoteText, localText) {
+  const remote = parseJsonArray(remoteText, "uzak");
+  const local = parseJsonArray(localText, "yerel");
+  return `${JSON.stringify(unionMessages(remote, local), null, 2)}\n`;
+}
+
+/** Metni satırlara böler (trailing newline artefactı hariç). */
+function splitLines(text) {
+  if (text === "") return [];
+  const lines = text.split("\n");
+  if (lines.at(-1) === "") lines.pop();
+  return lines;
+}
+
+/**
+ * messages.md birleşimi: uzak satırlar korunur, yereldeki yeni satırlar
+ * eklenir (aynı satırdan max örnek sayısı).
+ *
+ * @param {string} remoteText
+ * @param {string} localText
+ * @returns {string}
+ */
+function mergeMarkdownContent(remoteText, localText) {
+  const remoteLines = splitLines(remoteText);
+  const counts = new Map();
+  for (const line of remoteLines) {
+    counts.set(line, (counts.get(line) ?? 0) + 1);
+  }
+  const merged = [...remoteLines];
+  const localSeen = new Map();
+  for (const line of splitLines(localText)) {
+    const seen = localSeen.get(line) ?? 0;
+    localSeen.set(line, seen + 1);
+    const remoteCount = counts.get(line) ?? 0;
+    if (seen >= remoteCount) {
+      merged.push(line);
+      counts.set(line, remoteCount + 1);
+    }
+  }
+  return merged.length > 0 ? `${merged.join("\n")}\n` : "";
+}
+
+/**
+ * Dosya adına göre uzak + yerel içeriği birleştirir.
+ * messages.json / messages.md birleştirilir; diğer dosyalar yerel
+ * içerikle devam eder (içerik aynıysa skip yine de uygulanır).
+ *
+ * @param {string} path
+ * @param {string} remoteText
+ * @param {string} localText
+ * @returns {string}
+ */
+function mergeContent(path, remoteText, localText) {
+  const name = path.split("/").at(-1);
+  if (name === "messages.json") return mergeJsonContent(remoteText, localText);
+  if (name === "messages.md") return mergeMarkdownContent(remoteText, localText);
+  return localText;
 }
 
 /**
@@ -165,21 +316,54 @@ export function createPusher({ token, owner, repo, octokit } = {}) {
   /**
    * Dosyayı oluşturur veya günceller.
    *
+   * Güncelleme öncesi uzak dosya okunur ve birleştirilir:
+   *   - messages.json → uzak ∪ yerel (örnek sayısı max)
+   *   - messages.md   → uzak satırlar + yerel yeni satırlar
+   *   - diğerleri      → yerel içerik
+   * Birleşim uzak içerikle aynıysa PUT ATLANIR (`skipped: true`) —
+   * böylece GitHub arşivi hiçbir koşulda küçülmez ve boş commit olmaz.
+   *
    * @param {string} path - repo içi yol (örn: chatlogs/xqc/2026/12/03/messages.json)
    * @param {string} content - dosya içeriği (UTF-8 metin)
    * @param {string} message - commit mesajı
-   * @returns {Promise<{ok: true, path: string, sha: string, commitSha: string, created: boolean}>}
-   * @throws {Error} API/validasyon hatalarında açıklayıcı mesaj
+   * @returns {Promise<{ok: true, path: string, sha: string, commitSha: string, created: boolean, skipped?: boolean}>}
+   *   `skipped: true` → uzak içerik zaten güncel, yazım yapılmadı
+   * @throws {Error} API/validasyon/birleştirme hatalarında açıklayıcı mesaj
    */
   async function pushFile(path, content, message) {
     assertValidPath(path);
     if (typeof message !== "string" || message.length === 0) {
       throw new Error("message bir string olmalı");
     }
-    const body = toBase64(content);
+    if (typeof content !== "string") {
+      throw new Error("content bir string olmalı");
+    }
 
-    const sha = await getFileSha(path);
+    // Uzak dosyayı oku (yoksa null → create)
+    let remote = null;
+    try {
+      const { data } = await client.request("GET /repos/{owner}/{repo}/contents/{path}", {
+        owner,
+        repo,
+        path,
+      });
+      remote = data ?? null;
+    } catch (err) {
+      if (err?.status === 404) remote = null;
+      else throw mapError(err);
+    }
 
+    let finalContent = content;
+    if (remote) {
+      const remoteText = await readRemoteContent(client, owner, repo, path, remote);
+      finalContent = mergeContent(path, remoteText, content);
+      if (finalContent === remoteText) {
+        // Uzak içerik zaten kapsayıcı → yazma (arşiv küçülmez, commit gerekmez)
+        return { ok: true, path, sha: remote.sha ?? "", commitSha: "", created: false, skipped: true };
+      }
+    }
+
+    const body = toBase64(finalContent);
     try {
       const { data } = await client.request("PUT /repos/{owner}/{repo}/contents/{path}", {
         owner,
@@ -187,14 +371,14 @@ export function createPusher({ token, owner, repo, octokit } = {}) {
         path,
         message,
         content: body,
-        ...(sha ? { sha } : {}),
+        ...(remote?.sha ? { sha: remote.sha } : {}),
       });
       return {
         ok: true,
         path,
         sha: data?.content?.sha ?? "",
         commitSha: data?.commit?.sha ?? "",
-        created: !sha,
+        created: !remote,
       };
     } catch (err) {
       throw mapError(err);

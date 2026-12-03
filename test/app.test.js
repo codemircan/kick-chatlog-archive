@@ -364,6 +364,81 @@ describe("pushJob", () => {
   });
 });
 
+// ---- kısmi flush + push/flush sıralaması (inceleme düzeltmeleri) --------
+
+describe("inceleme düzeltmeleri: flush", () => {
+  test("kısmi yazım hatasında yalnızca yazılmayan mesajlar geri alınır (C1)", async () => {
+    let failOnce = true;
+    const writeImpl = async (msgs) => {
+      if (failOnce) {
+        failOnce = false;
+        const err = new Error("ikinci grup başarısız");
+        err.writtenMessages = msgs.slice(0, 1);
+        err.pendingMessages = msgs.slice(1);
+        throw err;
+      }
+      return { total: msgs.length, files: [] };
+    };
+    const { app, deps } = await makeApp({ messageLimit: 3, writeImpl });
+    app.start();
+
+    app.handleMessage(msg("xqc", "a", "1"));
+    app.handleMessage(msg("xqc", "b", "2"));
+    app.handleMessage(msg("xqc", "c", "3")); // eşik → flush → kısmi hata
+    await tick();
+
+    assert.equal(app.stats.writeErrors, 1);
+    assert.equal(app.stats.buffered, 2, "yalnızca yazılmayan 2 mesaj geri alınmalı");
+    assert.equal(app.stats.flushedMessages, 1, "kısmen yazılmış mesaj sayılmalı");
+
+    await app.flush();
+
+    assert.equal(deps.calls.write.length, 1, "ilk deneme hataydı, başarılı çağrı kaydına girmez");
+    assert.deepEqual(
+      deps.calls.write[0].msgs.map((m) => m.user),
+      ["b", "c"],
+      "yalnızca pending mesajlar tekrar yazılır (çoğalma yok)"
+    );
+    assert.equal(app.stats.buffered, 0);
+    assert.equal(app.stats.flushedMessages, 3, "toplam: 1 kısmi + 2 tam");
+  });
+
+  test("pushLogs sürerken paralel flush push bitene kadar bekler (I6)", async () => {
+    let releasePush;
+    const pushGate = new Promise((r) => (releasePush = r));
+    const events = [];
+    const pushImpl = async () => {
+      events.push("push-start");
+      await pushGate;
+      events.push("push-end");
+      return { pushed: 1, failed: 0, errors: [], files: [] };
+    };
+    const { app, deps } = await makeApp({ pushImpl });
+    app.start();
+    app.handleMessage(msg("xqc", "a", "1"));
+
+    const pushPromise = app.runPush(); // ön flush (write) + pushLogs kapıda
+    await tick();
+    assert.deepEqual(events, ["push-start"], "pushLogs başlamış olmalı");
+    assert.equal(deps.calls.write.length, 1, "pre-push flush tamam");
+
+    app.handleMessage(msg("xqc", "b", "2")); // push sürerken gelir
+    const flushPromise = app.flush();
+    await new Promise((r) => setTimeout(r, 30));
+    assert.equal(deps.calls.write.length, 1, "push bitmeden yeni yazım olmamalı");
+    assert.equal(app.stats.buffered, 1);
+
+    releasePush();
+    await pushPromise;
+    await flushPromise;
+
+    assert.deepEqual(events, ["push-start", "push-end"]);
+    assert.deepEqual(deps.order, ["write", "push", "write"], "sıra: flush → push → flush");
+    assert.equal(deps.calls.write[1].msgs.length, 1, "push sonrası flush yazdı");
+    assert.equal(app.stats.buffered, 0);
+  });
+});
+
 // ---- stop ---------------------------------------------------------------
 
 describe("app.stop", () => {

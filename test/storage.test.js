@@ -1,6 +1,6 @@
 import { test, describe, after } from "node:test";
 import assert from "node:assert/strict";
-import { mkdtemp, readFile, rm, stat } from "node:fs/promises";
+import { mkdtemp, mkdir, readdir, readFile, rm, stat, writeFile } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 
@@ -216,6 +216,92 @@ describe("appendMessages", () => {
       stat(join(base, "paymoneywubby", "2026", "12", "02")),
       { code: "ENOENT" }
     );
+  });
+});
+
+describe("appendMessages dayanıklılık (inceleme C1)", () => {
+  const silent = { log() {}, error() {} };
+
+  test("bozuk messages.json karantinaya alınır, append sıfırdan devam eder", async () => {
+    const { appendMessages } = await import("../src/storage/writer.js");
+    const base = await makeTempBase();
+    const dir = join(base, "paymoneywubby", "2026", "12", "02");
+    await mkdir(dir, { recursive: true });
+    const corrupt = '{"yarım json';
+    await writeFile(join(dir, "messages.json"), corrupt, "utf-8");
+
+    const result = await appendMessages([MSG], { baseDir: base, logger: silent });
+
+    assert.equal(result.total, 1);
+    const parsed = JSON.parse(await readFile(join(dir, "messages.json"), "utf-8"));
+    assert.deepEqual(parsed, [MSG], "append temiz array ile devam etmeli");
+
+    const entries = await readdir(dir);
+    const quarantine = entries.find((f) => f.startsWith("messages.json.corrupt-"));
+    assert.ok(quarantine, `karantina dosyası beklenirdi: ${entries.join(", ")}`);
+    assert.equal(await readFile(join(dir, quarantine), "utf-8"), corrupt, "orijinal içerik korunmalı");
+  });
+
+  test("array olmayan messages.json da karantinaya alınır", async () => {
+    const { appendMessages } = await import("../src/storage/writer.js");
+    const base = await makeTempBase();
+    const dir = join(base, "paymoneywubby", "2026", "12", "02");
+    await mkdir(dir, { recursive: true });
+    const corrupt = '{"array_degil": true}';
+    await writeFile(join(dir, "messages.json"), corrupt, "utf-8");
+
+    await appendMessages([MSG], { baseDir: base, logger: silent });
+
+    const parsed = JSON.parse(await readFile(join(dir, "messages.json"), "utf-8"));
+    assert.deepEqual(parsed, [MSG]);
+    const entries = await readdir(dir);
+    assert.ok(
+      entries.some((f) => f.startsWith("messages.json.corrupt-")),
+      `karantina beklenirdi: ${entries.join(", ")}`
+    );
+  });
+
+  test("kısmi grup hatasında hata writtenMessages/pendingMessages taşır", async () => {
+    const { appendMessages } = await import("../src/storage/writer.js");
+    const base = await makeTempBase();
+    // ikinci kanal yolunu dosya yap → mkdir başarısız olur
+    await writeFile(join(base, "yolkanal"), "blocked", "utf-8");
+
+    const m1 = MSG;
+    const m2 = { ...MSG, channel: "yolkanal", user: "ikinci" };
+
+    await assert.rejects(
+      () => appendMessages([m1, m2], { baseDir: base, logger: silent }),
+      (err) => {
+        assert.ok(Array.isArray(err.pendingMessages), "pendingMessages zorunlu");
+        assert.ok(Array.isArray(err.writtenMessages), "writtenMessages zorunlu");
+        assert.deepEqual(
+          err.pendingMessages.map((m) => m.channel),
+          ["yolkanal"],
+          "yalnızca yazılmayan mesajlar pending"
+        );
+        assert.deepEqual(
+          err.writtenMessages.map((m) => m.channel),
+          ["paymoneywubby"],
+          "yazılan mesajlar written"
+        );
+        return true;
+      }
+    );
+
+    const first = JSON.parse(
+      await readFile(join(base, "paymoneywubby", "2026", "12", "02", "messages.json"), "utf-8")
+    );
+    assert.equal(first.length, 1, "ilk grup gerçekten yazılmış olmalı");
+  });
+
+  test("başarılı yazımda geçici (tmp) dosya kalmaz", async () => {
+    const { appendMessages } = await import("../src/storage/writer.js");
+    const base = await makeTempBase();
+    await appendMessages([MSG], { baseDir: base, logger: silent });
+
+    const entries = await readdir(join(base, "paymoneywubby", "2026", "12", "02"));
+    assert.deepEqual(entries.sort(), ["messages.json", "messages.md"]);
   });
 });
 

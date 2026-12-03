@@ -144,4 +144,36 @@ describe("config module", () => {
       writeFileSync(streamersPath, original);
     }
   });
+
+  test("PUSH_INTERVAL_MINUTES doğrulanır (1-59 tam sayı)", async () => {
+    process.env.GITHUB_TOKEN = "ghp_test123";
+    process.env.GITHUB_REPO_OWNER = "testuser";
+    process.env.GITHUB_REPO_NAME = "chatlogs";
+    const { loadConfig } = await import("../src/config/index.js");
+
+    for (const bad of ["abc", "0", "60", "15.5", "-1", "  "]) {
+      process.env.PUSH_INTERVAL_MINUTES = bad;
+      assert.throws(() => loadConfig(), /PUSH_INTERVAL_MINUTES/, `değer: ${JSON.stringify(bad)}`);
+    }
+
+    process.env.PUSH_INTERVAL_MINUTES = "15";
+    assert.doesNotThrow(() => loadConfig());
+  });
+
+  test("MIN_FOLLOWERS doğrulanır (0 ve üzeri tam sayı)", async () => {
+    process.env.GITHUB_TOKEN = "ghp_test123";
+    process.env.GITHUB_REPO_OWNER = "testuser";
+    process.env.GITHUB_REPO_NAME = "chatlogs";
+    const { loadConfig } = await import("../src/config/index.js");
+
+    for (const bad of ["abc", "-5", "3.5", "1e3"]) {
+      process.env.MIN_FOLLOWERS = bad;
+      assert.throws(() => loadConfig(), /MIN_FOLLOWERS/, `değer: ${JSON.stringify(bad)}`);
+    }
+
+    process.env.MIN_FOLLOWERS = "0";
+    assert.equal(loadConfig().minFollowers, 0);
+    process.env.MIN_FOLLOWERS = "5000";
+    assert.equal(loadConfig().minFollowers, 5000);
+  });
 });

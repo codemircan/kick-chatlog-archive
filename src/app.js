@@ -48,6 +48,7 @@ function assertConfig(config) {
  * @param {object} [options.logger]
  * @param {number} [options.flushIntervalMs] - buffer flush aralığı (varsayılan 30 sn)
  * @param {number} [options.messageLimit] - otomatik flush eşiği (varsayılan 200)
+ * @param {boolean} [options.logMessages] - gelen her mesajı logla (varsayılan true)
  * @returns {{ start: Function, stop: Function, handleMessage: Function,
  *            runPush: Function, flush: Function, stats: object,
  *            started: boolean, expression: string }}
@@ -64,6 +65,7 @@ export function createApp({
   logger = console,
   flushIntervalMs = 30_000,
   messageLimit = 200,
+  logMessages = true,
 } = {}) {
   assertConfig(config);
 
@@ -93,13 +95,28 @@ export function createApp({
   let lastPush = null;
   let started = false;
 
-  // Flush'leri sıralar: timer + pushJob + stop aynı anda koşamaz
-  // (appendMessages read-modify-write → eşzamanlı yazım kaybı olmasın)
+  // Flush ve push TEK kuyrukta sıralanır: timer + pushJob + stop aynı anda
+  // koşamaz (appendMessages read-modify-write → eşzamanlı yazım kaybı olmasın;
+  // push da staging okurken flush'ın dosyaları yeniden yazması önlenir).
   let flushChain = Promise.resolve();
+
+  /** Görevi sıraya alır; sıradaki görev öncekiler bitince koşar. */
+  function enqueue(task) {
+    const run = flushChain.then(task, task);
+    flushChain = run.then(
+      () => {},
+      () => {}
+    );
+    return run;
+  }
 
   /**
    * Buffer'daki mesajları diske yazar.
-   * Hata durumunda batch buffer başına GERİ KOYULUR (sıra korunur).
+   *
+   * Hata durumunda: hata `pendingMessages` taşıyorsa (kısmi başarı —
+   * writer hangi grupların yazıldığını bildirir) yalnızca YAZILMAYAN
+   * mesajlar buffer'a geri alınır (yazılanlar tekrar yazılmaz → çoğalma yok).
+   * Taşıyorsa tüm batch geri alınır.
    * @returns {Promise<{total: number, files: Array}>}
    */
   async function doFlush() {
@@ -109,36 +126,45 @@ export function createApp({
     const batch = buffer;
     buffer = [];
     try {
-      const res = await writeMessages(batch, { baseDir });
+      const res = await writeMessages(batch, { baseDir, logger });
       stats.flushes++;
       stats.flushedMessages += res?.total ?? batch.length;
       logger.log?.(`💾 ${res?.total ?? batch.length} mesaj diske yazıldı (${res?.files?.length ?? "?"} dosya)`);
       return res;
     } catch (err) {
-      buffer = batch.concat(buffer); // sıra korunarak geri al
+      const pending = Array.isArray(err.pendingMessages) ? err.pendingMessages : batch;
+      const writtenCount = batch.length - pending.length;
+      buffer = pending.concat(buffer); // sıra korunarak geri al
       stats.writeErrors++;
-      logger.error?.(`✖ Yazım hatası (${batch.length} mesaj buffer'a geri alındı): ${err.message}`);
+      if (writtenCount > 0) {
+        stats.flushedMessages += writtenCount;
+        logger.error?.(
+          `✖ Kısmi yazım: ${writtenCount} mesaj yazıldı, ${pending.length} mesaj buffer'a geri alındı: ${err.message}`
+        );
+      } else {
+        logger.error?.(`✖ Yazım hatası (${batch.length} mesaj buffer'a geri alındı): ${err.message}`);
+      }
       throw err;
     }
   }
 
   /** Serialize edilmiş flush. */
   function flush() {
-    const run = flushChain.then(doFlush, doFlush);
-    flushChain = run.then(
-      () => {},
-      () => {}
-    );
-    return run;
+    return enqueue(doFlush);
   }
 
   /**
-   * Push çevrimi: önce buffer'ı diske yazar, sonra GitHub'a push eder.
+   * Push çevrimi: kuyruğa girer, sıra gelince önce buffer'ı diske yazar,
+   * sonra GitHub'a push eder — flush ile asla üst üste koşmaz (I6).
+   *
+   * Not: runPush de aynı kuyruğa girer; scheduler'ın in-flight kilidiyle
+   * çakışan bir paralellik kalmaz.
+   *
    * Hatalar scheduler tarafından loglanır (job sarmalayıcısı yutar).
    */
   async function pushJob() {
-    const run = (async () => {
-      await flush();
+    const run = enqueue(async () => {
+      await doFlush();
       const res = await pushLogs({ pusher, baseDir, cleanup: true, logger });
       stats.pushes++;
       stats.pushedFiles += res?.pushed ?? 0;
@@ -147,7 +173,7 @@ export function createApp({
         `📤 Push tamamlandı: ${res?.pushed ?? 0} dosya${res?.failed ? `, ${res.failed} başarısız` : ""}`
       );
       return res;
-    })();
+    });
     lastPush = run;
     try {
       return await run;
@@ -164,7 +190,9 @@ export function createApp({
     if (!msg || typeof msg !== "object") return;
     stats.messages++;
     buffer.push(msg);
-    logger.log?.(`[${msg.channel}] ${msg.user}: ${msg.message}`);
+    if (logMessages) {
+      logger.log?.(`[${msg.channel}] ${msg.user}: ${msg.message}`);
+    }
     if (buffer.length >= messageLimit) {
       flush().catch(() => {}); // hata doFlush içinde loglandı
     }
