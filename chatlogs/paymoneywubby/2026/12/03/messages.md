@@ -1,0 +1,42 @@
+# paymoneywubby — 2026-12-03
+
+- `06:02:41` **johnPressed**: bushcraft
+- `06:02:42` **Corgoshorts**: how many days can we get Wubby to camp
+- `06:02:42` **Erriusgloom**: congrats, I did that in my backyard in alaska
+- `06:02:43` **Fruitybois**: shes got a chance
+- `06:02:44` **Euphemysticism**: That's how the other lady got frostbite
+- `06:02:44` **BeMyFriendIAmTall**: [emote:5747996:collectiblesGoldenKEKW]
+- `06:02:44` **ithinkimissmyfriends**: oh
+- `06:02:45` **docszoo**: She is SEVERELY compensating.
+- `06:02:46` **scopolameme**: you shaved your bushcraft?
+- `06:02:46` **TheVirus**: She seems really happy. 󠀡
+- `06:02:46` **mangojpeg**: she's about 5'1
+- `06:02:47` **Dripaholic**: one downsyndrome person in alone would go absolutely nuts
+- `06:02:48` **PollutedLife**: [emote:5747928:collectibles3Head]
+- `06:02:50` **prosthetic4skin**: she’s sweet tho. I hope she does well
+- `06:02:50` **M1r1cl3o5**: wheres the subtitles wubby???
+- `06:02:50` **mangojpeg**: s that green screened
+- `06:02:51` **DudeFromAus**: [emote:37226:KEKW]
+- `06:02:52` **ScarletOccasionally**: pause andy
+- `06:02:53` **BeMyFriendIAmTall**: god damn im slow thank you for walking me through it
+- `06:02:53` **Jordeon123**: Mass Effect ass background music
+- `06:02:53` **tahxik**: [emote:5748000:collectiblesGoldenKEKLEO]
+- `06:02:54` **COLESLAW_PORTER**: she looks normal sixe
+- `06:02:54` **CallMePDubs**: def storing extra chromosomes for the winter
+- `06:02:55` **trevor_trevor_trevor**: bush skills, so 80s
+- `06:02:55` **Sherwin93**: [emote:5748003:collectiblesGoldenLULW]
+- `06:02:55` **TheSnowFoxOfMI**: Just spit my drink out [emote:37226:KEKW]
+- `06:02:56` **JoshEvergreen**: W
+- `06:02:57` **FrostMraz**: wubby I’ve been flirting with my 41 year old coworker idk if I should continue
+- `06:02:57` **Vinniesmooth**: BUT SHES SMOL
+- `06:02:57` **SmallMagicalFrog**: handicapable @paymoneywubby
+- `06:02:57` **toastedflo**: im surprised she doesnt have dreads
+- `06:02:58` **Myco_Caine**: id like to craft her bush, if you know what i mean
+- `06:02:58` **Swag_bridges**: mhm
+- `06:02:59` **mangojpeg**: is that green screened
+- `06:02:59` **Cocobee**: [emote:5747974:collectiblesmonkaStare]
+- `06:02:59` **thalooza**: fish is nasty as fuck
+- `06:02:59` **Candy_Creature**: [emote:5756504:NODDERS]
+- `06:02:59` **Jfish24**: SHES DOWN
+- `06:02:59` **TrulyIgnorEnt**: [emote:5748032:collectibleswideNODDERS]
+- `06:02:59` **Fishtankwatcher**: radar
