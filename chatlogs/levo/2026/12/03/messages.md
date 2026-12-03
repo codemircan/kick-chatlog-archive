@@ -13,3 +13,333 @@
 - `16:14:42` **BRKRVN**: kesiliyor artık
 - `16:14:48` **Gryphon0**: Rise yeni sw de olacak mısın abi
 - `16:14:49` **Denzlili**: keslıyor
+- `16:15:06` **amasra**: ayarlamaklauğraşırlar mı yav uğraşsalar 80 cap gelince bidaha uğraşcaklar paşamlara zahmet olcak
+- `16:15:13` **yasirlafci**: ne zman acılıyyor
+- `16:15:14` **Beelzebubl**: 50k la dc flash :D
+- `16:15:19` **AnalizciPatates**: zaten yapması gereken işi yapınca helal olsun diyorlar şaka gib ya ulan zaten işini yapman gerekiyor diyeceğine Allah razı olsun diyorlar hahaha
+- `16:15:20` **thEVILLIDESTANI**: 15 ocak
+- `16:15:27` **Gryphon0**: @yasirlafci 15ocak
+- `16:15:31` **glynmaer**: 15 ocakta açılıyor rise online
+- `16:15:45` **FelagundFinrodd**: Şu oyunda para kazanma işi olmasın oyuncu bulamazsın​
+- `16:15:47` **Solkaren**: dc 10053 hatasi aliyorum duzenli. cozen oldu mu
+- `16:16:03` **4rapkatil1**: mmoların çoğu ondan oynanıyor
+- `16:16:11` **Solkaren**: pazarda
+- `16:16:13` **rick4w**: oha amk
+- `16:16:13` **aarw**: [emote:5470844:kickclassic]
+- `16:16:14` **Tehequ**: ntt forumu açıldı istersen oraya göz at
+- `16:16:20` **AliDede10**: bu gmlerin amk
+- `16:16:24` **Oduncukunduz**: Adamlar mastar olmuş artık
+- `16:16:28` **xCanko**: pazarda yaptılar bana
+- `16:16:31` **AliDede10**: hala koxper muhabbeti var ya
+- `16:16:32` **ALP4RSL4N**: Risede warior mu iyi mage mi la bilenler
+- `16:16:34` **Oduncukunduz**: master
+- `16:16:35` **Kharlas**: sunucuları sırayla sokuyorlar öyle salak sistemleri var bdw için bile
+- `16:16:41` **AnalizciPatates**: levo adam yayında chatten şikayet geliyor koxperları gösteriyor gm de yayını izlerken görüyor ve banlayınca helal olsun diyorlar zaten işi o ama yapılmadığı için serverdaki slotlar 3 haftardır can çekişiyor oyuncular sesini duyurabileceği yerde yayıncının chati oldu yazık oyuna ya çalışan düzgün çalışmıyor
+- `16:16:58` **felixlennor**: chara ne kadar harcadın levo
+- `16:17:01` **Srpheax**: private serverlerinde oyuncu hala var mı
+- `16:17:04` **Ssamet1**: DÜN CZ TOWN DA YAYINCIYA PARAZİT ATIYORLARDI CURE GELİYORDU YENİSİ GELİYORDU😂😂
+- `16:17:07` **Azizzooo**: ya bu amk kicki sürekli bendemi video refresh yapiyor
+- `16:17:13` **fpolatgf**: kazandık kutu vermedi :D
+- `16:17:14` **Kharlas**: [emote:37226:KEKW]
+- `16:17:14` **D3lik31**: Yav slotta farm atarken sizi DC ettirmemiz gibi bir olay yok. Ramleriniz şişiyor efekt yoğunluğundan dolayı. Sonunda DC oluyorsunuz. Ramlerinizin birbirileri ile olan uyumluluğunu değerlendirin önce. Sorun oyun kaynaklı.
+- `16:17:19` **Solkaren**: tamamdir nttnin formuna bakayim. Aksam aksam keyif yapmaya geldik ugrastigimiz seye bak
+- `16:17:26` **Kharlas**: kopxu güçlü olan kazanır
+- `16:17:29` **GasparCortez**: bu oyun böyle kanka şikayet etmenin bir anlamı yok 20 yıldır aynı kabullenmek lazım
+- `16:17:44` **Zhexq**: valla ben başlamadım kanka o yüzden
+- `16:17:50` **yasirlafci**: minyon paralar kazanan şirket yapacağı bi tane iş var onu da yapmıyor anca kazandılları paraya bakıyolar amk
+- `16:17:55` **humando93**: Cz'de zenginlerin mezesi, emc, k0xperın dalgası olmaktansa bırakmayı tercih ederim bu drop oranlarıyla. Kalanlara başarılar dilerim.
+- `16:17:56` **Kratutsa111**: rise başlayın
+- `16:17:56` **ALP4RSL4N**: o yüzden başlamadık kral
+- `16:18:00` **uptalatax**: @fpolatgf karşıya rakip gelmeden kazandıysan öyle oluyor
+- `16:18:05` **GasparCortez**: ben hiç oynamadım ama yıllardır oyunun izleyicisiyim hiçbir değişiklik fark göremedim
+- `16:18:08` **FrankLloydWright**: bu oyun czde tren çarlar gördü
+- `16:18:10` **Sueza7**: sen kafada silmisin gibi oyunu D:
+- `16:18:15` **thEVILLIDESTANI**: geçin rise'a amq boşa vaktinizi harcamaıyn burda
+- `16:18:16` **fpolatgf**: aynen şansıma bahtıma
+- `16:18:16` **Solkaren**: pazara +8 chitin ve enion bow +6 koymustum. sanirim benim fiyatlari sevmediler :D
+- `16:18:16` **glynmaer**: farm nasıl gidiyor
+- `16:18:27` **AliDede10**: ekonomik durumu rahat olan direkt çarını hazırlar 2 sene pk atar zevkini alır yarı fiyatına itemleri satar çıkar bu oyum böyle bir oyun
+- `16:18:31` **yasirlafci**: orda sorun yaşar mıyız
+- `16:18:31` **sharpmirage**: polemik olsun diye söylemiyorum yanlış anlama youtube da bi yayıncının vidrosunu izledim resmen gm ile birlikte slot dolasıp ban attılar sen o kadar dolastın 1 ban atmadılar ben bu yonetımden bısey anlamafım
+- `16:18:32` **Kratutsa111**: levo bynogame de niye rise ile ilgili hiç bişi yok
+- `16:18:32` **BelaOkuyan**: ben kendim ekran okuma makrosu yazdım c# dan banladılar dün gece beni. farm yapmadım, premium vardı afk iken genie görev yaparken pot bassın diye kendi yazdığım proğramı kullandım. sanırım ekran okuma dan dolayı yakalamışlar
+- `16:18:39` **thEVILLIDESTANI**: ne anlamda hacı
+- `16:18:48` **TVRoom**: [emote:5747988:collectiblespeepoPoint]
+- `16:18:49` **yunko0**: kaynak kodları sızdırılmış bir oyunda hile olmamasını beklemek gerçekçi değil ne yaparlarsa yapsınlar ko hep böyle olacak
+- `16:18:49` **Etobey34**: kaç günde
+- `16:18:55` **DrMiko341**: kameranın oraya bir tabloda basladıgın tarihi gün filan yazıp ne kadar kastın ne kastını yazsan güzel olmazmı :S
+- `16:18:55` **Rothpol**: worm farmı gelmez mi
+- `16:18:59` **zombie_ee**: [emote:5747899:collectiblesOkayChamp]
+- `16:18:59` **yasirlafci**: knight daki gibi ilgisizlik sunucu problemleri koxperlar falan
+- `16:19:01` **glynmaer**: böyle daha keyifli geliyordur levent oyun
+- `16:19:09` **1Hektor1**: etmez
+- `16:19:12` **SharL0**: eslantta satılıyor
+- `16:19:15` **PolatAlemdar3152**: Sağ alt köşede ki bowun oku var boşa yer kaplıyor gibi
+- `16:19:17` **berk802**: şu vıctoryden bi 20 tane bırıktırıncede bi şey verse bi işe yaramıyormu
+- `16:19:42` **avarel51**: mantıklı
+- `16:19:42` **ShaunaIsg0d**: emek server
+- `16:19:45` **jimmyqueishere**: farm tam chill işi
+- `16:19:45` **thEVILLIDESTANI**: koxper illa ki olur ama sen onu görüp raporlarsan adamlar ilgileniyor veya gördüklerinde banlıyorlar levo mesela cok feedback vermiştir oyuna yapımcılar da düzeltmiştir çoğunu
+- `16:19:46` **0sergen0**: server 3 veya 4 geçip satmaya gitti kutuyu [emote:37226:KEKW]
+- `16:19:48` **tembel**: izlemekte daha iyi farklı slotları denemek güzel
+- `16:19:49` **fpolatgf**: slotların dropları levala göre değişiyor mu ? chatte bilen var mı ?
+- `16:19:49` **Oduncukunduz**: citinleri bastık falanya çok sardı o bile
+- `16:19:49` **zeusGK**: bi ara ultima yada bakalım levo
+- `16:19:51` **Formaldehit**: oyunun metası bu zaten
+- `16:19:53` **Kharlas**: mp rec elde keyifler yerinde [emote:37226:KEKW]
+- `16:19:57` **TheLunatic8**: @Levo UTC, Jr, Bifrost vs etkinliklerden hangilerini en cok seviyosun
+- `16:20:03` **Ziyaann**: GB satışı kalksa cok guzel olmaz mı ıste
+- `16:20:08` **MelihBaBa69**: şuan hesap kaç tl eder Gb fiyatıyla birlikte
+- `16:20:08` **Sf3nkS**: rise gelince eğlenceden enerjiden yüzün hiç düşmez levom
+- `16:20:11` **1Hektor1**: zaten öyle kanlı pk farmdayken atılıyor millet musalat oluyor polemik felan xd
+- `16:20:12` **LuckySevenGUY**: savaş zamanı kecon tp nowa :)
+- `16:20:14` **Berkoof**: item yansa bile droptan gelen item ya kar olur ya zarar umrumuzda mı
+- `16:20:20` **tyfn1940**: pre ne zaman bitiyor levent
+- `16:20:21` **Jovians**: SC BASMADAN BDW KAZANMA HUZURU...
+- `16:20:23` **S0rryHealOwer1st**: şakasız mı farm yapıyor makara mı yapıyor beyler
+- `16:20:25` **tembel**: parası olanlar daha çok farm atıyor
+- `16:20:28` **psy4naut**: ben knightta leveling ve farm olayını beğeniyorum ama keşke keşke şu koxperlar haftalarca aynı spotta cezasız kasamasa işte. discorddan attılar şikayet ettim diye
+- `16:20:30` **xCandii**: 24 saatlik farm challenge gelir mi
+- `16:20:33` **Cancicek**: berkcanın botları düştü :DD
+- `16:20:33` **AliDede10**: şakasız farm
+- `16:20:35` **Kharlas**: ciddili farm atıyor
+- `16:20:40` **mehmetcancakrx**: tr oyuncuları alısmıs abi amelelige ne olursa olsun farma devam :d
+- `16:20:59` **Gryphon0**: Abi Rise yeni sw da olacak mısın
+- `16:21:05` **Formaldehit**: bdw masrafa gerek yokki senin char zaten scli gibi .d
+- `16:21:08` **assgharms**: sıfırdan serisi gelsin
+- `16:21:09` **Heinaxx**: ama herkesde öyle olsa güzel olurdu levo
+- `16:21:09` **GasparCortez**: en iyisini yapıyosun kanka hatta bence daha önceden böyle başlasan mentaller bu kadar kağıt olmazdı belki
+- `16:21:10` **MichaelMyersTr**: öyle daha cok sarıyo
+- `16:21:17` **Kharlas**: senin bu çarla farm ayrı sarıyor güçlü çarın
+- `16:21:21` **AliDede10**: bi ara farmla çar diz levo
+- `16:21:21` **Rothpol**: itemleri satıp biranda sıfırdan serisi yapmadıkmı?
+- `16:21:23` **oktay11**: ben öyle oynuyorum cash çekekip farmla hesap yapmıyorum cashı zevk veriyor alınan itemler basılan itemler
+- `16:21:30` **feverlos**: ya levo cok sıktı valla 70 cap
+- `16:21:32` **yasirlafci**: sıfırdan farm yaparak çar kasma işi burası
+- `16:21:36` **Yollutambil**: Abi poe 2 de hangi classı oynıyıcaksın
+- `16:21:37` **Scream4Death**: yapardın gerçekten
+- `16:21:40` **BbaRANn62**: selamun aleyküm cümletten
+- `16:21:46` **myzRR**: !rise
+- `16:21:46` **Azizzooo**: 8 chitin mi toplasak simdiden 9 icin
+- `16:21:46` **Zhexq**: oyun zerodaki gibi bile zevk vermiyor demi abi
+- `16:21:49` **insomnia1905**: bu yapmamış halin mi zaten yapmışsın ki
+- `16:21:51` **Fiko_o**: abı bu oyun nasıl hala oynanıyo nasıl bu kadar tutuyo zevklı olduğu ıcın mı yoksa para olduğu ıcın mı
+- `16:21:55` **Formaldehit**: gb düşmeden önce ve piyasada oturmadan mantıksız
+- `16:21:56` **seco0o**: 5 dakikada bir rise soranlara boydan giresim geldi yeter da
+- `16:21:59` **Azizzooo**: 8 chitin mi toplasak simdiden 9 icin
+- `16:22:06` **SivrisinekZZ**: 8 pc genie olayı bitirdi bence gb olayını
+- `16:22:08` **Scream4Death**: harbiden öyle 1k bassan en kötü 800 geri alırsın
+- `16:22:08` **Emre3438**: Ya bu kick de görüntü kalitesini sabit ayarlayamıyor muyuz sürekli internet hızına göre değişiyor görüntü kötü oluyor
+- `16:22:12` **manager95**: bizim onur öyle yapıyor sıfırdan 1.5 sene seri yapıyor
+- `16:22:23` **RodimusBurak**: Bence oyunun en iyi contentlerinden birisi, başlangıç kc ile sıfırdan kasmak
+- `16:22:24` **BbaRANn62**: +1 se kaça gider
+- `16:22:24` **yasirlafci**: herkes aynı zaman içerisinde izlemiyor yayını kankim insanlar merak ediyor
+- `16:22:25` **assgharms**: knighttaki pvp hiçbir mmoda yok
+- `16:22:26` **RTEFedaisi**: satarken dedi luna patladı
+- `16:22:28` **AhulanTaham**: +8 şel değil çitin set var şele niye geçmedik
+- `16:22:28` **theVuqe**: 1m diyince çok gözüküyor da 2-3 ay content üretmek için 20bin dolar harcamak çok büyük para değil gibi
+- `16:22:29` **zeilucian**: oyuna 1m basar misin harbiden cok değil mi bu oyun için
+- `16:22:29` **Scream4Death**: üstüne mmo yok
+- `16:22:29` **ETOQENZJAN**: ya bdwde niye herkes eşit birader
+- `16:22:29` **Kratutsa111**: başka oyunda yok cz
+- `16:22:32` **Azizzooo**: chitin 8 leri simdiden toplasakmi levo 9 icin
+- `16:22:33` **basturk3**: bu cz mantıgı hiçbir oyunda yok
+- `16:22:36` **Solkaren**: bence de levo. farm agirlikli yayin daha keyifli stressiz. Upgrade de seviye cok yukseldi. farm slotundan kastiklarini basip +7 ye sevinmek kadar keyifli birsey yok
+- `16:22:38` **kaneko59**: Oyundan para kazanılıyor amaç o oynamak değil
+- `16:22:40` **jimmyqueishere**: kes kes
+- `16:22:40` **KENXXL**: adam video yapıyor eslantta aoc da 1 günde 50 bus kasmak yanında 100m e yakın para kasmak normal mi
+- `16:22:44` **myzRR**: rise başlayacağım sokarım koxp online'a :d
+- `16:22:46` **AliDede10**: aynı ip den 3 çardan fazla sokulmayacak oyuna
+- `16:22:50` **srazg0w**: tepsi takıyo ya
+- `16:22:52` **glynmaer**: knight'taki pvp olayını bulamıyorsun başka mmo'da
+- `16:23:00` **GasparCortez**: smite yanına mp rec yapıyolar normalde
+- `16:23:05` **4rapkatil1**: çözümü var
+- `16:23:23` **KafSinKaf**: smite değil mace de olabilr o
+- `16:23:24` **Lascalifas**: Hiç bi oyunda bu tarz savaş pk mekanikleri yok. Hep kısıltı 5v5 tarzı arenalar var, Knight Pk özgürlüğü kılıyor. Türkler olarak seviyoruz. Bide Çok eskiden c++ ile yazıldıgı için pk mekanikleri iyi hissettiriyor
+- `16:23:33` **decosco41**: teq
+- `16:23:42` **okanidas**: makrosu acık kaldı 3lü 5 liD:
+- `16:23:48` **GasparCortez**: olabilir kanki
+- `16:23:54` **Unseenexe**: bdo oynarsan görürsün knk özgürlüğü mekaniği
+- `16:23:55` **KickUstasi**: bu oyuna girmek için sıra bekliyorsun en saçma şey önceden sıra beklememek için pre alırdın tekte girerdi şimdi pre alıyorsun yine mesela sw 3e girmek için 1 saate yakın bekliyorsun sadece bu yüzden bile bu oyun oynanmaz bence
+- `16:24:07` **KafSinKaf**: çok alan var 70 kalkanı yerine :D 80 de kalkan alıyor bu tarz farmerlar
+- `16:24:08` **Srpheax**: @AliDede10 ah koyucaksın trade engelleyeceksin bak bakayım multi client yapıyolar mı [emote:37226:KEKW]
+- `16:24:15` **LiMeYa34**: TRİNA NE KADAR BİLGİSİ OLAN VARMI LUNADA
+- `16:24:22` **yasirlafci**: geçen dc premiumla 600 sıra bekledim
+- `16:24:26` **GasparCortez**: 5k saatim var güzel zamanlardı
+- `16:24:32` **RTEFedaisi**: 54m
+- `16:24:34` **furkanmurp**: 35m
+- `16:24:40` **0psimath**: rakiplerin ve mobların anlık konumları sunucundan yeteri sıklıkla gelmiyor. bunu hala düzeltmediler. 20 sene önce de aynıydı. adamı kovalıyorsun bir anda uçuyor. çünkü iki paket arasında adam yön değiştirmiş ama göremiyorsun.
+- `16:24:40` **curcur**: [emote:5748003:collectiblesGoldenLULW]
+- `16:24:42` **Azincourt09**: ne atıyor bu slot
+- `16:24:42` **LiMeYa34**: o nasıl fiyat farkı
+- `16:24:43` **m4m1i**: far pls
+- `16:24:44` **ReptileRapRaider**: minor saysıını sartırsnaa kral mana azalmıor zaten erkenden minor bassıın
+- `16:24:52` **yasirlafci**: messi ile irfancan kahveci arası bir şey
+- `16:24:54` **Kubilay23**: 2 gb ye en kolay nasıl 5 gb yapabilirim
+- `16:24:54` **FelagundFinrodd**: Yıllardır oyun oynarım bir sürü mmorpg oyun oynadım hiç birinde bu pvp zevki yok
+- `16:24:55` **bohem59**: [emote:5747996:collectiblesGoldenKEKW]
+- `16:24:56` **Formaldehit**: asdgfadsa
+- `16:25:00` **GocuJang**: hiçbir oyunda bu tarz pk yok demiş bir de cahil herif :D
+- `16:25:07` **Berkoof**: [emote:5748000:collectiblesGoldenKEKLEO]
+- `16:25:11` **dinlerhakan**: levo ekiple kaç senedir tanısıyorsunuz
+- `16:25:15` **mehmetcancakrx**: sıfırdan rise ögrenilir mi
+- `16:25:29` **yasirlafci**: herkes sıfırdan öğreniyor zaten reis
+- `16:25:31` **Vetosama**: bugün sat 11 inde tekrar al
+- `16:25:31` **blvckkahve**: [emote:5747996:collectiblesGoldenKEKW]
+- `16:25:31` **MinexOnline**: [emote:5747950:collectiblesKEKL]
+- `16:25:31` **m4m1i**: far yokmu
+- `16:25:32` **Formaldehit**: [emote:5748000:collectiblesGoldenKEKLEO]
+- `16:25:32` **TurkOgluTurk34**: [emote:5748018:collectiblesWideGooseJAM]
+- `16:25:33` **Berkoof**: [emote:5748000:collectiblesGoldenKEKLEO]
+- `16:25:34` **theVuqe**: KDSLJFKLD
+- `16:25:34` **21kej**: [emote:37226:KEKW]
+- `16:25:36` **srazg0w**: sg den kalmadır onlar :DDD
+- `16:25:36` **ksmtcr**: levo cashle pot alınıyormu bulamadım gösterırmısın
+- `16:25:38` **Kaisa0**: [emote:37226:KEKW]
+- `16:25:42` **AhulanTaham**: savaşta beleş sc mi dağılıtıyor
+- `16:25:44` **Kubilay23**: :D:D:D:
+- `16:25:52` **Culdesacx**: Chatte avukat varmı beyler 😅
+- `16:25:52` **ksmtcr**: teşekkür ederim
+- `16:25:52` **Muucahit**: [emote:5748025:collectiblesclappi]
+- `16:25:59` **boncuky**: cash ile potu kaldırıyolar ama görev shelleri duruyor
+- `16:26:01` **Formaldehit**: liderlik vasfı yükleniyor :D klan başkanı olunca bu özellik otomatik yükleniyo :D
+- `16:26:06` **zombie_ee**: bu oyun ve beleş asla yan yana gelmez [emote:37226:KEKW]
+- `16:26:08` **buraqrfcma**: abi yalvarrım başlığı değiştir insanları kandırma sen cok iyi birisin
+- `16:26:08` **Heinaxx**: potu paramunculardan alacan ya 3k dan satıyolar
+- `16:26:11` **jimmyqueishere**: bi far attaydı
+- `16:26:15` **Muucahit**: [emote:37226:KEKW]
+- `16:26:19` **PaladinLucie**: [emote:5748078:collectiblesNOOOO]
+- `16:26:19` **mustafa06788**: niye bağırıon abi fdaskadfsfds
+- `16:26:20` **TuristJimmy**: [emote:5747887:collectiblesICANT]
+- `16:26:25` **Kubilay23**: fadsdgasdghoasosfdigpspdghash
+- `16:26:25` **Berkoof**: [emote:5395269:Zetsuazuhahaha]
+- `16:26:25` **neseee2**: [emote:5748071:collectiblesLurk]
+- `16:26:25` **Engoo**: [emote:3247049:engoouyy]
+- `16:26:25` **ahmetmemisoglu**: çift slot alsanıza 2 - 2
+- `16:26:27` **turuncu399**: [emote:37226:KEKW]
+- `16:26:28` **curcur**: [emote:5748003:collectiblesGoldenLULW]
+- `16:26:28` **xSqueeZZy**: [emote:5747996:collectiblesGoldenKEKW]
+- `16:26:30` **TurkOgluTurk34**: [emote:5748018:collectiblesWideGooseJAM]
+- `16:26:31` **AhulanTaham**: sor
+- `16:26:31` **AIekseyBatrakov**: [emote:5748000:collectiblesGoldenKEKLEO]
+- `16:26:31` **assgharms**: [emote:37226:KEKW]
+- `16:26:32` **Nllorn**: [emote:5747920:collectiblesSHEESH]
+- `16:26:32` **Formaldehit**: [emote:5747887:collectiblesICANT]
+- `16:26:32` **0sergen0**: ban yedi sandım [emote:37226:KEKW]
+- `16:26:32` **insomnia1905**: gm çekmiş gibi tepki verdi :D
+- `16:26:33` **Kubilay23**: Ban yedi sandım :D
+- `16:26:34` **decosco41**: [emote:5748003:collectiblesGoldenLULW]
+- `16:26:35` **Ggokberkk**: sanki çarı soydular
+- `16:26:36` **halfarchitect**: ban yedi sanki mk
+- `16:26:36` **xSamqo**: [emote:5747950:collectiblesKEKL]
+- `16:26:36` **Muucahit**: mustafa abimiz favoridir
+- `16:26:37` **Zhexq**: ban yedi qwjeqwjeqwe
+- `16:26:38` **xSqueeZZy**: inisiyatif MUSTAFA xd
+- `16:26:41` **Formaldehit**: nolmuşkine :D
+- `16:26:43` **LendarioDofi**: gm yanına çekti sandım
+- `16:26:48` **MSinaan**: [emote:5747857:collectiblesClueless]
+- `16:26:48` **AIekseyBatrakov**: [emote:5748000:collectiblesGoldenKEKLEO]
+- `16:26:54` **tnc37**: pusa esya koysalar 2000 cahs üstündende 10 gb gitse quest görevi sıfırlansa
+- `16:26:55` **thEVILLIDESTANI**: cellat mı geldi
+- `16:27:00` **Scream4Death**: nolduuuuuuuuuuuğğ
+- `16:27:04` **Formaldehit**: ay noluyo noluyo :D
+- `16:27:18` **ALP4RSL4N**: risede ip pc limit var mı
+- `16:27:18` **thEVILLIDESTANI**: off şarkıya bak
+- `16:27:20` **payplayn**: BENNA PACAM
+- `16:27:27` **mustafa06788**: ring alıp ncs atmak daha ucuza gleiyo knk 10 gb çok :D
+- `16:27:31` **boncuky**: çar soyma devam ediyo mu ben kendi çarıma bile zor giriyom
+- `16:27:32` **feverlos**: Slot mafyası bigD
+- `16:27:36` **UMadBROO**: !server
+- `16:27:36` **BenLimonmuyum**: abi seni çok seviyom
+- `16:27:38` **Scream4Death**: benne pacam
+- `16:27:40` **Zhexq**: +7 EE noldu levo ejwqjeqwe
+- `16:27:43` **ademctnkyaa**: ks geliyorum
+- `16:27:54` **UgurKardas037**: en güzeli kalkan aga orda
+- `16:27:56` **BKG4ming**: levo elektrik faturası ne kadar geliyor
+- `16:27:57` **Gryphon0**: bowlar kullanılıyor sadece
+- `16:27:58` **ReptileRapRaider**: KA seri thrust atıyor gibi
+- `16:28:00` **thEVILLIDESTANI**: oluyo abi en başta
+- `16:28:03` **nigjtbird23**: wow gibi
+- `16:28:08` **Turkengefahr**: kesinlikle
+- `16:28:11` **axlane**: bowda iyi
+- `16:28:23` **Resoych**: [emote:5747859:collectiblesCooked]
+- `16:28:24` **KuzuThunderOffical**: RİSE GEÇİCEZ DİMİ LEVO
+- `16:28:25` **Jillreverse**: [emote:6406314:collectiblesSunset]
+- `16:28:29` **Heinaxx**: riseda zıplama mekaniği var mı karakterler zıplıyo kacıyo falan
+- `16:28:31` **fpolatgf**: chatte bilen var mı slotların dropları charın levelına göre değişiyor mu ?
+- `16:28:32` **Culdesacx**: İki kez kalp krizi geçirdim en son 5 ay önce geçirdim iş yeri sürekli uzak bölgeye görevlendirme yapıyo 2 ay önce metrobüste nefesim daraldı bayıldım acile götürdüler işe giderken iş yeri hekimi ya çalış ya istifa et diyo napacam böyle bilmiyorum
+- `16:28:32` **Tvfk**: ben quest silahıyla bp kasmıştım bir güncellemeyle silmişlerdi
+- `16:28:36` **axlane**: rise da almak kolay ama
+- `16:28:39` **Jeuneapel**: @Levo taso abi po2 gelicek mi
+- `16:28:51` **TuristJimmy**: [emote:5748026:collectiblesuuh]
+- `16:28:51` **Kharlas**: oha
+- `16:28:51` **Lascalifas**: Rise online hala şu hissiyat işini çözemedi animasyonlar hala yetersiz
+- `16:28:51` **KickUstasi**: @yasirlafci ve 600 sıra bekleyip hala bu oyunu oynuyorsun birde rezal@ knk
+- `16:28:52` **CycllopS**: LEVO nezaman Geliyor +9 VE 80 Level işi
+- `16:28:52` **curcur**: nE
+- `16:28:54` **axlane**: birinde her hafta alabiliyosun sonucta
+- `16:28:55` **4rapkatil1**: ney
+- `16:28:55` **misterberk**: [emote:5747996:collectiblesGoldenKEKW]
+- `16:28:55` **SCDAYI**: [emote:5748063:collectiblesFIRE]
+- `16:28:59` **Gryphon0**: Rise oynayacak mıyız peki yeni sw da
+- `16:29:00` **caraxesthebloodwyrm**: antalyada normal fiyatlar
+- `16:29:01` **PaladinLucie**: ev kirası gibi o neymiş
+- `16:29:03` **ReptileRapRaider**: Fancoil mi var VRF mi ?
+- `16:29:05` **Ggokberkk**: üst tarifeye geçince 3 e katlıyor bi anda
+- `16:29:07` **isominati**: minörü düşür pri geldi
+- `16:29:07` **tYwzz**: [emote:6406294:collectiblesCigAro] 25 30 K mı wtFFFFFFF
+- `16:29:08` **AhulanTaham**: ne işi yapıyosun
+- `16:29:10` **Tehequ**: geçmiş olsun brom inş sağlığına bir an önce kavuşursun
+- `16:29:11` **koloferrorita**: Bahçeye bir nükleer santral lazım size
+- `16:29:12` **Kharlas**: adam benim maaşım kadar fatura ödüyor [emote:37226:KEKW]
+- `16:29:13` **boncuky**: fazla kullanımda 2x ödenmiyo mu
+- `16:29:13` **KickUstasi**: araba da varsa 25/
+- `16:29:19` **theVuqe**: Güneş enerjisi lazımsa tasonun yanınlarda konuşuluyor o tarz şeyler sor o bilir [emote:37226:KEKW]
+- `16:29:19` **tnc37**: vantilatör 2 tane
+- `16:29:19` **Scream4Death**: klimasız dışarı cıkamazsın :D
+- `16:29:19` **kodzhaonline**: kuzenım suan antalyada plajdan foto atmıs mk
+- `16:29:21` **iamhtt**: arabayı prizde mi şarz ediyon @levo
+- `16:29:21` **caraxesthebloodwyrm**: 15k ödüyordum ben abi antalya merkezdeyim 2 klima var bizde
+- `16:29:24` **tYwzz**: ulan benım maasım 38 K aylık ,
+- `16:29:27` **otchiwa**: ben 9 10 k ödüyorum antalyada 3 odada klima var ben kaştayım levo
+- `16:29:28` **imAys**: AYLIK NE KAZANIYON Kİ
+- `16:29:31` **boncuky**: 45 lobisi
+- `16:29:31` **3cocuklu**: Serbest tüketici oldum bende urfa da hayatımda ilk defa. ..
+- `16:29:32` **feverlos**: Bodrum o konuda iyi antalyaya göre Levo
+- `16:29:33` **oktay11**: ev kira mı
+- `16:29:34` **Culdesacx**: Kamuda güvenlik
+- `16:29:35` **ridianoid**: geçen sene geldim. böyle şehri skim dedirtti böyle bir şey yok. nem resmen adamın boğazından sıkıp öldürmeye çalışıyor
+- `16:29:41` **ademctnkyaa**: ufo mu sarj ediyon
+- `16:29:43` **PaladinLucie**: [emote:5748022:collectiblesWidePeepoVibey]
+- `16:29:44` **curcur**: [emote:5748003:collectiblesGoldenLULW]
+- `16:29:44` **TurkOgluTurk34**: [emote:37226:KEKW]
+- `16:29:44` **D3lik31**: 2 Klima 14k geliyor bana. Minimumda sabit 20 derecede. A+ klima bir de.
+- `16:29:44` **isominati**: bu nasıl bi hayat aq
+- `16:29:45` **Frizy**: [emote:37226:KEKW]
+- `16:29:45` **uh70**: asdfasdfasdfasdf
+- `16:29:45` **dogancandogan**: ahahaha
+- `16:29:46` **Parhuto**: [emote:37226:KEKW]
+- `16:29:47` **cikaskondikas**: abi kira ne bizim istanbuladaki sikidirik daire ile kıyaslamak istiyorum
+- `16:29:47` **Muucahit**: [emote:37226:KEKW]
+- `16:29:49` **Turkengefahr**: [emote:5748031:collectibleswideKEKW]
+- `16:29:49` **SerooDgn**: hassilat nasıll
+- `16:29:49` **thEVILLIDESTANI**: levo olm bu ne sandın amq
+- `16:29:50` **21kej**: [emote:37226:KEKW]
+- `16:29:50` **darkvole**: isteyen yazın gelsin birlikte seraya girelim :D @levo
+- `16:29:50` **AIekseyBatrakov**: [emote:5748000:collectiblesGoldenKEKLEO]
+- `16:29:51` **j0hnwayne**: sdgjusdgds
+- `16:29:51` **curcur**: [emote:5748003:collectiblesGoldenLULW]
+- `16:29:51` **Engoo**: asgari ücret
+- `16:29:51` **theVuqe**: [emote:37226:KEKW]
+- `16:29:52` **Locks_w**: [emote:37226:KEKW]
+- `16:29:53` **kodzhaonline**: [emote:37226:KEKW]
+- `16:29:53` **uh70**: basladık yıne
+- `16:29:53` **KickUstasi**: araçla beraber 25-30k normal
+- `16:29:53` **Onur_altin**: [emote:37226:KEKW]
+- `16:29:54` **decosco41**: [emote:5748003:collectiblesGoldenLULW]
+- `16:29:54` **boncuky**: hesap dökümünü paylaşır mısın abi rica etsek
+- `16:29:54` **PolatAlemdar3152**: En son şarj yasakladılar mı bişey olduydu ne olcak sana zararı var mı
+- `16:29:55` **rick4w**: abi sen excel tablosunu atsana chate direkt [emote:37226:KEKW]
+- `16:29:57` **Makness**: çabuk söyle
+- `16:29:58` **madatorry**: antalyada güneş paneli şart
+- `16:29:59` **b0rd0mavi**: asgari ücret :F
