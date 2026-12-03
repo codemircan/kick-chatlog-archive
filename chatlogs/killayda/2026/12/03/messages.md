@@ -1,0 +1,64 @@
+# killayda — 2026-12-03
+
+- `16:13:41` **BurakSakinOl**: nolur artık amk
+- `16:13:43` **BurakSakinOl**: NOLUR LAN
+- `16:13:46` **Guveninan**: ALAFÖLAFLÖAFLÖFLÖ
+- `16:13:47` **Lauda77**: Fatih Tekke
+- `16:13:47` **Cerenimo_Ceren**: [emote:3390338:KillaydaHehe]
+- `16:13:48` **akaOscar**: [emote:37226:KEKW]
+- `16:13:50` **ceyhuntekin**: [emote:6316000:collectiblesCatDracular]
+- `16:13:50` **Cerenimo_Ceren**: [emote:3390338:KillaydaHehe]
+- `16:13:51` **deimari**: [emote:5748100:collectiblesTimeout]
+- `16:13:52` **BEVVKE**: [emote:5748001:collectiblesGoldenKEKWIDE]
+- `16:13:53` **Guveninan**: BAĞIRMA TV'Sİ PATLICAK BURAK ABİNİN
+- `16:13:54` **ESCAN0R99**: capori bin danscı demek
+- `16:13:54` **Cerenimo_Ceren**: [emote:3390338:KillaydaHehe]
+- `16:13:56` **Olymposluzeus**: [emote:3390338:KillaydaHehe]
+- `16:13:57` **YUD_A**: abi senin istediğin hiç bir şeyi yapmıyor
+- `16:14:01` **Lauda77**: Fatih Ürek
+- `16:14:01` **mehmetberat**: oha kıvanç tatlıtuğ mu var yarşımada [emote:3390338:KillaydaHehe][emote:3390338:KillaydaHehe]
+- `16:14:03` **zewox26**: aa gitti bi de geri
+- `16:14:04` **BurakSakinOl**: [emote:1579040:emojiCrying][emote:37226:KEKW]
+- `16:14:04` **Ozonee**: [emote:5748031:collectibleswideKEKW]
+- `16:14:05` **Dogacann**: !tts Burak abi başlat dedi
+- `16:14:06` **TheWhite41**: patronuma bağıramazsınız yanlız
+- `16:14:07` **Cerenimo_Ceren**: [emote:3390338:KillaydaHehe]
+- `16:14:07` **BurakSakinOl**: [emote:1579040:emojiCrying]
+- `16:14:07` **BurakSakinOl**: [emote:1579040:emojiCrying]
+- `16:14:08` **BurakSakinOl**: [emote:1579040:emojiCrying]
+- `16:14:08` **BurakSakinOl**: [emote:1579040:emojiCrying]
+- `16:14:08` **BurakSakinOl**: [emote:1579040:emojiCrying]
+- `16:14:09` **BurakSakinOl**: [emote:1579040:emojiCrying]
+- `16:14:09` **BurakSakinOl**: [emote:1579040:emojiCrying]
+- `16:14:09` **BurakSakinOl**: [emote:1579040:emojiCrying]
+- `16:14:10` **Ozonee**: [emote:5748031:collectibleswideKEKW]
+- `16:14:13` **zewox26**: burak abinin tv ünitesi şişti
+- `16:14:13` **stormiyy**: [emote:5747907:collectiblesHmmge]
+- `16:14:15` **YUD_A**: [emote:3390338:KillaydaHehe]
+- `16:14:17` **Dogacann**: [emote:37226:KEKW]
+- `16:14:18` **YUD_A**: [emote:3390338:KillaydaHehe]
+- `16:14:21` **Cerenimo_Ceren**: [emote:3390338:KillaydaHehe]
+- `16:14:23` **thawindmaster**: [emote:5748042:collectiblesAAAA]
+- `16:14:27` **SoStevie**: Her kanalda Burak'a rage atılıyo. Çok üzülüyorum ben
+- `16:14:29` **miyusa**: oh bekliyosak ben de bi kahve yapim
+- `16:14:30` **ptepp**: hoperlordeydi babam girdi odaya
+- `16:14:30` **TheWhite41**: BurakSakinOl : Nolur başlat
+- `16:14:32` **BurakSakinOl**: [emote:1579040:emojiCrying]
+- `16:14:34` **Guveninan**: !tts hüüü abla bak burak abi ağlıyo
+- `16:14:34` **BurakSakinOl**: [emote:1579040:emojiCrying]
+- `16:14:35` **YUD_A**: [emote:3390338:KillaydaHehe]
+- `16:14:35` **Lauda77**: [emote:5748115:collectiblespeepoArrive]
+- `16:14:35` **BurakSakinOl**: [emote:1579040:emojiCrying]
+- `16:14:36` **mehmetberat**: meltemMutfak
+- `16:14:38` **thawindmaster**: burak abi sakin ol
+- `16:14:39` **Dogacann**: meltemBigshocked
+- `16:14:40` **ceyhuntekin**: [emote:5748100:collectiblesTimeout]
+- `16:14:45` **luysila**: KLDSFLKDKLFSDKL
+- `16:14:46` **BurakSakinOl**: !tts al şu silahı sık kafama
+- `16:14:46` **hkeremo3**: selami
+- `16:14:50` **thawindmaster**: ana
+- `16:14:52` **deimari**: selami
+- `16:14:53` **thawindmaster**: Ana
+- `16:14:54` **YUD_A**: halukCock
+- `16:14:57` **Guveninan**: [emote:5747887:collectiblesICANT]
+- `16:14:58` **mehmetberat**: selami
