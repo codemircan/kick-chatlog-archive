@@ -25,3 +25,13 @@
 - `16:33:12` **BotRix**: Jaharia özel blerp listesinden istediğin görsel ve sesi yayına göndermek için -> https://blerp.com/x/jahrein
 - `16:38:25` **Fluxsu**: [emote:5747883:collectiblesaga]
 - `16:41:10` **DannielDizzy**: [emote:2376860:grimnax2]
+- `16:45:26` **DannielDizzy**: [emote:3084113:Jahreinbaldwin]
+- `16:45:26` **DannielDizzy**: [emote:3084113:Jahreinbaldwin]
+- `16:45:26` **DannielDizzy**: [emote:3084113:Jahreinbaldwin]
+- `16:45:26` **DannielDizzy**: [emote:3084113:Jahreinbaldwin]
+- `16:45:26` **DannielDizzy**: [emote:3084113:Jahreinbaldwin]
+- `16:45:30` **BotRix**: https://www.reddit.com/r/Jaharia/
+- `16:54:21` **Fluxsu**: AHA
+- `16:54:23` **Fluxsu**: ACİL GELİN
+- `16:54:25` **Fluxsu**: CAGO AÇTI
+- `16:54:26` **Fluxsu**: [emote:3084113:Jahreinbaldwin]
