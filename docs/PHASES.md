@@ -89,16 +89,23 @@ yazıldı, ikinci append ile 31 kayıt, `readMessages` round-trip başarılı,
 
 ---
 
-## Faz 6: GitHub Push
+## Faz 6: GitHub Push ✅
 
 **Kapsam:**
-- [ ] `src/github/pusher.js` — Octokit client
-- [ ] Dosya oluşturma/güncelleme (PUT /repos/{owner}/{repo}/contents/{path})
-- [ ] Base64 encoding
-- [ ] Commit mesajı: `chatlogs: username - YYYY-MM-DD`
-- [ ] Hata yönetimi (rate limit, 404, vs.)
+- [x] `src/github/pusher.js` — Octokit client (`createPusher`)
+- [x] Dosya oluşturma/güncelleme (GET sha → PUT /repos/{owner}/{repo}/contents/{path})
+- [x] Base64 encoding (UTF-8, `toBase64`)
+- [x] Commit mesajı: `chatlogs: username - YYYY-MM-DD` (`buildCommitMessage`)
+- [x] Hata yönetimi: 401, 403 rate limit (sıfırlanma zamanı), 404, 409, 422
+- [x] `buildRepoPath()` — `chatlogs/<user>/<yyyy>/<mm>/<dd>/<file>` repo yolu
+- [x] `pushFiles()` — toplu push, kısmi başarı bilgisi
+- [x] Path traversal koruması (API çağrısı yapılmadan reddeder)
 
-**Test:** Sahte token → hata döner. Geçerli token → dosya GitHub'da görünür.
+**Test:** 63/63 birim test geçti (`npm test`) — 14'ü GitHub testi (mock
+octokit). Canlı kabul: `node live-push-test.js` → sahte token 401 hatası
+döndü, geçerli token ile dosya push edildi, GitHub'dan GET ile içerik
+doğrulandı, sha'lı güncelleme çalıştı, test dosyası silindi. GitHub
+commit geçmişi: `fbd4674` (push) → `241e2db` (update) → `09d7a8c` (cleanup).
 
 ---
 
