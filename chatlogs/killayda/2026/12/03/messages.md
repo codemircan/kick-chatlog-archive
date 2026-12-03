@@ -62,3 +62,307 @@
 - `16:14:54` **YUD_A**: halukCock
 - `16:14:57` **Guveninan**: [emote:5747887:collectiblesICANT]
 - `16:14:58` **mehmetberat**: selami
+- `16:15:00` **YUD_A**: selami
+- `16:15:01` **hkeremo3**: meltemExtraction
+- `16:15:04` **Mehaz**: [emote:5748079:collectiblesNOPERS]
+- `16:15:06` **stormiyy**: [emote:5747945:collectiblesKEKWPain]
+- `16:15:07` **Dogacann**: !tts Burak abi kurban olayım etme
+- `16:15:10` **Cerenimo_Ceren**: [emote:3390338:KillaydaHehe]
+- `16:15:20` **hkeremo3**: ne içiyorsun abla
+- `16:15:20` **Guveninan**: dayı altındaki şeyin deseni
+- `16:15:20` **BurakSakinOl**: !tts al şu silahı sık kafama
+- `16:15:21` **Guveninan**: birebir
+- `16:15:23` **Guveninan**: yastık desenim
+- `16:15:25` **akaOscar**: işte bu be emir kolçe be yaşasın be
+- `16:15:26` **TheWhite41**: nolur başlat artık patronum istiyor
+- `16:15:26` **Mehaz**: [emote:3390338:KillaydaHehe]
+- `16:15:29` **ceyhuntekin**: [emote:5748018:collectiblesWideGooseJAM]
+- `16:15:32` **Guveninan**: [emote:37232:PeepoClap]
+- `16:15:33` **Guveninan**: [emote:37232:PeepoClap]
+- `16:15:34` **Dogacann**: Hahahaja
+- `16:15:35` **akaOscar**: [emote:37232:PeepoClap]
+- `16:15:42` **hkeremo3**: afiyet olsun abla
+- `16:15:42` **Ozonee**: [emote:5748031:collectibleswideKEKW]
+- `16:15:44` **ceyhuntekin**: [emote:6316000:collectiblesCatDracular]
+- `16:15:45` **Cerenimo_Ceren**: [emote:5312643:emilygetsliftedDANCE][emote:5312643:emilygetsliftedDANCE][emote:5312643:emilygetsliftedDANCE]
+- `16:15:46` **deimari**: lan kıvançın sese nolmuş
+- `16:15:47` **Alposky**: Selamlar, çok keyifli yayınlar...
+- `16:15:53` **stormiyy**: emir kolçe elensin
+- `16:15:55` **Dogacann**: As hoş geldin
+- `16:15:58` **Cerenimo_Ceren**: [emote:3323994:emilygetsliftedSWAY][emote:3323994:emilygetsliftedSWAY][emote:3323994:emilygetsliftedSWAY][emote:3323994:emilygetsliftedSWAY]
+- `16:16:03` **Cerenimo_Ceren**: [emote:5312546:emilygetsliftedDADDYDANCE][emote:5312546:emilygetsliftedDADDYDANCE][emote:5312546:emilygetsliftedDADDYDANCE][emote:5312546:emilygetsliftedDADDYDANCE]
+- `16:16:04` **ceyhuntekin**: bu grupta ortalama
+- `16:16:05` **akaOscar**: öfff emirin sesi çok iyi ya
+- `16:16:13` **Cerenimo_Ceren**: [emote:4680951:Metemetekedidans]
+- `16:16:16` **zewox26**: capori ya
+- `16:16:24` **BurakSakinOl**: BIG YESS
+- `16:16:25` **BurakSakinOl**: S
+- `16:16:28` **akaOscar**: grup 3 [emote:37232:PeepoClap]
+- `16:16:30` **BurakSakinOl**: BIG YESSSSSSSSS
+- `16:16:34` **hkeremo3**: düştükçe bi başka cucktım mı dedi
+- `16:16:34` **thawindmaster**: sesler çok kötü ya bi bana mı kötü geliyo
+- `16:16:38` **Lauda77**: demir olum iyisin be
+- `16:16:39` **TheWhite41**: bizimle değilsin
+- `16:16:41` **ceyhuntekin**: burada en zayıf emir kalmış
+- `16:16:43` **ceyhuntekin**: galiba
+- `16:16:44` **miyusa**: ilk performansı kaçırdım ama bence de big yes
+- `16:16:50` **ceyhuntekin**: ömer ve baran daha iyiydi burada
+- `16:16:55` **EnisteminDoblosu**: [emote:6406299:collectiblesIguanaJam][emote:6406299:collectiblesIguanaJam][emote:6406299:collectiblesIguanaJam]
+- `16:16:59` **BEVVKE**: demirin ses gelince gülesim geliyor aknsjdbnasjkd
+- `16:17:06` **akaOscar**: poyraz rap işte bu be
+- `16:17:06` **KaanSakinOl**: şu keçi sakalları elemana acayip kuruluyorum
+- `16:17:07` **zheemu**: yeni çocuk da fena değil he
+- `16:17:08` **zewox26**: drakula
+- `16:17:08` **BurakSakinOl**: Bu piçin sesi iyi
+- `16:17:08` **BEVVKE**: pakavalı çarşı aklımdan çıkmıyor
+- `16:17:09` **akaOscar**: drakula adam be
+- `16:17:11` **BotRix**: https://blerp.com/x/killayda
+- `16:17:15` **BurakSakinOl**: eren sen tam bi götveren
+- `16:17:15` **akaOscar**: öffffff
+- `16:17:16` **Guveninan**: [emote:2483491:KillaydaShake]
+- `16:17:18` **BEVVKE**: baya iyi
+- `16:17:20` **Lauda77**: uyyyy
+- `16:17:21` **akaOscar**: baya iyi
+- `16:17:22` **zewox26**: bi kere yanlışlıkla drakula dedi diye
+- `16:17:24` **BEVVKE**: offffff
+- `16:17:26` **caillast0**: [emote:5747907:collectiblesHmmge]
+- `16:17:26` **BEVVKE**: mvp
+- `16:17:29` **mehmetberat**: bence ilk grup big yes ya
+- `16:17:30` **Guveninan**: [emote:2483491:KillaydaShake]
+- `16:17:31` **BurakSakinOl**: ben bunu bu hafta full dinlerim harika
+- `16:17:33` **thawindmaster**: baneva programa katıldı mı hiç
+- `16:17:34` **Lauda77**: BİGBİGBİGYesYEsYEsYes
+- `16:17:34` **Cerenimo_Ceren**: [emote:4680951:Metemetekedidans]
+- `16:17:36` **akaOscar**: fazla iyi ya
+- `16:17:38` **zheemu**: [emote:4148074:HYPERCLAP]
+- `16:17:39` **mehmetberat**: [emote:37232:PeepoClap]
+- `16:17:39` **zheemu**: [emote:4148074:HYPERCLAP]
+- `16:17:40` **mehmetberat**: [emote:37232:PeepoClap]
+- `16:17:41` **zewox26**: bu grubun performansı harbi iyiymiş lan
+- `16:17:41` **zheemu**: big yes net
+- `16:17:41` **BotRix**: Tüm linkler için tıklayabilirsiniz https://linktr.ee/killayda
+- `16:17:41` **mehmetberat**: [emote:37232:PeepoClap]
+- `16:17:41` **hkeremo3**: kabak tatlısı sevenler 1
+- `16:17:43` **YUD_A**: [emote:4148074:HYPERCLAP]
+- `16:17:43` **luysila**: big yes
+- `16:17:45` **BurakSakinOl**: yarram baneva gel de gör şarkın ne güzel hale geldi
+- `16:17:45` **BEVVKE**: big yes emir poyraz mvp veririm
+- `16:17:46` **Cerenimo_Ceren**: [emote:4148074:HYPERCLAP]
+- `16:17:46` **Lauda77**: [emote:4932984:purplebixialkis]
+- `16:17:46` **EnisteminDoblosu**: [emote:6248285:buraksakinolAleviClap]
+- `16:17:46` **Mehaz**: galiba ben harundan sıkıldım
+- `16:17:47` **GlideGS**: big big ass
+- `16:17:47` **stormiyy**: yeni çocuk iyi yaptı
+- `16:17:47` **osmnguler**: bigy
+- `16:17:47` **hkeremo3**: [emote:4148074:HYPERCLAP]
+- `16:17:49` **mehmetberat**: Big evet
+- `16:17:49` **Cerenimo_Ceren**: [emote:4148074:HYPERCLAP]
+- `16:17:49` **lumineerslly**: bigyes bu grup
+- `16:17:50` **isaiah1389**: senkronizasyon kötü nig no
+- `16:17:51` **Alposky**: afied
+- `16:17:54` **osmnguler**: büyük evet
+- `16:17:54` **BEVVKE**: tekrar dinlenir mi bu
+- `16:17:55` **TheWhite41**: ozone abonelik gitti imdat amk
+- `16:17:55` **YUD_A**: ben de
+- `16:17:56` **Dogacann**: [emote:4148074:HYPERCLAP]
+- `16:17:56` **zewox26**: özalların ekibi dinlememiştim ama bu grup fena iyi yapmış
+- `16:17:58` **akaOscar**: çok beğendim bi daha dinleyelim
+- `16:17:59` **BurakSakinOl**: yarram baneva gel de gör şarkın ne güzel hale geldi
+- `16:18:03` **Ozonee**: [emote:5747997:collectiblesGoldenCLAP]
+- `16:18:05` **ceyhuntekin**: grupta 4 vokal vardı normal big yes gelmesi dans olarak yoktular pek
+- `16:18:06` **Ozonee**: [emote:5747997:collectiblesGoldenCLAP]
+- `16:18:06` **EnisteminDoblosu**: Foto videoya sakın bakma
+- `16:18:16` **miyusa**: @mehmetberat kaçırdım onu ya
+- `16:18:18` **Dogacann**: Kesene bereket
+- `16:18:27` **Guveninan**: [emote:5747887:collectiblesICANT]
+- `16:18:30` **Ozonee**: @Alposky [emote:6411038:buraksakinolKissing]
+- `16:18:33` **Alposky**: Afied şeker bal
+- `16:18:36` **YUD_A**: ?
+- `16:18:36` **hkeremo3**: [emote:5748035:collectiblesmonkaEyes]
+- `16:18:41` **Olymposluzeus**: [emote:5747935:collectiblesUltraMad]
+- `16:18:41` **Alposky**: !gay
+- `16:18:42` **BotRix**: @Alposky 97% gaysin.
+- `16:18:46` **Mehaz**: sesi hiç sevmediğim tarzda bir ses iyi güzel söylüyor ama bilmiyorum sıkıldım ben bu tarz şeylerde duyarken
+- `16:18:46` **GlideGS**: çok yakışıklısınız
+- `16:18:47` **BEVVKE**: poyraz rapte uçtu ya
+- `16:18:48` **Ozonee**: [emote:6411038:buraksakinolKissing]
+- `16:18:48` **isaiah1389**: teker teker daha iyiler de toplu olarak bazı sıkıntılar var
+- `16:18:48` **stormiyy**: keçi sakalını kesmeli
+- `16:19:13` **mehmetberat**: ama bu grupta iyidi yiğidi öldür hakkını yemek bu grupta iyidi hele hele 2. gruptan çok daha iyidi
+- `16:19:17` **hkeremo3**: keçi ellerini kulanamıyor ki sakalını kessin
+- `16:19:19` **zheemu**: bi ömer değil ama kötü de olmadı emir
+- `16:19:20` **BurakSakinOl**: bugün poyraz gruba girdi
+- `16:19:21` **SoStevie**: Emir'in ses rengi iyi bu arada
+- `16:19:28` **GlideGS**: facial impression sıkıntısını atlatsa emir iyi de
+- `16:19:44` **Alposky**: offf %97 çıktı sıçtın ver dudakları
+- `16:19:45` **stormiyy**: [emote:5748045:collectiblesAYOOO]
+- `16:19:51` **hkeremo3**: [emote:5748035:collectiblesmonkaEyes]
+- `16:20:01` **mehmetberat**: caporiyi salın ya
+- `16:20:02` **YUD_A**: ben de aynı şekilde bire bir katılıyorum artı dansta da biraz daha estetik olması lazım
+- `16:20:06` **miyusa**: 2. gruptaki 3 kişi kötüydü bu grupta sadece demirin sesi kötüydü ama o kadar olur
+- `16:20:06` **isaiah1389**: bunların kalıp daha iyi
+- `16:20:15` **Alposky**: !kaçcm
+- `16:20:15` **BotRix**: @Alposky 28cm, kucuk
+- `16:20:17` **GlideGS**: tamam amk lavuk çatak kazansın diye bahane arayın
+- `16:20:18` **hkeremo3**: [emote:6345061:kitsenyabombos]
+- `16:20:28` **ceyhuntekin**: beni vurmayın ama grup 2 daha iyiydi
+- `16:20:33` **akaOscar**: çok iyi
+- `16:20:34` **stormiyy**: [emote:5747948:collectiblesbaseg]
+- `16:20:41` **Alposky**: oyyy oyy oyy ana hem %97 hem 28cm kaçın
+- `16:20:47` **akaOscar**: [emote:37226:KEKW]
+- `16:20:50` **ceyhuntekin**: [emote:5748100:collectiblesTimeout]
+- `16:20:51` **mehmetberat**: olur olur o kadarda olur ya
+- `16:20:55` **BEVVKE**: vokalin rap yapabilmesi bir grup için çok önemli sadece rap yapabilen birini alınca her şarkıda rap partı oluyor örnek manifest
+- `16:20:56` **hkeremo3**: [emote:6345061:kitsenyabombos]
+- `16:21:04` **isaiah1389**: [emote:4147884:vibePls]
+- `16:21:07` **ceyhuntekin**: ömer faruk falanda mvp hatta
+- `16:21:13` **mehmetberat**: [emote:5748100:collectiblesTimeout]
+- `16:21:26` **Guveninan**: k
+- `16:21:27` **stormiyy**: kaslısın
+- `16:21:27` **BurakSakinOl**: SÖYLEME Bİ KERE DE AMK
+- `16:21:31` **Guveninan**: killayda bugün çok enerjik
+- `16:21:32` **Guveninan**: [emote:37232:PeepoClap]
+- `16:21:34` **akaOscar**: oyyyy
+- `16:21:36` **BotRix**: Sizler de linke tıklayarak Discord sunucumuza katılıp, muhabbete dahil olabilirsiniz: https://discord.gg/killayda
+- `16:21:36` **miyusa**: HSHSHDHJDKGH
+- `16:21:37` **BurakSakinOl**: ÖZÜRLÜ OÇ
+- `16:21:37` **hkeremo3**: [emote:5748035:collectiblesmonkaEyes]
+- `16:21:39` **YUD_A**: [emote:3390338:KillaydaHehe]
+- `16:21:39` **stormiyy**: [emote:5748023:collectiblesLMAO]
+- `16:21:45` **isaiah1389**: [emote:5747942:collectiblesYikes]
+- `16:21:47` **miyusa**: ??
+- `16:21:54` **BotRix**: Beni instagramdan takip etmek için: https://www.instagram.com/ilaydasasmaz/
+- `16:21:57` **hkeremo3**: ???
+- `16:22:04` **stormiyy**: üzgünüm ama haklı sanki ya
+- `16:22:08` **Guveninan**: ne dedi şimdi amk
+- `16:22:10` **lumineerslly**: düelloya kim kalıcak sizce
+- `16:22:10` **BurakSakinOl**: Allah belanı versin
+- `16:22:11` **BotRix**: https://blerp.com/x/killayda
+- `16:22:22` **akaOscar**: grup 2 yi big yes yapmak için mi böyle boş yapıyorlar
+- `16:22:26` **BurakSakinOl**: grup 2 big yes olacak yolunu yqpıyolar
+- `16:22:27` **Guveninan**: gelmiş geçmiş en kötü jüri
+- `16:22:30` **BurakSakinOl**: @akaOscar oha amk
+- `16:22:32` **isaiah1389**: [emote:5747907:collectiblesHmmge]
+- `16:22:32` **YUD_A**: taha + biri
+- `16:22:35` **BurakSakinOl**: aynı şeyi yazdık aynı anda
+- `16:22:41` **BotRix**: Tüm linkler için tıklayabilirsiniz https://linktr.ee/killayda
+- `16:22:42` **akaOscar**: harbi
+- `16:22:42` **Guveninan**: yeteneksizsinizde amınakoyim diyen adam bile daha iyi jüriydi
+- `16:22:45` **stormiyy**: poyraz hep yapıyor diye diyo herhalde ama ya
+- `16:22:52` **miyusa**: ya bence önceden her şey planlı bunlara da diyolar ki şunu şunu öv
+- `16:22:58` **Cerenimo_Ceren**: [emote:3390338:KillaydaHehe]
+- `16:23:02` **akaOscar**: [emote:4148074:HYPERCLAP]
+- `16:23:02` **YUD_A**: [emote:3390338:KillaydaHehe]
+- `16:23:08` **YUD_A**: doğru
+- `16:23:10` **mehmetberat**: [emote:3390338:KillaydaHehe]
+- `16:23:11` **mehmetberat**: [emote:3390338:KillaydaHehe]
+- `16:23:12` **Guveninan**: [emote:5747887:collectiblesICANT]
+- `16:23:13` **Guveninan**: [emote:5747887:collectiblesICANT]
+- `16:23:13` **Lauda77**: ben de bir şey söylemek istiyorum : Bu jüriler bir sik bilmiyor
+- `16:23:13` **stormiyy**: [emote:5747929:collectiblesThonk]
+- `16:23:14` **YUD_A**: [emote:3390338:KillaydaHehe]
+- `16:23:15` **isaiah1389**: [emote:5747942:collectiblesYikes]
+- `16:23:15` **BurakSakinOl**: YARRANI ÖPEYİM DIŞ SES AYNEN ÖYLE
+- `16:23:16` **mehmetberat**: @zheemu ASDAYH7JUIKL
+- `16:23:16` **Dogacann**: [emote:37226:KEKW]
+- `16:23:18` **Mehaz**: [emote:5747993:collectiblesPepeCringe]
+- `16:23:18` **zewox26**: ben de bi şey demek istiyorum
+- `16:23:18` **stormiyy**: [emote:5747945:collectiblesKEKWPain]
+- `16:23:28` **Cerenimo_Ceren**: bilemiyorum Altan
+- `16:23:30` **mehmetberat**: [emote:3390338:KillaydaHehe]
+- `16:23:30` **hkeremo3**: [emote:5748035:collectiblesmonkaEyes]
+- `16:23:32` **Monlioness**: [emote:3390338:KillaydaHehe]
+- `16:23:36` **YUD_A**: [emote:3390338:KillaydaHehe]
+- `16:23:39` **mehmetberat**: !deimarif
+- `16:23:42` **BotRix**: Alim değilse de ariftir.
+- `16:23:47` **Guveninan**: [emote:5747887:collectiblesICANT]
+- `16:23:48` **akaOscar**: arda çatak'ı mvp yapmak için diğer grupları gömüyorlar net
+- `16:23:55` **AufWolke**: Nasıl dans ediyom?
+- `16:23:57` **YUD_A**: [emote:3390338:KillaydaHehe]
+- `16:23:58` **BEVVKE**: bu jüri kaypak yavşak karaktersiz dingil oç
+- `16:24:00` **isaiah1389**: [emote:4148081:Sadge]
+- `16:24:08` **Lauda77**: geçen hafta da Bicepslerin büyük diye eleştirdiler.
+- `16:24:13` **Dogacann**: Hamilton İstifa
+- `16:24:18` **HayirDayiKickteIzlemem**: poyraza takmışlar ya
+- `16:24:19` **deimari**: "bu hafta mvp alsam akar haaa" demişti
+- `16:24:20` **deimari**: unutmayın
+- `16:24:24` **YUD_A**: [emote:3390338:KillaydaHehe]
+- `16:24:25` **Guveninan**: gayet iyiydi bu arada aw
+- `16:24:26` **akaOscar**: [emote:37226:KEKW]
+- `16:24:31` **zewox26**: [emote:37226:KEKW]
+- `16:24:35` **zewox26**: bu doğru
+- `16:24:38` **deimari**: [emote:5747883:collectiblesaga]
+- `16:24:42` **miyusa**: mesela barana olan tavırla şu bir mi çocuk gayet iyiydi
+- `16:24:50` **Lauda77**: TAHA DANS EDEMİYOR AMK, SAKAT ADAMS SAKAT ALO
+- `16:24:54` **AufWolke**: fake snpae neden var jüride
+- `16:25:06` **stormiyy**: [emote:5748045:collectiblesAYOOO]
+- `16:25:06` **mehmetberat**: [emote:3390338:KillaydaHehe]
+- `16:25:08` **mehmetberat**: [emote:3390338:KillaydaHehe]
+- `16:25:08` **YUD_A**: [emote:3390338:KillaydaHehe]
+- `16:25:12` **Lauda77**: siktir git LAN AMK KARISI
+- `16:25:15` **lumineerslly**: 2. grubu bigyes yapacaklar
+- `16:25:17` **Guveninan**: [emote:5747992:collectiblespepega]
+- `16:25:18` **YUD_A**: taha yine yırtıcak amq
+- `16:25:26` **mehmetberat**: [emote:3390353:KillaydaWC][emote:3390353:KillaydaWC][emote:3390353:KillaydaWC]
+- `16:25:26` **Lauda77**: beni dava edebilir yasemin hanım, bir sik bilmiyor.
+- `16:25:28` **GlideGS**: yavaş hayvan
+- `16:25:29` **stormiyy**: ne yaptı o ya
+- `16:25:38` **EnisteminDoblosu**: hocam bugün üstündekileri göstermek için ayağa kalkmadı mı halen
+- `16:25:48` **Lauda77**: o karı, bir yapramı bilmiyor.
+- `16:25:58` **YUD_A**: [emote:5748071:collectiblesLurk]
+- `16:25:58` **EnisteminDoblosu**: Bir şey diyeyim mi
+- `16:26:01` **EnisteminDoblosu**: offf
+- `16:26:01` **Guveninan**: aynı türkiye siyaseti gibi
+- `16:26:02` **Lauda77**: Yasemin denilen hanfediyi '' o karı'' diye hitap edicem
+- `16:26:02` **hkeremo3**: taha olarak gelsene chate
+- `16:26:09` **miyusa**: her bölüm biz
+- `16:26:13` **akaOscar**: ömfaka mvp olacaksa sorun yok da çatak mvp olursa bir daha harbi bırakmalık
+- `16:26:16` **HayirDayiKickteIzlemem**: full scripted
+- `16:26:34` **Lauda77**: ya abla anladık çatak ile bir date istiyorsun, bunun için big yes yapmana gerek yok. DM'den yürü
+- `16:26:37` **stormiyy**: ama dansı korkunç
+- `16:26:42` **Mehaz**: [emote:3390338:KillaydaHehe]
+- `16:26:47` **hkeremo3**: teşekkürler hocam
+- `16:26:53` **Mehaz**: dayanamadım baktım ben gidiyorum
+- `16:26:56` **stormiyy**: [emote:5748023:collectiblesLMAO]
+- `16:27:05` **EnisteminDoblosu**: notalara hükmeden
+- `16:27:11` **BotRix**: https://blerp.com/x/killayda
+- `16:27:14` **Mehaz**: bu program izlenmez [emote:3806355:Killaydaozurlu]
+- `16:27:18` **Lauda77**: oh be sonunda düzgün yorum
+- `16:27:29` **isaiah1389**: güzel
+- `16:27:33` **Dogacann**: [emote:39251:beeBobble]
+- `16:27:40` **hkeremo3**: cemyilmaz
+- `16:27:41` **BotRix**: Tüm linkler için tıklayabilirsiniz https://linktr.ee/killayda
+- `16:27:49` **EnisteminDoblosu**: bebede ses var
+- `16:27:56` **hkeremo3**: clinic
+- `16:28:01` **AufWolke**: iyi dans ettim mi
+- `16:28:03` **Guveninan**: [emote:5747859:collectiblesCooked]
+- `16:28:04` **Lauda77**: Demir'e hep aynı hareket yapion dendi ya. Taha dans edemiyor, dans. Keşke dans etse de aynı şeyi yapsa
+- `16:28:08` **isaiah1389**: viski sek
+- `16:28:10` **hkeremo3**: fatihterim
+- `16:28:15` **YUD_A**: [emote:5747981:collectiblespeepoCoffee]
+- `16:28:36` **miyusa**: [emote:5756627:politeCat]
+- `16:28:37` **EnisteminDoblosu**: Ank Mahu hocam , bizi destekle artık
+- `16:28:41` **akaOscar**: [emote:37226:KEKW]
+- `16:28:41` **deimari**: fatihterim
+- `16:28:44` **EnisteminDoblosu**: Selam sana Ank MAhu
+- `16:28:46` **zheemu**: fatihterim
+- `16:28:50` **ptepp**: kel lavuk jacob batalona benziyor
+- `16:28:54` **YUD_A**: fatihterim
+- `16:28:57` **BEVVKE**: fena bir kurgu dönüyor da kimse yemiyor çatak gruba girerse ana bacı küfür yer
+- `16:28:57` **hkeremo3**: fatihterim
+- `16:29:18` **akaOscar**: [emote:37232:PeepoClap]
+- `16:29:18` **Dogacann**: gülserenbuğdaycıoğlu
+- `16:29:23` **zheemu**: [emote:5747856:collectiblesCAUGHT]
+- `16:29:24` **AufWolke**: [emote:5748049:collectiblesAwkward]
+- `16:29:24` **isaiah1389**: [emote:5747967:collectiblesmonkaMEGA]
+- `16:29:24` **zheemu**: [emote:5747856:collectiblesCAUGHT]
+- `16:29:25` **zewox26**: abla dur
+- `16:29:27` **hkeremo3**: boykot oğlu boykot
+- `16:29:30` **AufWolke**: haydaaaaaaaaa
+- `16:29:31` **Lauda77**: [emote:5747947:collectiblesarnoldHalt]
+- `16:29:32` **Ozonee**: [emote:5747997:collectiblesGoldenCLAP]
+- `16:29:34` **stormiyy**: [emote:5747856:collectiblesCAUGHT]
+- `16:29:35` **BEVVKE**: şarkıları çataksız editleyip twittera atarlar oradan bakarız [emote:37226:KEKW]
+- `16:29:48` **EnisteminDoblosu**: Ank Mahu https://hizliresim.com/luv4ysll
+- `16:29:49` **HayirDayiKickteIzlemem**: abla aman
+- `16:29:53` **BEVVKE**: Valla manifest varken başka gruba çok da ihtiyaç yok cidden kendileri bilir
