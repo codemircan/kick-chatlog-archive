@@ -651,3 +651,361 @@
 - `16:44:50` **luysila**: körler
 - `16:44:52` **ceyhuntekin**: ah lan
 - `16:44:58` **Guveninan**: yarmaaaa nefees
+- `16:45:03` **hkeremo3**: as
+- `16:45:05` **ceyhuntekin**: burada 4 vokaldi olabilir
+- `16:45:07` **Ozonee**: [emote:5748031:collectibleswideKEKW]
+- `16:45:09` **miyusa**: bizim sektöre noldu ya
+- `16:45:11` **BurakSakinOl**: klip alın instaya atın 1 milyon izlenme garanti
+- `16:45:14` **stormiyy**: [emote:4148074:HYPERCLAP]
+- `16:45:14` **ceyhuntekin**: [emote:5748100:collectiblesTimeout]
+- `16:45:22` **Guveninan**: [emote:3390338:KillaydaHehe]
+- `16:45:23` **Guveninan**: [emote:3390338:KillaydaHehe]
+- `16:45:24` **ParsLaurent**: [emote:5748088:collectiblesPepeLaugh]
+- `16:45:24` **luysila**: ŞKLSDFLÖDSLÖFŞFLÖŞ
+- `16:45:24` **EnisteminDoblosu**: [emote:3390338:KillaydaHehe]
+- `16:45:26` **BEVVKE**: nası
+- `16:45:26` **YUD_A**: [emote:3390338:KillaydaHehe]
+- `16:45:26` **Alposky**: dıp tıkı dıp tıkı dıp tıkı dıp tık
+- `16:45:26` **ceyhuntekin**: lfdrhgsdlfglsdaf
+- `16:45:27` **Cerenimo_Ceren**: [emote:3390338:KillaydaHehe]
+- `16:45:27` **mehmetberat**: ne alaka ya
+- `16:45:30` **HayirDayiKickteIzlemem**: hamilton ile drama gelse çok iyi olur abla devam et
+- `16:45:30` **emretu**: [emote:3390338:KillaydaHehe]
+- `16:45:30` **stormiyy**: [emote:5748023:collectiblesLMAO]
+- `16:45:35` **mehmetberat**: [emote:3390338:KillaydaHehe]
+- `16:45:35` **miyusa**: hahdhahdjajfjwkkfh
+- `16:45:36` **Cerenimo_Ceren**: [emote:3390338:KillaydaHehe]
+- `16:45:36` **mehmetberat**: [emote:3390338:KillaydaHehe]
+- `16:45:37` **BEVVKE**: [emote:37226:KEKW]
+- `16:45:37` **YUD_A**: [emote:3390338:KillaydaHehe]
+- `16:45:37` **mehmetberat**: [emote:3390338:KillaydaHehe]
+- `16:45:37` **ceyhuntekin**: dflghksadfgkadfegh
+- `16:45:38` **stormiyy**: [emote:5748023:collectiblesLMAO]
+- `16:45:38` **YUD_A**: [emote:3390338:KillaydaHehe]
+- `16:45:38` **mehmetberat**: [emote:3390338:KillaydaHehe]
+- `16:45:39` **Guveninan**: [emote:5747887:collectiblesICANT]
+- `16:45:39` **Guveninan**: [emote:5747887:collectiblesICANT]
+- `16:45:39` **Ozonee**: [emote:5748031:collectibleswideKEKW]
+- `16:45:40` **mehmetberat**: [emote:3390338:KillaydaHehe]
+- `16:45:42` **atlantisli_ton_baligi**: [emote:5748010:collectiblesDIESOFCRINGE]
+- `16:45:42` **ceyhuntekin**: [emote:6316000:collectiblesCatDracular]
+- `16:45:43` **isaiah1389**: [emote:3390384:KillaydaHi]
+- `16:45:48` **EnisteminDoblosu**: Azarı ben yemedim sağol zheemu housdfşklsdşgk
+- `16:45:51` **hkeremo3**: halukDans
+- `16:45:58` **BEVVKE**: tipten niye girsin yakışıklı zaten çavolar ya baran poyraz emirk falan
+- `16:46:01` **Guveninan**: [emote:5747887:collectiblesICANT]
+- `16:46:03` **atlantisli_ton_baligi**: aranızda tokatlı var mı
+- `16:46:04` **EnisteminDoblosu**: lan
+- `16:46:07` **Lauda77**: Hocam bigNo mu verceksiniz
+- `16:46:08` **EnisteminDoblosu**: [emote:4148128:mericCat]
+- `16:46:09` **YUD_A**: ben
+- `16:46:12` **Alposky**: SONRA BANA YASAKLANIYOR... Ben niye İmamoğlu gibi takılıyom yav
+- `16:46:26` **Alposky**: ana vipim
+- `16:46:33` **YUD_A**: ?
+- `16:46:33` **mehmetberat**: ana
+- `16:46:35` **hkeremo3**: ana
+- `16:46:41` **miyusa**: yaa [emote:4148128:mericCat]
+- `16:46:41` **EnisteminDoblosu**: [emote:6406299:collectiblesIguanaJam]
+- `16:46:43` **mehmetberat**: ???
+- `16:46:43` **Alposky**: güzel vipim bi an gitti sandım
+- `16:46:44` **atlantisli_ton_baligi**: hiç öyle sordum [emote:5747909:collectiblespeepoClown]
+- `16:46:45` **kalpkiranhis**: abla gelecekte çok sinirlendiğini görebiliyorum sakin ol programı izlemekten vazgeçme sakın[emote:5756627:politeCat]
+- `16:46:48` **Lauda77**: adam grubu çalıştırmış tek başına, adama sen daha çok çalış diyorlar
+- `16:46:57` **miyusa**: [emote:4148074:HYPERCLAP]
+- `16:46:57` **zheemu**: [emote:4148074:HYPERCLAP]
+- `16:46:58` **mehmetberat**: [emote:37232:PeepoClap]
+- `16:46:59` **mehmetberat**: [emote:37232:PeepoClap]
+- `16:47:01` **mehmetberat**: [emote:37232:PeepoClap]
+- `16:47:01` **Lauda77**: [emote:4932984:purplebixialkis]
+- `16:47:03` **stormiyy**: [emote:4148074:HYPERCLAP]
+- `16:47:05` **YUD_A**: [emote:5748049:collectiblesAwkward]
+- `16:47:05` **HayirDayiKickteIzlemem**: [emote:37232:PeepoClap]
+- `16:47:09` **SaLL4s2**: ilayda ❤️
+- `16:47:10` **hkeremo3**: uyku
+- `16:47:10` **Alposky**: [emote:5748055:collectiblesCLEAN][emote:5748055:collectiblesCLEAN][emote:5748055:collectiblesCLEAN][emote:5748055:collectiblesCLEAN][emote:5748055:collectiblesCLEAN][emote:5748055:collectiblesCLEAN][emote:5748055:collectiblesCLEAN][emote:5748055:collectiblesCLEAN]
+- `16:47:11` **BotRix**: https://blerp.com/x/killayda
+- `16:47:14` **YUD_A**: uyku
+- `16:47:20` **mehmetberat**: peki ya paslanmaz mı? @zheemu
+- `16:47:23` **BEVVKE**: demir rakip şirket diye övmüyor
+- `16:47:26` **Alposky**: uyku ana
+- `16:47:29` **Lauda77**: Ne anlation amk adam hokage mi olacak
+- `16:47:29` **zheemu**: [emote:5747877:collectiblesdamn]
+- `16:47:33` **miyusa**: demiri permadan transfer çalımı yapmış big5
+- `16:47:36` **SaLL4s2**: [emote:6406333:collectiblesSynthPepe][emote:6406333:collectiblesSynthPepe][emote:6406333:collectiblesSynthPepe][emote:6406333:collectiblesSynthPepe][emote:6406333:collectiblesSynthPepe]
+- `16:47:39` **BurakSakinOl**: ohhhh
+- `16:47:41` **BotRix**: Tüm linkler için tıklayabilirsiniz https://linktr.ee/killayda
+- `16:47:43` **HayirDayiKickteIzlemem**: killayda mental
+- `16:47:45` **SaLL4s2**: [emote:6406333:collectiblesSynthPepe][emote:6406333:collectiblesSynthPepe][emote:6406333:collectiblesSynthPepe][emote:6406333:collectiblesSynthPepe]
+- `16:47:45` **BEVVKE**: samsun demirin spotify yaşı 17 çıkmış [emote:37226:KEKW]
+- `16:47:48` **hkeremo3**: KillaydaSleepingVEryComfortably
+- `16:48:05` **mehmetberat**: Arçelik'ten çelik var o olur mu [emote:3390338:KillaydaHehe]
+- `16:48:11` **zewox26**: grupta çatak olmadığından alabildiğimiz en iyi yorumları aldık
+- `16:48:41` **Lauda77**: burcu hoca bir sik bilmiyor, üzelme kardeşim
+- `16:48:43` **zewox26**: özer poyraza niye boka bakar gibi baktı demin
+- `16:48:44` **ceyhuntekin**: bugün bireysel olarak beğendim 2 3 kişiyi gruplar aynıydı gibi
+- `16:48:55` **atlantisli_ton_baligi**: üzelme [emote:37225:KEKLEO]
+- `16:48:59` **mehmetberat**: çok iyi uyudun abi [emote:37226:KEKW]
+- `16:49:02` **YUD_A**: JNCHNFHCFNC
+- `16:49:10` **BEVVKE**: [emote:5748001:collectiblesGoldenKEKWIDE]
+- `16:49:11` **Lauda77**: [emote:5748004:collectiblesGoldenNAHH]
+- `16:49:13` **ceyhuntekin**: [emote:5748100:collectiblesTimeout]
+- `16:49:14` **kalpkiranhis**: sakin ollll
+- `16:49:15` **akaOscar**: bana da geldi
+- `16:49:16` **EnisteminDoblosu**: ne geldi
+- `16:49:17` **mehmetberat**: [emote:5748100:collectiblesTimeout]
+- `16:49:20` **hkeremo3**: hiç öyle düşünme
+- `16:49:20` **zheemu**: [emote:37218:Clap]
+- `16:49:20` **mehmetberat**: [emote:37232:PeepoClap]
+- `16:49:21` **mehmetberat**: [emote:37232:PeepoClap]
+- `16:49:22` **akaOscar**: berkayı falan yollarlarsa bu yarışmaya işerim
+- `16:49:23` **BurakSakinOl**: berkay elemeye mi yoksa
+- `16:49:23` **mehmetberat**: [emote:37232:PeepoClap]
+- `16:49:24` **lumineerslly**: ah iloş ah bölümün başından beri var bende
+- `16:49:24` **BEVVKE**: taha-çatak mvp düellosu mu geliyor yoksa
+- `16:49:29` **Mehaz**: gelecekten geliyorum geleceğe gelmeyin [emote:5748079:collectiblesNOPERS]
+- `16:49:33` **PergenHan**: catak mvp secilirse sikinti
+- `16:49:40` **ceyhuntekin**: tahmin yapsam laf yiyecem
+- `16:49:40` **atlantisli_ton_baligi**: @killayda kozmik dengeyi bozdun gene dimi dünya tersten dönmeye başlayacak şimdi senin yüzünden [emote:4148128:mericCat]
+- `16:49:42` **ceyhuntekin**: [emote:5748103:collectiblesTssk]
+- `16:49:49` **deimari**: sen izledin mi dayı
+- `16:49:50` **Lauda77**: grp3 bigno gelirse.... big five binalarına bir adet iha yollamak zorunda kalabiliriz
+- `16:50:02` **akaOscar**: bu çocuk niye kağıttan okuyo gibi konuşuyo
+- `16:50:12` **ceyhuntekin**: bugünün en iyisi ömer faruktu bana göre
+- `16:50:13` **zheemu**: [emote:4148074:HYPERCLAP]
+- `16:50:16` **ceyhuntekin**: [emote:4148074:HYPERCLAP]
+- `16:50:31` **akaOscar**: [emote:5748064:collectiblesCOGGERS]
+- `16:50:33` **Mehaz**: dayıııı
+- `16:50:39` **YUD_A**: arda çatak şöyle iy böyle iyi
+- `16:50:47` **atlantisli_ton_baligi**: @killayda enflasyon yıl sonu % kaç olur sence [emote:5747966:collectiblesmonkaHmm]
+- `16:51:01` **ceyhuntekin**: yok ya bugün vermezler arda çataka bireysel mvp
+- `16:51:05` **ceyhuntekin**: o kadar olmaz heralde
+- `16:51:06` **Lauda77**: 31,31
+- `16:51:14` **MithrandirKick**: Dayım yayınları yerde yapma kararı almış
+- `16:51:16` **hkeremo3**: abla kakanı yap gl öyle izleyelim istersen
+- `16:51:19` **ceyhuntekin**: [emote:5748100:collectiblesTimeout]
+- `16:51:20` **EnisteminDoblosu**: Kira zam tavanı yüzde 31 açıklandı.
+- `16:51:23` **selimckk**: [emote:3806355:Killaydaozurlu]
+- `16:51:26` **zaheer35**: gta ne zaman
+- `16:51:31` **MithrandirKick**: [emote:5747996:collectiblesGoldenKEKW]
+- `16:51:32` **murocan1233**: abla koltuk niye okadar büyük
+- `16:51:33` **Guveninan**: [emote:3390338:KillaydaHehe]
+- `16:51:33` **ceyhuntekin**: [emote:4148074:HYPERCLAP]
+- `16:51:33` **Guveninan**: [emote:3390338:KillaydaHehe]
+- `16:51:33` **Guveninan**: [emote:3390338:KillaydaHehe]
+- `16:51:34` **Guveninan**: [emote:3390338:KillaydaHehe]
+- `16:51:34` **Guveninan**: [emote:3390338:KillaydaHehe]
+- `16:51:35` **akaOscar**: hayır ya
+- `16:51:36` **BotRix**: Sizler de linke tıklayarak Discord sunucumuza katılıp, muhabbete dahil olabilirsiniz: https://discord.gg/killayda
+- `16:51:38` **ceyhuntekin**: [emote:4148074:HYPERCLAP]
+- `16:51:39` **akaOscar**: Hayır ya
+- `16:51:40` **YUD_A**: [emote:3390338:KillaydaHehe]
+- `16:51:40` **Lauda77**: ANaaanızızı Sikeyim
+- `16:51:40` **Ozonee**: [emote:5748031:collectibleswideKEKW]
+- `16:51:40` **BurakSakinOl**: BAK
+- `16:51:40` **GlideGS**: ne kadar şaşırdık ya
+- `16:51:41` **stormiyy**: ya bi gidin yaaaaaaaa
+- `16:51:45` **selimckk**: [emote:5748059:collectiblesCopege]
+- `16:51:47` **Mehaz**: [emote:5747993:collectiblesPepeCringe]
+- `16:51:47` **Guveninan**: 31
+- `16:51:47` **hkeremo3**: alt f4
+- `16:51:48` **luysila**: sgsgsgsgsgsg
+- `16:51:49` **BurakSakinOl**: BOŞUNA YAPMADILAR ONU
+- `16:51:50` **murocan1233**: abla nerdesin
+- `16:51:52` **Lauda77**: adam bile şaşırdı amk sdfdsds
+- `16:51:52` **YUD_A**: ömer baş net mvp
+- `16:51:53` **BurakSakinOl**: OROSPU ÖOCUKLARI
+- `16:51:54` **BotRix**: Beni instagramdan takip etmek için: https://www.instagram.com/ilaydasasmaz/
+- `16:51:55` **Guveninan**: bura direkt harry potter geçiş
+- `16:51:57` **akaOscar**: Hayııır ya
+- `16:51:59` **miyusa**: NEEEEEEEE
+- `16:52:10` **Alposky**: Bacağınn mı uyuştu ne oldu ya çöktü yere yer sorfası gibi
+- `16:52:14` **YUD_A**: çatak ömer vs atıcak annanı sikim iyilik
+- `16:52:15` **Mehaz**: Konuş Burak Abi sesimiz ol
+- `16:52:17` **akaOscar**: hayat bitti
+- `16:52:17` **stormiyy**: ardayı elememek için bir program
+- `16:52:20` **MithrandirKick**: bir de geçen hafta garanti değil diyorlardı
+- `16:52:25` **Lauda77**: Taha ve Çatak dans edemiyorlar, anladim hocam
+- `16:52:25` **zewox26**: big çatak
+- `16:52:31` **lumineerslly**: arda çatak şimdi bi de mvp düellosuna girsin hadi
+- `16:52:33` **BurakSakinOl**: yok ben instamı buna meze edicem galiba
+- `16:52:35` **PergenHan**: arkada bide sarkiyi soyleyenler imdat ya
+- `16:52:36` **Guveninan**: ilayda sen elinden geleni yaptın üzülme
+- `16:52:36` **ceyhuntekin**: ömfaka uçurdu ya
+- `16:52:41` **BotRix**: https://blerp.com/x/killayda
+- `16:52:44` **Alposky**: ana tema
+- `16:52:45` **BEVVKE**: taha hak ettim diyor mudur acaba
+- `16:52:49` **stormiyy**: şaka mı ya
+- `16:52:51` **zheemu**: bok5
+- `16:52:52` **akaOscar**: hay amk ya, tahmin etmiştim de inanamıyorum
+- `16:52:53` **mehmetberat**: evet [emote:3390338:KillaydaHehe][emote:3390338:KillaydaHehe]
+- `16:52:55` **BEVVKE**: en kötü rapi yapan big yes oldu amk
+- `16:52:57` **hkeremo3**: tüm kuvvetlerini kullan abi
+- `16:53:04` **YUD_A**: +1
+- `16:53:10` **zewox26**: bu grup açıklanınca ekipler aralarında ee big yes belli zaten demiş bu arada performanstan önce
+- `16:53:11` **BotRix**: Tüm linkler için tıklayabilirsiniz https://linktr.ee/killayda
+- `16:53:11` **Guveninan**: [emote:5747856:collectiblesCAUGHT]
+- `16:53:17` **BurakSakinOl**: bunlar bi de elenmeyecek amk çıldırcam
+- `16:53:19` **MithrandirKick**: +
+- `16:53:19` **isaiah1389**: o olmaz
+- `16:53:21` **ceyhuntekin**: [emote:5748100:collectiblesTimeout]
+- `16:53:26` **Alposky**: paranın gözü kör olsun
+- `16:53:29` **hkeremo3**: kettle 5
+- `16:53:32` **Alposky**: LİYAKAT LİYAKAT
+- `16:53:41` **BEVVKE**: oww çatakın olduğu grup bigyes alır torpilden mi diyorlar aralarında
+- `16:53:42` **stormiyy**: takış çatağı ele
+- `16:53:42` **miyusa**: istanbula uçak biletimi aldım binayı basmaya gidiyorum
+- `16:53:43` **lumineerslly**: diğer 10 kişiden kim giderse gitsin çok üzülücem
+- `16:53:46` **MithrandirKick**: para ananıııııı...
+- `16:53:48` **mehmetberat**: [emote:3390338:KillaydaHehe]
+- `16:53:48` **BEVVKE**: çatak ondan mı sevilmiyor yoksa
+- `16:53:48` **YUD_A**: big no ilk grup oldu ömür elendi
+- `16:53:50` **mehmetberat**: [emote:3390338:KillaydaHehe]
+- `16:53:51` **mehmetberat**: [emote:3390338:KillaydaHehe]
+- `16:53:51` **Alposky**: !iyilik
+- `16:53:54` **MithrandirKick**: [emote:5747996:collectiblesGoldenKEKW]
+- `16:53:56` **stormiyy**: [emote:5748100:collectiblesTimeout]
+- `16:53:56` **BotRix**: ananı..
+- `16:53:57` **EnisteminDoblosu**: housdşflksdşgkdf
+- `16:53:58` **YUD_A**: [emote:3390338:KillaydaHehe]
+- `16:53:58` **miyusa**: [emote:5784129:buraksakinolHmm][emote:5784129:buraksakinolHmm]
+- `16:53:59` **Lauda77**: big5 artık böyle hissettiriyor : https://x.com/krintes31/status/2128438954814832829
+- `16:54:01` **EnisteminDoblosu**: Housdfşlkdgşlkdşlfkdg
+- `16:54:05` **Guveninan**: kızın modu sikildi ya
+- `16:54:08` **MithrandirKick**: [emote:5747996:collectiblesGoldenKEKW]
+- `16:54:10` **BEVVKE**: vay amk
+- `16:54:11` **stormiyy**: [emote:5747918:collectiblesReallyMad]
+- `16:54:12` **msxenontrioxide**: fdsakjhgşlkasdjflşkjsadflkjsadlkf
+- `16:54:18` **Alposky**: tatak
+- `16:54:18` **ceyhuntekin**: [emote:4148074:HYPERCLAP]
+- `16:54:19` **BurakSakinOl**: Tolga akış buraya gelsin bak sövücem galiba ona
+- `16:54:19` **BEVVKE**: çatak tolga akışın oğlu falan olmalı ya
+- `16:54:27` **msxenontrioxide**: aynen aynen
+- `16:54:28` **zheemu**: @ToIgaAKlS
+- `16:54:30` **ceyhuntekin**: ömfaka ağır iyiydi bugün
+- `16:54:35` **MithrandirKick**: ya birisi çıkıp diyemiyor ha siktir oradan diye
+- `16:54:40` **hkeremo3**: @berilturhanlar
+- `16:54:41` **miyusa**: ömeri seçmeyin de
+- `16:54:42` **lumineerslly**: ömürle berkayı eleme düellosuna mı koyacaklar kafayı yicem
+- `16:54:49` **akaOscar**: eh ömer mvp olacaksa yine çok da kötü değil
+- `16:54:51` **selimckk**: [emote:4148074:HYPERCLAP]
+- `16:54:51` **msxenontrioxide**: enes kayyum falan atayamaz mıyız cimerle falan
+- `16:54:54` **miyusa**: ph iyi bari
+- `16:54:54` **akaOscar**: ama big yes 2 değildi
+- `16:55:02` **YUD_A**: 2 yiğit olmalı ama çatak olucak malesef
+- `16:55:04` **BEVVKE**: çatak ömeri yenemez ki yine özali seçseydiniz
+- `16:55:04` **BurakSakinOl**: her şerde bi hayır
+- `16:55:11` **isaiah1389**: baranlar mı big no olacak
+- `16:55:20` **stormiyy**: yiğit olsun bari diğer mvp
+- `16:55:21` **hkeremo3**: big ass
+- `16:55:23` **Ozonee**: [emote:5748031:collectibleswideKEKW]
+- `16:55:27` **BEVVKE**: çatak bedavadan 1 puan daha aldı
+- `16:55:33` **BEVVKE**: big yes olduğu için puan aldı zaten
+- `16:55:37` **BerilTurhanlar**: Tolga beyle bağlantım yok yoksa yardımcı olurdum
+- `16:55:46` **zheemu**: saol
+- `16:55:47` **akaOscar**: ben kimi potaya atacaklarından çok korkuyorum
+- `16:55:50` **hkeremo3**: [emote:3390338:KillaydaHehe]
+- `16:55:58` **BEVVKE**: [emote:37226:KEKW]
+- `16:56:13` **ceyhuntekin**: bu grupta 2 main dans vardı bekliyodum
+- `16:56:13` **orontezz**: sıkıntıs
+- `16:56:16` **miyusa**: çatak sürekli big yes seçildiği için kendini çok iyi sanıyor en çok da ona üzülüyorum
+- `16:56:17` **orontezz**: [emote:4870616:Jahreinkaka]
+- `16:56:18` **BEVVKE**: esin rpsi yaptı la
+- `16:56:19` **atlantisli_ton_baligi**: @killayda mehdi geliyo diyolar haberin var mı napcaz [emote:37233:PogU]
+- `16:56:25` **selimckk**: [emote:5748059:collectiblesCopege]
+- `16:56:33` **akaOscar**: aha
+- `16:56:34` **YUD_A**: [emote:5747908:collectiblespeepoS]
+- `16:56:36` **lumineerslly**: oh beeeeeee
+- `16:56:36` **akaOscar**: aha wtf
+- `16:56:37` **Guveninan**: [emote:3390338:KillaydaHehe]
+- `16:56:37` **Guveninan**: [emote:3390338:KillaydaHehe]
+- `16:56:39` **EnisteminDoblosu**: ?
+- `16:56:40` **orontezz**: ciguli
+- `16:56:40` **YUD_A**: kıvanç
+- `16:56:41` **akaOscar**: poyraz
+- `16:56:45` **osmnguler**: ÖMÜR
+- `16:56:47` **miyusa**: ohaa
+- `16:56:48` **ceyhuntekin**: rapten en iyisin seçicekler işte kıvanç olur
+- `16:56:49` **lumineerslly**: işte bu ya
+- `16:56:49` **Guveninan**: he arda seçcekler sandım
+- `16:56:51` **Cerenimo_Ceren**: [emote:4680951:Metemetekedidans]
+- `16:56:53` **Ozonee**: [emote:5748031:collectibleswideKEKW]
+- `16:56:54` **localhostx86**: buney
+- `16:56:55` **akaOscar**: baneva kurtardı ya bölümü
+- `16:56:57` **BEVVKE**: rapi en iyi olan çatak değilse o grup nasıl big yes oldu AMK ALOOO
+- `16:56:58` **YUD_A**: çatak elenmicek
+- `16:56:58` **ParsLaurent**: Baneva işe yaramış
+- `16:57:07` **ceyhuntekin**: 3 rapçiden en iyisini seçicekler
+- `16:57:07` **EnisteminDoblosu**: Kıvanca sarılıyorlar bak
+- `16:57:10` **ceyhuntekin**: o kadar
+- `16:57:11` **BotRix**: https://blerp.com/x/killayda
+- `16:57:13` **isaiah1389**: kıvırcık eleman
+- `16:57:13` **Ozonee**: arda çatak bozulma oğluşşş
+- `16:57:13` **akaOscar**: poyraz :C
+- `16:57:16` **YUD_A**: [emote:5747956:collectiblesUnlucky]
+- `16:57:22` **Guveninan**: [emote:5747992:collectiblespepega]
+- `16:57:22` **YUD_A**: [emote:3390338:KillaydaHehe]
+- `16:57:22` **ParsLaurent**: [emote:5748088:collectiblesPepeLaugh]
+- `16:57:23` **BEVVKE**: [emote:37226:KEKW]
+- `16:57:24` **akaOscar**: [emote:5748031:collectibleswideKEKW]
+- `16:57:25` **msxenontrioxide**: [emote:4148074:HYPERCLAP]
+- `16:57:25` **YUD_A**: [emote:3390338:KillaydaHehe]
+- `16:57:26` **Cerenimo_Ceren**: [emote:3390338:KillaydaHehe]
+- `16:57:27` **Guveninan**: killayda neşesi
+- `16:57:31` **lumineerslly**: sonunda yüzümüz güldü ua
+- `16:57:33` **Hakanby**: [emote:37226:KEKW]
+- `16:57:34` **selimckk**: [emote:3806355:Killaydaozurlu]
+- `16:57:35` **zewox26**: çatak
+- `16:57:37` **BEVVKE**: fena bozuldu lavuk
+- `16:57:37` **miyusa**: [emote:3390396:KillaydaSwing]
+- `16:57:37` **isaiah1389**: [emote:5747967:collectiblesmonkaMEGA]
+- `16:57:39` **ParsLaurent**: [emote:37226:KEKW]
+- `16:57:40` **ceyhuntekin**: yine yes grubunda rahat adam
+- `16:57:41` **Guveninan**: [emote:3390338:KillaydaHehe]
+- `16:57:41` **BotRix**: Tüm linkler için tıklayabilirsiniz https://linktr.ee/killayda
+- `16:57:42` **BEVVKE**: ASJHDBASHJDSA
+- `16:57:43` **GlideGS**: [emote:3390338:KillaydaHehe]
+- `16:57:49` **hkeremo3**: yiaa
+- `16:57:50` **msxenontrioxide**: big no seçilsin bi
+- `16:57:53` **akaOscar**: bence de poyraz
+- `16:57:54` **ceyhuntekin**: kıvanç daha iyi
+- `16:57:56` **ParsLaurent**: [emote:4148074:HYPERCLAP]
+- `16:57:58` **msxenontrioxide**: [emote:4148074:HYPERCLAP]
+- `16:57:59` **zewox26**: poyraz da kendinin seçilmesini bekliyo u an
+- `16:58:02` **lumineerslly**: [emote:4148074:HYPERCLAP]
+- `16:58:06` **miyusa**: bence de poyrazdı
+- `16:58:06` **BEVVKE**: poyraz daha iyiydi ya
+- `16:58:11` **Cerenimo_Ceren**: [emote:4148074:HYPERCLAP]
+- `16:58:12` **Guveninan**: [emote:2483491:KillaydaShake]
+- `16:58:13` **isaiah1389**: diğer rapçı kıvırcık daha iyiydi
+- `16:58:13` **stormiyy**: arda olmadığı için herkes çok mutlu
+- `16:58:16` **YUD_A**: ömürle müslümanboyu potaya yollayın
+- `16:58:22` **ceyhuntekin**: gülüyor herif
+- `16:58:23` **isaiah1389**: drakula girmeliydi
+- `16:58:25` **ceyhuntekin**: [emote:6316000:collectiblesCatDracular]
+- `16:58:28` **localhostx86**: burak beni gönderdi yaklaşık bir saat önce trafik vardı yeni gelebildim
+- `16:58:39` **ceyhuntekin**: perma 2
+- `16:58:39` **Guveninan**: [emote:5747992:collectiblespepega]
+- `16:58:43` **Cerenimo_Ceren**: [emote:3390338:KillaydaHehe]
+- `16:58:43` **Guveninan**: bunlar
+- `16:58:44` **zewox26**: big yes grubunda olmasına rağmen o kadar iyi rap yaptı ki başka gruptan mvp çıkarttılar
+- `16:58:45` **Guveninan**: permatik
+- `16:58:47` **Ozonee**: [emote:5748031:collectibleswideKEKW]
+- `16:58:47` **Guveninan**: koysun
+- `16:58:48` **YUD_A**: [emote:3390338:KillaydaHehe]
+- `16:58:49` **EnisteminDoblosu**: [emote:3390338:KillaydaHehe]
+- `16:58:52` **miyusa**: neyse ömer hak etti
+- `16:58:52` **stormiyy**: efe elensin artık bari
+- `16:58:52` **localhostx86**: heee unutmuşlar
+- `16:58:52` **ParsLaurent**: [emote:5748088:collectiblesPepeLaugh]
+- `16:58:57` **EnisteminDoblosu**: [emote:3390338:KillaydaHehe]
+- `16:59:02` **Cerenimo_Ceren**: [emote:3390338:KillaydaHehe]
+- `16:59:04` **localhostx86**: :D
+- `16:59:16` **ceyhuntekin**: aynısını kızlarda yapıcaklardı eser en iyisi olunca zaten gerek kalmadı
+- `16:59:17` **AufWolke**: [emote:6406333:collectiblesSynthPepe]
+- `16:59:20` **zewox26**: baran güven ne kadar silikti bu bölüm
+- `16:59:23` **EnisteminDoblosu**: 5 tane göndereceğim dedi harbi gönderdi
+- `16:59:25` **EnisteminDoblosu**: xd
+- `16:59:35` **AufWolke**: vay bee
+- `16:59:35` **DarkShift**: [emote:3390396:KillaydaSwing]
+- `16:59:39` **Lauda77**: gözarda edemeyiz
+- `16:59:41` **caillast0**: [emote:5747952:collectiblespeepoSip]
