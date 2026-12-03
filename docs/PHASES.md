@@ -166,15 +166,25 @@ olmaması, `start()` sonrası tekrar tetiklenmesi.
 
 ---
 
-## Faz 9: Test ve Doğrulama
+## Faz 9: Test ve Doğrulama ✅
 
 **Kapsam:**
-- [ ] Birim testler (node:test)
-- [ ] Mock WebSocket testi
-- [ ] Mock GitHub API testi
-- [ ] Manuel canlı test raporu
+- [x] Birim testler (node:test) — **117/117** (`npm test`): app 25,
+  collector 11, config 9, github 20, kick-ws 9, kick 7, scheduler 20,
+  storage 16
+- [x] Mock WebSocket testi — `test/kick-ws.test.js` (9 test): `global
+  fetch` mock'u (Kick REST uçları) + `centrifugeFactory` enjeksiyonu
+  (`src/kick/listener.js`'e eklendi) ile REST akışı, JWT yenileme,
+  abonelik kanalı, ChatMessageEvent işleme/normalizasyon, event
+  filtreleme, bozuk JSON dayanıklılığı, çoklu kanal
+- [x] Mock GitHub API testi — `test/github.test.js` (20 test, mock
+  octokit): create/update, 401/403 rate limit/404/409/422, path
+  traversal, pushFiles kısmi başarı
+- [x] Manuel canlı test raporu — `docs/LIVE-TEST-REPORT.md` (Faz 3-8
+  canlı kanıtları, ortam, yeniden çalıştırma, sınırlamalar)
 
-**Test:** `npm test` → tüm testler geçer.
+**Test:** `npm test` → **117/117 test geçti** (0 başarısız). Rapor:
+`docs/LIVE-TEST-REPORT.md`.
 
 ---
 

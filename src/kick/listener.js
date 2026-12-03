@@ -97,6 +97,7 @@ export async function fetchChatConnection(channelId, clientId) {
  * @param {(msg: KickMessage) => void} onMessage
  * @param {object} [options]
  * @param {boolean} [options.logger]
+ * @param {Function} [options.centrifugeFactory] - test için mock (ws, opts) => {on,newSubscription,connect,disconnect}
  * @returns {Promise<{ disconnect: () => void }>}
  */
 async function connectStreamer(username, onMessage, options = {}) {
@@ -113,7 +114,9 @@ async function connectStreamer(username, onMessage, options = {}) {
   const token = await fetchConnectionToken(clientId);
   const wsUrl = await fetchChatConnection(channelId, clientId);
 
-  const centrifuge = new Centrifuge(wsUrl, {
+  const makeCentrifuge =
+    options.centrifugeFactory ?? ((url, opts) => new Centrifuge(url, opts));
+  const centrifuge = makeCentrifuge(wsUrl, {
     token,
     // Yeniden bağlanırken taze JWT al (token ~45 dk geçerli)
     getToken: () => fetchConnectionToken(clientId),
@@ -174,6 +177,7 @@ async function connectStreamer(username, onMessage, options = {}) {
  * @param {(msg: KickMessage) => void} onMessage - Mesaj geldiğinde çağrılır
  * @param {object} [options]
  * @param {boolean} [options.logger] - bağlantı loglarını aç
+ * @param {Function} [options.centrifugeFactory] - test için mock WebSocket istemcisi
  * @returns {{ disconnect: () => void, clients: Map<string, Promise<object>> }}
  */
 export function createListener(streamers, onMessage, options = {}) {
