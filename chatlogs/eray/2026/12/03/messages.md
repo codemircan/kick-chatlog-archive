@@ -28,3 +28,1604 @@
 - `16:14:56` **Jestouch**: as
 - `16:14:58` **meysai**: as
 - `16:14:58` **KayseriliYaglama38**: ordada 1 vuruyon
+- `16:15:11` **vShot**: As
+- `16:15:13` **meysai**: hadi be ordan[emote:5747876:collectiblesGAGAGA]
+- `16:15:24` **Alperen038**: sa
+- `16:15:26` **KayseriliYaglama38**: yeter
+- `16:15:27` **Rev11v78**: As
+- `16:15:29` **meysai**: as hg
+- `16:15:32` **Alperen038**: hb
+- `16:15:33` **KayseriliYaglama38**: as hg
+- `16:15:35` **Iuent**: as
+- `16:15:40` **meysai**: [emote:5747924:collectiblesShrug]
+- `16:15:42` **Alperen038**: hb cano
+- `16:15:44` **Iuent**: [emote:5671927:hobbitemokedi]
+- `16:15:50` **meysai**: [emote:5748082:collectiblesOMEGADANCE]
+- `16:16:03` **atakanc32**: merhaba
+- `16:16:10` **meysai**: çok soğuk
+- `16:16:27` **Iuent**: ASIRI SOGUK
+- `16:16:29` **Alperen038**: bune soğuk ...
+- `16:16:32` **atakanc32**: rhaider burda mı
+- `16:16:36` **mertpm**: 815 saat vay be
+- `16:16:37` **meysai**: soğuk.
+- `16:16:38` **AK2W**: merhaba
+- `16:16:49` **bekogt**: selamın aleyküm
+- `16:16:53` **Paksona0**: aleyküm selam
+- `16:16:54` **Alperen038**: as
+- `16:16:54` **xMaartiN**: [emote:5748031:collectibleswideKEKW]
+- `16:16:54` **meysai**: as
+- `16:17:01` **Iuent**: kar yagması da bi seyi degistirmedi
+- `16:17:04` **atakanc32**: merhaba
+- `16:17:09` **astendsavage**: sto con la mia baddie in festa
+- `16:17:12` **KayseriliYaglama38**: haftaya tüm gün kar yağıcak 🙂
+- `16:17:13` **meysai**: hala soğuk hatta daha soğuk
+- `16:17:22` **apaci**: aga watchtime nması bakıyoz
+- `16:17:23` **Alperen038**: kar ne yeniyor mu
+- `16:17:35` **astendsavage**: pazartesi diyorlar
+- `16:17:42` **Iuent**: [emote:6207334:falconn2kfses]
+- `16:17:47` **Alperen038**: deniz seviyesindeyim yağmaz bize
+- `16:18:02` **Paksona0**: claude ne kadar güzel bişey ya
+- `16:18:05` **meysai**: [emote:5748104:collectiblespeepoSadLeave]
+- `16:18:13` **AK2W**: [emote:5747993:collectiblesPepeCringe]
+- `16:18:16` **Iuent**: [emote:5776306:SercanZurnadua]
+- `16:18:17` **astendsavage**: [emote:5748050:collectiblesBLABBERING]
+- `16:18:17` **Paksona0**: [emote:5747883:collectiblesaga]
+- `16:18:18` **CRyo66**: [emote:4316226:barankalp]
+- `16:18:18` **KayseriliYaglama38**: [emote:5747936:collectiblesWICKED]
+- `16:18:19` **DOLMA_parmak**: [emote:5747985:collectiblesmeandyou]
+- `16:18:29` **meysai**: @Emrevzx
+- `16:18:35` **Paksona0**: OLAY BUDUR YA
+- `16:18:38` **Iuent**: [emote:5671927:hobbitemokedi]
+- `16:18:54` **atakanc32**: bu chatte sadece rhaider to lamış beni
+- `16:19:00` **meysai**: neden
+- `16:19:03` **Iuent**: ikizim umarım böcek cıkmaz
+- `16:19:09` **Alperen038**: FurkannnBaba [emote:5756668:EZ]
+- `16:19:14` **meysai**: umarim...
+- `16:19:16` **OsmanBayk**: [emote:5747987:collectibleslookUp]
+- `16:19:19` **Paksona0**: benim ikiz bone aizen amk
+- `16:19:21` **AK2W**: ?
+- `16:19:24` **KayseriliYaglama38**: [emote:5747938:collectiblesWaiting]
+- `16:19:25` **Iuent**: KLSDNLŞKSNIKLSANJIPKSJAN
+- `16:19:33` **Paksona0**: [emote:5748015:collectiblesVoices]
+- `16:19:34` **Iuent**: [emote:37234:Prayge]
+- `16:19:34` **astendsavage**: rollenme ya
+- `16:19:43` **KayseriliYaglama38**: @izmitlieno41 bul beni
+- `16:19:44` **meysai**: [emote:5748100:collectiblesTimeout]
+- `16:19:50` **s2mikemir1207**: [emote:6406299:collectiblesIguanaJam]
+- `16:20:04` **Iuent**: o kesin böcek
+- `16:20:11` **meysai**: +
+- `16:20:11` **ugwr7j**: benim ikiz mod çıktı
+- `16:20:19` **meysai**: hmm
+- `16:20:22` **KayseriliYaglama38**: 1 aylık aboneymiş görecez
+- `16:20:22` **Alperen038**: [emote:4847430:alperen038mhm]
+- `16:20:27` **resitlocked**: Kick Wrappede nerden bakıyoz
+- `16:20:28` **Roxsy7**: SA
+- `16:20:32` **eemirhan1903**: sa
+- `16:20:32` **Alperen038**: as hg
+- `16:20:32` **meysai**: as
+- `16:20:32` **PunisherBabacan**: erayın ruh ikizi kim acaba ya
+- `16:20:35` **s2mikemir1207**: [emote:5748050:collectiblesBLABBERING]
+- `16:20:36` **KayseriliYaglama38**: google yaz çıkıyor
+- `16:20:39` **Iuent**: imkanı yok böcek cıkmamasının
+- `16:20:43` **Paksona0**: rexburak nerde lan 950 kere karşılıklı mesajlaşmışız amk
+- `16:20:46` **ugwr7j**: z
+- `16:20:49` **KayseriliYaglama38**: 🤣
+- `16:20:51` **s2mikemir1207**: En cok izlediginiz kisi kim
+- `16:20:52` **Iuent**: kicklogz
+- `16:20:53` **meysai**: hobbit muhtemelen
+- `16:20:58` **DEGA31**: **********
+- `16:21:03` **AK2W**: *********
+- `16:21:04` **DOLMA_parmak**: [emote:5748055:collectiblesCLEAN]
+- `16:21:08` **meysai**: küfür
+- `16:21:10` **Iuent**: [emote:5671927:hobbitemokedi]
+- `16:21:11` **Paksona0**: küfürmü edilid
+- `16:21:13` **tugis1905**: sssssaaaaaaaaa
+- `16:21:16` **DEGA31**: yo
+- `16:21:20` **Iuent**: as
+- `16:21:20` **s2mikemir1207**: Asssss
+- `16:21:21` **meysai**: biri sövdü
+- `16:21:24` **DEGA31**: izleme saatimi çğrenmek istedim
+- `16:21:27` **Paksona0**: küfür olayı olmadımı
+- `16:21:29` **Iuent**: [emote:5671927:hobbitemokedi]
+- `16:21:31` **astendsavage**: a*******
+- `16:21:32` **KayseriliYaglama38**: 🤣🤣🤣
+- `16:21:33` **meysai**: neyse
+- `16:21:36` **AK2W**: @OsmanBayk *******
+- `16:21:37` **c0de2nllx4**: sa
+- `16:21:38` **s2mikemir1207**: [emote:6406307:collectiblesBandanaCat]
+- `16:21:40` **AK2W**: *******************************************************
+- `16:21:40` **Iuent**: [emote:5671927:hobbitemokedi]
+- `16:21:42` **meysai**: aaaaaaa
+- `16:21:44` **AK2W**: *****************************************************************************************
+- `16:21:47` **astendsavage**: ***************
+- `16:21:48` **Iuent**: [emote:5671927:hobbitemokedi]
+- `16:21:49` **meysai**: AAAAAAAA
+- `16:21:52` **OsmanBayk**: ******
+- `16:21:56` **OsmanBayk**: ****
+- `16:21:56` **Iuent**: osman
+- `16:21:57` **DEGA31**: **********
+- `16:22:02` **s2mikemir1207**: *********
+- `16:22:06` **atakanc32**: star wars
+- `16:22:06` **KayseriliYaglama38**: [emote:5747984:collectiblespeepoHappy]
+- `16:22:07` **DOLMA_parmak**: osman[emote:5747985:collectiblesmeandyou]
+- `16:22:09` **OsmanBayk**: he
+- `16:22:11` **Rhaider**: Sa
+- `16:22:13` **Iuent**: naber
+- `16:22:14` **meysai**: as
+- `16:22:14` **KayseriliYaglama38**: as
+- `16:22:15` **DOLMA_parmak**: as
+- `16:22:20` **OsmanBayk**: iyi sen
+- `16:22:21` **Iuent**: as
+- `16:22:24` **astendsavage**: @AK2W #%!
+- `16:22:25` **AK2W**: bedo neden geldin
+- `16:22:25` **Paksona0**: feto şifresi mi veriyon
+- `16:22:29` **Iuent**: iyi ben de
+- `16:22:33` **vShot**: As
+- `16:22:35` **OsmanBayk**: daim olsun
+- `16:22:35` **Alperen038**: as
+- `16:22:35` **astendsavage**: 🤬
+- `16:22:36` **meysai**: FLKJDGHKDLŞJFLHK
+- `16:22:37` **OsmanBayk**: @AK2W
+- `16:22:37` **Rhaider**: işimiz bu
+- `16:22:39` **OsmanBayk**: ******
+- `16:22:40` **Iuent**: senin de
+- `16:22:40` **AK2W**: ne var
+- `16:22:44` **astendsavage**: 🤬
+- `16:22:47` **Paksona0**: ne bu aktiflik lan
+- `16:22:48` **Rhaider**: OWWW
+- `16:22:49` **Iuent**: [emote:5671927:hobbitemokedi]
+- `16:22:51` **Rhaider**: olay büüyk
+- `16:22:53` **Rhaider**: [emote:6163976:collectiblesMurlocJam]
+- `16:22:57` **OsmanBayk**: ****** @AK2W
+- `16:22:58` **meysai**: [emote:5748013:collectiblesRAGEY]
+- `16:23:04` **AK2W**: duymuyom seni
+- `16:23:06` **Iuent**: [emote:5671927:hobbitemokedi]
+- `16:23:07` **TheAlperenSS**: sa as ****
+- `16:23:11` **astendsavage**: ***
+- `16:23:16` **meysai**: *
+- `16:23:19` **Alperen038**: 532 saat eray izlemişim çok az
+- `16:23:21` **s2mikemir1207**: [emote:37232:PeepoClap]
+- `16:23:26` **serkankrn**: Sa
+- `16:23:29` **Alperen038**: as hg
+- `16:23:29` **meysai**: as
+- `16:23:30` **s2mikemir1207**: As
+- `16:23:35` **astendsavage**: ******* 🤬🤬
+- `16:23:37` **Iuent**: asırı az
+- `16:23:43` **Iuent**: [emote:5671927:hobbitemokedi]
+- `16:23:44` **TheAlperenSS**: ben 240 sasırdım az olmasına
+- `16:23:48` **AK2W**: @OsmanBayk herhangi bir şey kullanıyor musun
+- `16:23:51` **Alperen038**: biznıs man
+- `16:23:52` **yaramaz_bakkal11**: **********
+- `16:23:53` **OsmanBayk**: yoo
+- `16:23:57` **AK2W**: okey
+- `16:23:59` **meysai**: hmmmmmmmmmmmmmm
+- `16:24:00` **eemirhan1903**: en çok kim eray izledi acaba kaç saat
+- `16:24:00` **Iuent**: hmmm
+- `16:24:03` **Alperen038**: çok az
+- `16:24:08` **Iuent**: DSJULKOAOLAKISHNDOLIKAHSJNDPIOKHJWEN
+- `16:24:09` **OsmanBayk**: ne öyle okey diyon
+- `16:24:11` **OsmanBayk**: hayırdır
+- `16:24:15` **Alperen038**: düşünün bakalım
+- `16:24:17` **AK2W**: yani
+- `16:24:18` **meysai**: :D
+- `16:24:18` **Iuent**: [emote:5671927:hobbitemokedi]
+- `16:24:22` **legend190723**: yayınlandı mı kick wrap
+- `16:24:22` **KayseriliYaglama38**: 🤣
+- `16:24:25` **meysai**: AHA
+- `16:24:26` **OsmanBayk**: f5
+- `16:24:26` **Iuent**: sa
+- `16:24:27` **Safualr**: SA
+- `16:24:28` **sssBerke**: f5
+- `16:24:28` **kyoichi**: sa
+- `16:24:28` **Kadir_16**: F5
+- `16:24:29` **Talhabtl**: [emote:37229:OOOO]
+- `16:24:30` **Johnnyberk**: başlayalım başlayalııım
+- `16:24:30` **Alperen038**: f5
+- `16:24:31` **c0de2nllx4**: sa
+- `16:24:31` **KyleinT**: sa
+- `16:24:31` **Paksona0**: as
+- `16:24:32` **SerhatEdits**: [emote:4148074:HYPERCLAP]
+- `16:24:32` **Rooltss**: [emote:5756668:EZ]
+- `16:24:33` **meysai**: SA
+- `16:24:34` **eemirhan1903**: var gir bak
+- `16:24:35` **arasqwzz**: sa
+- `16:24:36` **AK2W**: @Iuent xd
+- `16:24:38` **Rhaider**: F5
+- `16:24:38` **KICKyigitYGT**: sa
+- `16:24:38` **Alperen038**: sa as
+- `16:24:38` **Rhaider**: F5
+- `16:24:39` **Rhaider**: F5
+- `16:24:39` **Rhaider**: F5
+- `16:24:39` **3nes6**: şarkıyı versene
+- `16:24:39` **aktay**: ee
+- `16:24:39` **TheAlperenSS**: baran 1. cıktı kanım dondu
+- `16:24:39` **s2mikemir1207**: Sa
+- `16:24:40` **Rhaider**: F5
+- `16:24:42` **Ghatonn**: erken ac hadıı
+- `16:24:42` **thypex**: sa as
+- `16:24:43` **frzW**: SA
+- `16:24:44` **fatiihsm**: sa
+- `16:24:44` **SerhatEdits**: [emote:5756668:EZ]
+- `16:24:45` **Ardaa_U**: sa
+- `16:24:45` **vShot**: sa
+- `16:24:46` **Iuent**: ?
+- `16:24:46` **Siyahh5**: [emote:5748039:collectibleswidepeepoShy]
+- `16:24:47` **weiqs**: [emote:6406279:collectiblesHeels]
+- `16:24:47` **yigithamza5454**: sa
+- `16:24:48` **KICKyigitYGT**: SA
+- `16:24:49` **kunetegay31**: [emote:5387806:ilkerfiratsasirma]
+- `16:24:49` **eemirhan1903**: [emote:39265:EDMusiC]
+- `16:24:50` **FFxinq**: sa
+- `16:24:50` **Nxjaye1**: sa
+- `16:24:52` **efedemir_34**: sa
+- `16:24:52` **arasqwzz**: pandik atak
+- `16:24:52` **Mier08**: ERKEN ACTIN KALBİMİ KAZANDIN ERO
+- `16:24:53` **Paksona0**: [emote:5747948:collectiblesbaseg]
+- `16:24:53` **Alperen038**: yok edilmelisin
+- `16:24:53` **roseKs**: HEDEF HEDEF
+- `16:24:53` **efepapich**: saa
+- `16:24:53` **Jeneb1r**: SA
+- `16:24:54` **legend190723**: nerden bakıcam
+- `16:24:54` **rzayevv655**: sa
+- `16:24:54` **KnglBasinda**: SA BEYLER
+- `16:24:54` **Rooltss**: [emote:5756668:EZ]
+- `16:24:56` **Rhaider**: AS HG HG
+- `16:24:56` **Brutusreal**: heyyooo
+- `16:24:56` **Cameroner**: [emote:37245:peepoDJ]
+- `16:24:57` **Jestouch**: [emote:5747951:collectiblescatsittingverycomfortable]
+- `16:24:57` **Ardaa_U**: [emote:5756668:EZ]
+- `16:24:58` **nnjFrost**: SA
+- `16:24:58` **Dorukbr**: sa
+- `16:24:58` **HamzaLEE**: sa
+- `16:24:59` **KnglCagatay**: sa
+- `16:25:00` **arasqwzz**: [emote:5756668:EZ]
+- `16:25:00` **hasena17**: SA
+- `16:25:00` **Siyahh5**: ıkızım burdamısın
+- `16:25:00` **TriplechickenBerk**: [emote:5748116:collectiblesAmogus]
+- `16:25:00` **MorganYusuf**: kick wrappedler bakıldımı gençler
+- `16:25:00` **Iuent**: [emote:5671927:hobbitemokedi]
+- `16:25:01` **nispac**: [emote:5756668:EZ]
+- `16:25:01` **UstaZK**: sa
+- `16:25:01` **RusherCrusher34**: hhhhhhhhhhhhhhhhhh
+- `16:25:02` **furkhizm**: [emote:5756668:EZ]
+- `16:25:02` **termokings**: yabuneaq
+- `16:25:02` **aktay**: [emote:5756668:EZ]
+- `16:25:02` **analances098**: sa
+- `16:25:02` **APONUN_AGZINA_ATTIRAN**: SA BEYLER
+- `16:25:02` **Swechia**: AS
+- `16:25:02` **Ramocrr**: lan oe bu video ne böyle
+- `16:25:02` **Jeneb1r**: [emote:5748117:collectiblespeepoJAM]
+- `16:25:02` **walpowerJ**: [emote:1730754:emojiAwake]
+- `16:25:03` **goatmars**: bu sözler ne ya
+- `16:25:03` **Serif_karagul**: tükan abe
+- `16:25:04` **SerhatEdits**: PANİK ATAK
+- `16:25:05` **YOODA31**: sa
+- `16:25:05` **Rhaider**: @AK2W 5 ARALIK ....
+- `16:25:05` **aka00xx**: [emote:5747886:collectiblesHmm]
+- `16:25:05` **efe_r21**: sa
+- `16:25:06` **s2mikemir1207**: PANİK ATAKK
+- `16:25:07` **haccopasha**: bu kim
+- `16:25:07` **Pembepanter1905**: sa
+- `16:25:07` **arasqwzz**: [emote:5747996:collectiblesGoldenKEKW]
+- `16:25:07` **KICKyigitYGT**: uzimi olcan lan sen bizim başımıza
+- `16:25:09` **marjinalmaymun**: 5-10 dk geç açardı hayırdır 2 gündür erkan giriyor
+- `16:25:09` **HamzaLEE**: [emote:5756668:EZ]
+- `16:25:09` **Ardaa_U**: pandik atak
+- `16:25:09` **nnjFrost**: AS
+- `16:25:10` **eemirhan1903**: gogole kick wrapped yaz
+- `16:25:10` **Swechia**: AS
+- `16:25:10` **bursalimemo**: Gencim naber
+- `16:25:11` **KISE1661**: SA AS
+- `16:25:11` **jeensaa**: [emote:5756668:EZ]
+- `16:25:11` **berat_s2g33**: [emote:1730752:emojiAngel]
+- `16:25:12` **AK2W**: ben çıkardım
+- `16:25:12` **rzayevv655**: baba naber ya
+- `16:25:12` **mustafa332**: [emote:5756668:EZ]
+- `16:25:12` **Serif_karagul**: Olm bu sözler iyi deil ya
+- `16:25:13` **walpowerJ**: [emote:1730755:emojiBubbly]
+- `16:25:13` **Keroliii**: [emote:5756668:EZ]
+- `16:25:14` **PSD1907**: saa
+- `16:25:14` **xNagi_99**: PANDİK ATAKK
+- `16:25:15` **BASsofi**: PANDİK ATAK
+- `16:25:15` **KnglBasinda**: PANİK ATAK
+- `16:25:15` **KnglCagatay**: [emote:5882722:BANG][emote:5882722:BANG]
+- `16:25:15` **SerhatEdits**: PANDİK ATAK
+- `16:25:16` **haccopasha**: tipe bak
+- `16:25:16` **YeXe6363**: SA
+- `16:25:16` **AliFatih0**: bune abi
+- `16:25:17` **Iuent**: [emote:5671927:hobbitemokedi]
+- `16:25:18` **Tekin0852**: sa
+- `16:25:18` **frzW**: [emote:5756668:EZ]
+- `16:25:18` **meerviiss**: selam
+- `16:25:18` **YOODA31**: as
+- `16:25:19` **Ediz78**: [emote:5756668:EZ]
+- `16:25:19` **berat_s2g33**: [emote:3753119:asmonSmash]
+- `16:25:19` **Amasyac**: slmmmmmmm
+- `16:25:19` **Yeyyx99**: sa
+- `16:25:19` **mustafa332**: [emote:6406331:collectiblesEwwwPimp]
+- `16:25:20` **akxlxld**: sa
+- `16:25:20` **kkjaxx**: naber eraycan abim iyimiisin
+- `16:25:20` **Rhaider**: :)
+- `16:25:20` **Alperen038**: [emote:5748082:collectiblesOMEGADANCE]
+- `16:25:20` **sudis2277**: sa
+- `16:25:20` **arasqwzz**: [emote:5747996:collectiblesGoldenKEKW]
+- `16:25:21` **Huzisz**: asssslanım hoşgeldin
+- `16:25:21` **sujedbbd**: selamın aleykum
+- `16:25:21` **arda196752**: sa
+- `16:25:21` **aIperenzurna**: pandik atak
+- `16:25:21` **burakz67**: sa
+- `16:25:21` **Tscr01**: I vape
+- `16:25:21` **aktay**: [emote:5756668:EZ]
+- `16:25:22` **CanKharn**: sa
+- `16:25:22` **meysai**: [emote:5748082:collectiblesOMEGADANCE]
+- `16:25:22` **wolty03**: sa as
+- `16:25:23` **Jeneb1r**: [emote:5748122:collectiblespepeD]
+- `16:25:23` **monnigt**: [emote:5756668:EZ]
+- `16:25:23` **xNagi_99**: PANDİK ATAKK BROOOO
+- `16:25:23` **Serif_karagul**: Pandik atak
+- `16:25:24` **koska_4**: selam kızlaaaarrr
+- `16:25:24` **Mier08**: [emote:5756668:EZ]
+- `16:25:25` **Kronik22**: [emote:5756614:CaptFail]
+- `16:25:25` **meerviiss**: [emote:37226:KEKW]
+- `16:25:25` **SerhatEdits**: [emote:5756668:EZ]
+- `16:25:26` **emreeben0**: [emote:5756668:EZ]
+- `16:25:27` **Iuent**: [emote:5671927:hobbitemokedi]
+- `16:25:27` **mustafa332**: [emote:4824650:rahmicansss]
+- `16:25:27` **bueny0101**: [emote:6406333:collectiblesSynthPepe][emote:6406329:collectiblesFlamingO][emote:6406300:collectiblesMoney][emote:6406292:collectiblesChaseYou]
+- `16:25:27` **GASTOYA**: [emote:39251:beeBobble]
+- `16:25:28` **AliFatih0**: [emote:5756668:EZ]
+- `16:25:28` **RGHTN**: SA
+- `16:25:28` **merett**: [emote:5756668:EZ]
+- `16:25:28` **sekmenfps**: [emote:5756668:EZ]
+- `16:25:29` **berkocako**: [emote:5756668:EZ]
+- `16:25:29` **burakz67**: sa
+- `16:25:30` **Jeneb1r**: [emote:5748122:collectiblespepeD]
+- `16:25:30` **erreenn597**: [emote:5756668:EZ]
+- `16:25:30` **APONUN_AGZINA_ATTIRAN**: [emote:5756668:EZ]
+- `16:25:31` **duruwlyx**: [emote:37226:KEKW]
+- `16:25:31` **xNagi_99**: [emote:5756668:EZ]
+- `16:25:31` **CemYilmazDegilim_40**: selammmmmm
+- `16:25:31` **egelozi**: [emote:2462726:erayO][emote:2462726:erayO][emote:2462726:erayO][emote:2462726:erayO][emote:2462726:erayO]
+- `16:25:31` **Bera_ttz14**: Lülükü
+- `16:25:31` **kivanc_25**: sa
+- `16:25:32` **Huzisz**: [emote:5748116:collectiblesAmogus]
+- `16:25:32` **kunetegay31**: [emote:5328882:ilkerfiratyozgat][emote:5328882:ilkerfiratyozgat][emote:5328882:ilkerfiratyozgat][emote:5328882:ilkerfiratyozgat][emote:5328882:ilkerfiratyozgat][emote:5328882:ilkerfiratyozgat][emote:5328882:ilkerfiratyozgat][emote:5328882:ilkerfiratyozgat][emote:5328882:ilkerfiratyozgat][emote:5328882:ilkerfiratyozgat]
+- `16:25:32` **walpowerJ**: [emote:1579033:emojiAstonished]
+- `16:25:33` **zeynepnnl**: [emote:1730752:emojiAngel]
+- `16:25:33` **Mr_rengoku015**: SA kuzenler
+- `16:25:33` **arasqwzz**: [emote:5756668:EZ]
+- `16:25:34` **mustafa332**: [emote:4840804:rahmicanordek]
+- `16:25:34` **haccopasha**: köpeğe sıkmışlar
+- `16:25:34` **Serif_karagul**: ya eray bu ne susks8sbwiwbeoe
+- `16:25:34` **TheAlperenSS**: bu kickin var ya
+- `16:25:34` **Amasyac**: [emote:5882722:BANG][emote:5882722:BANG][emote:5882722:BANG][emote:5882722:BANG][emote:5882722:BANG][emote:5882722:BANG][emote:5882722:BANG][emote:5882722:BANG][emote:5882722:BANG][emote:5882722:BANG]
+- `16:25:35` **s2mikemir1207**: Ad
+- `16:25:35` **SrNarcos**: sa
+- `16:25:35` **xtolgs**: [emote:5756668:EZ]
+- `16:25:36` **Berkay361**: [emote:5756668:EZ]
+- `16:25:37` **Roxsy7**: [emote:6406331:collectiblesEwwwPimp]
+- `16:25:37` **AliFatih0**: [emote:5756668:EZ]
+- `16:25:38` **10UR_REISSS**: [emote:5748116:collectiblesAmogus]
+- `16:25:38` **aIperenzurna**: sa
+- `16:25:38` **RGHTN**: [emote:5756668:EZ]
+- `16:25:38` **KnglBasinda**: @sleberr aşkooooo
+- `16:25:38` **Nxjaye1**: [emote:5756668:EZ]
+- `16:25:39` **CemYilmazDegilim_40**: ismim nasıll
+- `16:25:39` **ulunfy**: sa
+- `16:25:39` **xNagi_99**: [emote:5756668:EZ]
+- `16:25:39` **Sivan77**: SA
+- `16:25:40` **merett**: [emote:5756668:EZ]
+- `16:25:40` **WolfTheRetro**: [emote:5380973:shoulderRoll]
+- `16:25:40` **kaplan07123**: [emote:5756677:TriKool][emote:5756677:TriKool][emote:5756677:TriKool][emote:5756677:TriKool][emote:5756677:TriKool][emote:5756677:TriKool][emote:5756677:TriKool]
+- `16:25:40` **ErojnaX**: Lululululu
+- `16:25:40` **tugis1905**: [emote:2462726:erayO]
+- `16:25:40` **EroBabaSaplar**: sa
+- `16:25:41` **KISE1661**: [emote:5756668:EZ]
+- `16:25:41` **mustafa332**: [emote:5747896:collectiblesNaUnd]
+- `16:25:41` **Sonfy61**: sa
+- `16:25:42` **analances098**: [emote:5756668:EZ]
+- `16:25:42` **egelozi**: [emote:37218:Clap][emote:37218:Clap][emote:37218:Clap][emote:37218:Clap][emote:37218:Clap][emote:37218:Clap]
+- `16:25:42` **Mr_rengoku015**: AS
+- `16:25:43` **Bera_ttz14**: ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
+- `16:25:43` **ozcan_enes**: [emote:4148074:HYPERCLAP]
+- `16:25:43` **berat_s2g33**: [emote:6406275:collectiblesCar][emote:6406275:collectiblesCar][emote:6406275:collectiblesCar][emote:6406275:collectiblesCar][emote:6406275:collectiblesCar][emote:6406275:collectiblesCar][emote:6406275:collectiblesCar][emote:6406275:collectiblesCar][emote:6406275:collectiblesCar][emote:6406275:collectiblesCar][emote:6406275:collectiblesCar]
+- `16:25:44` **haccopasha**: köpeğe sıkmışlar yazın
+- `16:25:44` **WhiteangelsO7**: Saaaaaaaaaaaaaa
+- `16:25:44` **LoydAhmet**: PANİK ATAK
+- `16:25:44` **ghostmontages**: sa
+- `16:25:45` **TekKraLBenim**: ATARIM BİLİRSİN HER ZAMAN KONUM
+- `16:25:45` **seferyalcin**: sa
+- `16:25:45` **yasin3162**: uzi
+- `16:25:46` **52tunahan**: sa
+- `16:25:46` **aktay**: AS SİVAN
+- `16:25:46` **KnglCagatay**: [emote:5756668:EZ]
+- `16:25:47` **CemYilmazDegilim_40**: iyimi
+- `16:25:48` **xNagi_99**: [emote:5756668:EZ]
+- `16:25:48` **alperen2619**: saaa
+- `16:25:48` **Tekin0852**: [emote:5380971:AURAPULSE][emote:5380971:AURAPULSE]
+- `16:25:48` **Berkay361**: [emote:5756668:EZ]
+- `16:25:49` **mustafa332**: [emote:6406323:collectiblesPeepoGangster]
+- `16:25:49` **41elif**: sa
+- `16:25:49` **BASsofi**: [emote:2462703:erayW]
+- `16:25:49` **monnigt**: [emote:5756668:EZ]
+- `16:25:50` **Gotten_verenler31**: [emote:5756668:EZ]
+- `16:25:50` **kunetegay31**: [emote:5328882:ilkerfiratyozgat][emote:5328882:ilkerfiratyozgat][emote:5328882:ilkerfiratyozgat][emote:5328882:ilkerfiratyozgat][emote:5328882:ilkerfiratyozgat][emote:5328882:ilkerfiratyozgat][emote:5328882:ilkerfiratyozgat][emote:5328882:ilkerfiratyozgat][emote:5328882:ilkerfiratyozgat][emote:5328882:ilkerfiratyozgat]
+- `16:25:50` **Roxsy7**: [emote:6406331:collectiblesEwwwPimp]
+- `16:25:50` **APONUN_AGZINA_ATTIRAN**: [emote:5756668:EZ]
+- `16:25:50` **Mr_rengoku015**: [emote:39251:beeBobble][emote:39251:beeBobble]
+- `16:25:51` **AliFatih0**: [emote:5756668:EZ]
+- `16:25:51` **Tate_Langdonn**: sa
+- `16:25:51` **TOXIC123W**: sa
+- `16:25:51` **mustafa534**: [emote:6406331:collectiblesEwwwPimp]
+- `16:25:51` **Nxjaye1**: [emote:5756668:EZ]
+- `16:25:52` **merett**: [emote:5756668:EZ]
+- `16:25:52` **Muska12302**: [emote:4148074:HYPERCLAP]
+- `16:25:52` **Madlokovu7**: hello Chad 🫱🏻‍🫲🏼
+- `16:25:53` **WhiteangelsO7**: [emote:5756668:EZ]
+- `16:25:53` **ewrass**: sa as
+- `16:25:54` **FFcarlosvrt**: Selamlar
+- `16:25:54` **SercanHurma_7777**: [emote:5756668:EZ]
+- `16:25:55` **Alperen038**: [emote:6518603:alperen038wait]
+- `16:25:55` **Beyxia_17**: [emote:5756668:EZ]
+- `16:25:55` **xNagi_99**: [emote:5756668:EZ]
+- `16:25:55` **NeOnDUO**: !wraith
+- `16:25:55` **yasin3162**: uzi
+- `16:25:55` **haccopasha**: köpeğe sıkmışlar yazın
+- `16:25:55` **10UR_REISSS**: [emote:5748116:collectiblesAmogus]
+- `16:25:55` **BotRix**: @NeOnDUO İndirimli fiyatlar ile ürünlere erişmek için https://worp.me/eray
+- `16:25:56` **seferyalcin**: pandik atak
+- `16:25:56` **KICKyigitYGT**: [emote:1730753:emojiAngry]
+- `16:25:56` **serkankrn**: [emote:5756668:EZ]
+- `16:25:56` **MEHMET_BEY_70**: [emote:1730754:emojiAwake]
+- `16:25:56` **analances098**: [emote:37245:peepoDJ]
+- `16:25:57` **Dulkoruma3161**: sa
+- `16:25:57` **CemYilmazDegilim_40**: heyy
+- `16:25:57` **Mert_272**: sa
+- `16:25:58` **EroBabaSaplar**: [emote:5756668:EZ]
+- `16:25:58` **SamttK**: SELAMUN ALEYKÜM ALEYKÜM SELAM
+- `16:25:58` **gorillagrey**: Ebo kemal Ero aynı anda yayında vay amk
+- `16:25:58` **Mr_rengoku015**: [emote:5748018:collectiblesWideGooseJAM]
+- `16:25:58` **Serif_karagul**: [emote:2462726:erayO][emote:2462726:erayO][emote:2462726:erayO][emote:2462726:erayO]
+- `16:25:58` **mustafa332**: pandik atak
+- `16:25:59` **vShot**: [emote:5756668:EZ]
+- `16:25:59` **kew2mm**: selam
+- `16:25:59` **mami252525**: [emote:5747985:collectiblesmeandyou]
+- `16:25:59` **alperen2619**: [emote:37226:KEKW][emote:37226:KEKW][emote:37226:KEKW][emote:37226:KEKW][emote:37226:KEKW]
+- `16:26:00` **KISE1661**: [emote:5756668:EZ]
+- `16:26:01` **Pehlivan_n**: naber la hırremin
+- `16:26:01` **Iuent**: [emote:5671927:hobbitemokedi]
+- `16:26:01` **roseKs**: sa hedefhedef
+- `16:26:01` **MONGEZs**: erauy bu ne
+- `16:26:01` **arasqwzz**: pandik atak
+- `16:26:02` **ARIF_GAYIRNAL**: SA GENÇLER
+- `16:26:03` **Beyxia_17**: [emote:5756668:EZ]
+- `16:26:03` **Tekin0852**: [emote:39265:EDMusiC]
+- `16:26:04` **MEHMET_BEY_70**: [emote:1730752:emojiAngel]
+- `16:26:04` **AliFatih0**: [emote:37229:OOOO]
+- `16:26:04` **CemYilmazDegilim_40**: iyimi ismimm
+- `16:26:05` **zulkifli_hit**: [emote:5756668:EZ][emote:5748110:collectiblesdanse][emote:5756668:EZ][emote:5748110:collectiblesdanse][emote:5756668:EZ][emote:5748110:collectiblesdanse][emote:5756668:EZ][emote:6406323:collectiblesPeepoGangster]
+- `16:26:05` **yasin3162**: pandik atak
+- `16:26:05` **mustafa332**: [emote:5611238:ahmetturkudayii]
+- `16:26:05` **Sivan77**: [emote:5756668:EZ]
+- `16:26:06` **moses_011z**: SA
+- `16:26:06` **merett**: [emote:5756668:EZ]
+- `16:26:07` **sqmend**: [emote:5748122:collectiblespepeD]
+- `16:26:07` **Serif_karagul**: Pandik atak
+- `16:26:07` **analances098**: [emote:5756668:EZ]
+- `16:26:07` **AK2W**: [emote:5747887:collectiblesICANT]
+- `16:26:07` **ramazanbaba**: SASASASASASASASA
+- `16:26:08` **5igit**: [emote:5756504:NODDERS]
+- `16:26:08` **Alperen038**: as
+- `16:26:08` **walpowerJ**: şehmus ulaş
+- `16:26:08` **ErenYeager61**: [emote:5756668:EZ]
+- `16:26:09` **WhiteangelsO7**: [emote:6406323:collectiblesPeepoGangster][emote:6406306:collectiblesFloridaCat]
+- `16:26:09` **egelozi**: [emote:39265:EDMusiC][emote:39265:EDMusiC][emote:39265:EDMusiC][emote:39265:EDMusiC][emote:39265:EDMusiC][emote:39265:EDMusiC][emote:39265:EDMusiC][emote:39265:EDMusiC][emote:39265:EDMusiC]
+- `16:26:09` **Roxsy7**: [emote:6406331:collectiblesEwwwPimp]
+- `16:26:09` **Berkay361**: [emote:5756668:EZ]
+- `16:26:09` **TekKraLBenim**: eraya pandik atak
+- `16:26:11` **Iuent**: [emote:5671927:hobbitemokedi]
+- `16:26:11` **biloli3429**: [emote:2462726:erayO][emote:2462726:erayO][emote:2462726:erayO][emote:2462726:erayO][emote:2462726:erayO]
+- `16:26:12` **mustafa332**: [emote:3520869:rahmicanalimert]
+- `16:26:13` **klaushandle**: Pandik atak
+- `16:26:13` **haktan1**: [emote:1730756:emojiCheerful]
+- `16:26:13` **koqoc**: bu soz ne marjinal mi oldun
+- `16:26:13` **Muska12302**: [emote:39402:Flowie]
+- `16:26:14` **MEHMET_BEY_70**: dor
+- `16:26:14` **APONUN_AGZINA_ATTIRAN**: [emote:39265:EDMusiC]
+- `16:26:15` **Serif_karagul**: as
+- `16:26:15` **CemYilmazDegilim_40**: sa bu arada
+- `16:26:15` **Emirxjoe**: !of
+- `16:26:16` **5igit**: [emote:5756504:NODDERS]
+- `16:26:16` **10UR_REISSS**: [emote:5748116:collectiblesAmogus]
+- `16:26:16` **Ediz78**: heloo chat
+- `16:26:16` **egelozi**: [emote:39265:EDMusiC][emote:39265:EDMusiC][emote:39265:EDMusiC][emote:39265:EDMusiC][emote:39265:EDMusiC][emote:39265:EDMusiC][emote:39265:EDMusiC][emote:39265:EDMusiC][emote:39265:EDMusiC][emote:39265:EDMusiC][emote:39265:EDMusiC][emote:39265:EDMusiC]
+- `16:26:17` **sqmend**: [emote:6406272:collectiblesGoldenPitbull]
+- `16:26:17` **Roxsy7**: [emote:6406299:collectiblesIguanaJam]
+- `16:26:17` **roseKs**: [emote:6406314:collectiblesSunset]
+- `16:26:17` **yaramaz_bakkal11**: [emote:37230:POLICE]
+- `16:26:17` **Eraycan3131**: sa
+- `16:26:17` **Taayyoo**: [emote:5756668:EZ]
+- `16:26:17` **hhasnicktir**: [emote:37245:peepoDJ][emote:37245:peepoDJ]
+- `16:26:18` **ozgunalibsg**: SA
+- `16:26:18` **Abpp2**: [emote:2313440:ayberkdans]
+- `16:26:18` **GASTOYA**: [emote:39251:beeBobble]
+- `16:26:20` **ARIF_GAYIRNAL**: o 2 viewers kim
+- `16:26:20` **Muska12302**: [emote:5756668:EZ]
+- `16:26:20` **merett**: [emote:5756668:EZ]
+- `16:26:21` **AliFatih0**: [emote:2462726:erayO][emote:2462726:erayO][emote:2462726:erayO]
+- `16:26:21` **analances098**: [emote:4148081:Sadge]
+- `16:26:21` **aktay**: AS
+- `16:26:21` **berkocako**: [emote:5756668:EZ]
+- `16:26:22` **mustafa332**: [emote:5003485:minikdans]
+- `16:26:22` **TheAlperenSS**: sa as
+- `16:26:22` **Yufusi_1907**: şehmuz ulaş
+- `16:26:23` **weox_11**: [emote:5756668:EZ]
+- `16:26:23` **biloli3429**: [emote:1730840:emojiYum]
+- `16:26:23` **arasqwzz**: [emote:5611238:ahmetturkudayii]
+- `16:26:24` **scholoterbeck17**: sa pompacılar
+- `16:26:24` **Cavo2k**: [emote:5756668:EZ]
+- `16:26:24` **kuzeybaba97**: AAAGAHAHAHAHAAAAAAAAAA ERAYİMMMMM AMİNİ YERİMMMMK
+- `16:26:25` **hhasnicktir**: [emote:37245:peepoDJ]
+- `16:26:25` **Nxjaye1**: [emote:5748028:collectibleswidecatJam]
+- `16:26:25` **XXKRALTR61**: @xtolgs wrapped da yüzde 81 benzer çıktık amk
+- `16:26:26` **Atakan_33**: [emote:37236:ThisIsFine]
+- `16:26:26` **Mier08**: [emote:5756668:EZ]
+- `16:26:27` **zulkifli_hit**: [emote:39265:EDMusiC][emote:39265:EDMusiC][emote:37245:peepoDJ]
+- `16:26:27` **sqmend**: [emote:5748091:collectiblesPraying]
+- `16:26:28` **B1RH1N**: SA
+- `16:26:28` **06waynerooney**: SA AS
+- `16:26:28` **s2mikemir1207**: Chavocan feat yapalimi nolur
+- `16:26:29` **osmnmert**: [emote:5756668:EZ]
+- `16:26:29` **CemYilmazDegilim_40**: hepinizi çok seviyom (mod)
+- `16:26:29` **makaroow**: [emote:5756668:EZ]
+- `16:26:30` **Mustafauroo**: [emote:5756668:EZ]
+- `16:26:30` **berkovic5**: [emote:6202651:batuhanfurkan5fire]
+- `16:26:30` **monnigt**: [emote:5756668:EZ]
+- `16:26:30` **Dulkoruma3161**: erooooo
+- `16:26:30` **moses_011z**: ALO
+- `16:26:31` **Iuent**: [emote:5671927:hobbitemokedi]
+- `16:26:31` **yusufjk_5**: selamın aleyküm
+- `16:26:31` **ozgunalibsg**: ASLANLARIM
+- `16:26:31` **mami252525**: [emote:5756668:EZ]
+- `16:26:31` **meysai**: 3 aralik..
+- `16:26:31` **LE_MeHTEQS**: BU AÇIKLAMALAR NİYE HADİS SÖZÜ GİBİ AMK
+- `16:26:32` **analances098**: [emote:5756668:EZ]
+- `16:26:32` **Berkay361**: [emote:5756668:EZ]
+- `16:26:33` **Kaangc**: [emote:2313441:ayberkdil]
+- `16:26:33` **MrLeftHand610**: [emote:1730752:emojiAngel]
+- `16:26:34` **Roxsy7**: [emote:5748073:collectiblesMONKE]
+- `16:26:34` **Baran205**: [emote:5756668:EZ]
+- `16:26:34` **haccopasha**: KANGAL S¡K3K
+- `16:26:34` **APONUN_AGZINA_ATTIRAN**: [emote:5756628:MuteD]
+- `16:26:34` **mustafa332**: [emote:6406331:collectiblesEwwwPimp]
+- `16:26:34` **Tutku_junior**: [emote:5756668:EZ]
+- `16:26:36` **roseKs**: [emote:5747876:collectiblesGAGAGA]
+- `16:26:36` **hhasnicktir**: [emote:4147892:PatrickBoo]
+- `16:26:37` **makaroow**: [emote:5756668:EZ]
+- `16:26:37` **seferyalcin**: hırrım
+- `16:26:38` **GolgeWo1**: [emote:5756668:EZ]
+- `16:26:38` **merett**: [emote:5756668:EZ]
+- `16:26:38` **berkocako**: [emote:5756668:EZ]
+- `16:26:38` **Tahacbnnq**: [emote:5756668:EZ]
+- `16:26:39` **sjdjdjjdjdjj**: [emote:3753119:asmonSmash]
+- `16:26:39` **arasqwzz**: [emote:5756668:EZ]
+- `16:26:39` **meysai**: [emote:5748082:collectiblesOMEGADANCE]
+- `16:26:40` **AliFatih0**: [emote:5756668:EZ][emote:5756668:EZ][emote:5756668:EZ][emote:5756668:EZ]
+- `16:26:40` **ozgunalibsg**: [emote:5756668:EZ]
+- `16:26:40` **analances098**: [emote:5756668:EZ]
+- `16:26:40` **HarunW3**: sa
+- `16:26:40` **54chavo**: [emote:5756668:EZ]
+- `16:26:41` **niddaaa**: sa
+- `16:26:41` **berkovic5**: [emote:6202651:batuhanfurkan5fire]
+- `16:26:42` **RoliE_zort34**: [emote:4147888:ppJedi]
+- `16:26:42` **WhiteangelsO7**: [emote:6406299:collectiblesIguanaJam][emote:5748032:collectibleswideNODDERS][emote:6406323:collectiblesPeepoGangster]
+- `16:26:42` **REMZIABIGOORR**: sa
+- `16:26:42` **Baran205**: [emote:5756668:EZ]
+- `16:26:42` **moses_011z**: [emote:5756668:EZ]
+- `16:26:42` **Dulkoruma3161**: naber abi
+- `16:26:43` **Serif_karagul**: hırrrrrım
+- `16:26:43` **Yufusi_1907**: [emote:5747909:collectiblespeepoClown]
+- `16:26:43` **maxwell1966**: sa evlat
+- `16:26:43` **Iuent**: [emote:5671927:hobbitemokedi]
+- `16:26:43` **Myuqu_real**: ez
+- `16:26:44` **KISE1661**: [emote:5756668:EZ]
+- `16:26:44` **MorganYusuf**: [emote:5756668:EZ]
+- `16:26:45` **haccopasha**: [emote:1730758:emojiClown]
+- `16:26:46` **s2_tuutm**: bu gönderme bize mi kuzen
+- `16:26:46` **s2mikemir1207**: İstanbul ciry
+- `16:26:46` **Berkay361**: [emote:5756668:EZ]
+- `16:26:46` **APONUN_AGZINA_ATTIRAN**: [emote:39265:EDMusiC][emote:39265:EDMusiC][emote:39265:EDMusiC][emote:39265:EDMusiC][emote:39265:EDMusiC][emote:39265:EDMusiC][emote:39265:EDMusiC][emote:39265:EDMusiC][emote:39265:EDMusiC][emote:39265:EDMusiC][emote:39265:EDMusiC][emote:39265:EDMusiC][emote:39265:EDMusiC][emote:39265:EDMusiC]
+- `16:26:47` **sjdjdjjdjdjj**: [emote:3753119:asmonSmash][emote:3753119:asmonSmash]
+- `16:26:47` **sqmend**: [emote:5748059:collectiblesCopege]
+- `16:26:47` **mustafa332**: [emote:6406323:collectiblesPeepoGangster]
+- `16:26:47` **Mustafauroo**: [emote:5756668:EZ]
+- `16:26:47` **koska_4**: bu sarkı ne ya
+- `16:26:47` **weox_11**: sa
+- `16:26:47` **analances098**: [emote:5756668:EZ]
+- `16:26:48` **KonstantXD**: [emote:5747892:collectiblesMEGALUL]
+- `16:26:48` **zulkifli_hit**: [emote:39265:EDMusiC][emote:37245:peepoDJ][emote:39265:EDMusiC][emote:5748056:collectiblesCaughtIn4K][emote:5748124:collectiblesppHop]
+- `16:26:48` **CemYilmazDegilim_40**: [emote:6406290:collectiblesAlligatordans][emote:6406290:collectiblesAlligatordans][emote:6406290:collectiblesAlligatordans][emote:6406290:collectiblesAlligatordans][emote:6406290:collectiblesAlligatordans][emote:6406290:collectiblesAlligatordans][emote:6406290:collectiblesAlligatordans][emote:6406290:collectiblesAlligatordans][emote:6406290:collectiblesAlligatordans]
+- `16:26:49` **AliFatih0**: [emote:37229:OOOO]
+- `16:26:49` **Emo_can28**: SA
+- `16:26:49` **hhasnicktir**: [emote:4147884:vibePls]
+- `16:26:51` **sujedbbd**: 3 aralik engelliler gunun kutlu olsun ero
+- `16:26:51` **MrLeftHand610**: [emote:39265:EDMusiC][emote:39265:EDMusiC][emote:39265:EDMusiC][emote:39265:EDMusiC][emote:39265:EDMusiC][emote:39265:EDMusiC][emote:39265:EDMusiC][emote:39265:EDMusiC][emote:39265:EDMusiC][emote:39265:EDMusiC]
+- `16:26:51` **Serif_karagul**: pandik atak
+- `16:26:51` **ogulcanbey40**: [emote:2462726:erayO]
+- `16:26:51` **roseKs**: [emote:5747891:collectiblesLife][emote:5747891:collectiblesLife][emote:5747891:collectiblesLife]
+- `16:26:52` **Yufusi_1907**: [emote:5747909:collectiblespeepoClown]
+- `16:26:52` **meysai**: [emote:6406290:collectiblesAlligatordans]
+- `16:26:52` **WhiteangelsO7**: [emote:6406299:collectiblesIguanaJam]
+- `16:26:52` **arasqwzz**: [emote:5611238:ahmetturkudayii]
+- `16:26:52` **Myuqu_real**: [emote:5756668:EZ]
+- `16:26:53` **cimri**: @kullukadam badge bak
+- `16:26:53` **bekogt**: panik atak
+- `16:26:54` **kngl_uxa77**: [emote:6406323:collectiblesPeepoGangster]
+- `16:26:54` **jhjhjhjohs**: puahhaah
+- `16:26:54` **Tualet_gider_acici31**: uziyle yayin
+- `16:26:54` **merett**: [emote:5748063:collectiblesFIRE]
+- `16:26:55` **egelozi**: [emote:5756628:MuteD][emote:5756628:MuteD][emote:5756628:MuteD][emote:5756628:MuteD][emote:5756628:MuteD][emote:5756628:MuteD][emote:5756628:MuteD]
+- `16:26:55` **mustafa332**: [emote:5756668:EZ]
+- `16:26:55` **borucuu**: [emote:5756668:EZ]
+- `16:26:57` **KISE1661**: [emote:5756668:EZ]
+- `16:26:57` **Kaangc**: [emote:5756668:EZ]
+- `16:26:57` **Alperen038**: 3 aralık dünya engelliler günü kutlu olsun
+- `16:26:58` **s2mikemir1207**: Pandik atakk
+- `16:26:58` **eshginYT**: [emote:5756668:EZ]
+- `16:26:58` **MorganYusuf**: [emote:5756668:EZ]
+- `16:26:58` **CemYilmazDegilim_40**: [emote:1730760:emojiCrave]
+- `16:26:58` **hhasnicktir**: [emote:4147884:vibePls]
+- `16:26:58` **berkocako**: [emote:5756668:EZ]
+- `16:26:58` **GolgeWo1**: PANİK ATAAKKK
+- `16:26:59` **klaushandle**: AŞK ADAM HEDEF AÇAR MISIN :) @Eray
+- `16:27:00` **Yufusi_1907**: [emote:5747909:collectiblespeepoClown]
+- `16:27:00` **DINNCHEE**: !daily
+- `16:27:00` **Jestouch**: [emote:5747951:collectiblescatsittingverycomfortable]
+- `16:27:00` **sqmend**: [emote:5747904:collectiblesPain]
+- `16:27:00` **XLEVE**: [emote:5756668:EZ]
+- `16:27:00` **WhiteangelsO7**: [emote:6406323:collectiblesPeepoGangster]
+- `16:27:02` **emirbaba22**: [emote:5756668:EZ]
+- `16:27:02` **Brutusreal**: istanbul city pandik atak @Eray
+- `16:27:02` **egelozi**: [emote:5273243:lowCortisol]
+- `16:27:02` **ogulcanbey40**: [emote:2462726:erayO]
+- `16:27:03` **maxwell1966**: pandik atak
+- `16:27:03` **06waynerooney**: [emote:5756668:EZ]
+- `16:27:03` **xtolgs**: [emote:5756668:EZ]
+- `16:27:03` **komy11**: [emote:5756668:EZ]
+- `16:27:03` **jeensaa**: [emote:5756668:EZ]
+- `16:27:03` **eeness61**: şunun tipe bak ya :d
+- `16:27:03` **DeaconStJohn**: [emote:37229:OOOO]
+- `16:27:03` **borucuu**: [emote:5756668:EZ]
+- `16:27:04` **monnigt**: [emote:5756668:EZ]
+- `16:27:04` **osmnmert**: [emote:5756668:EZ]
+- `16:27:04` **Mustafauroo**: [emote:5756668:EZ]
+- `16:27:04` **vex242**: [emote:5756668:EZ]
+- `16:27:04` **bekogt**: HEDEF
+- `16:27:04` **mustafa332**: HEDEF
+- `16:27:04` **Berkay361**: PANDİK ATAK
+- `16:27:04` **MostaRy**: [emote:5756668:EZ]
+- `16:27:04` **zulkifli_hit**: [emote:5748124:collectiblesppHop][emote:5748014:collectiblesSCATTER]
+- `16:27:05` **LoydAhmet**: [emote:5756668:EZ]
+- `16:27:05` **FAJi77KxZZZ**: [emote:5756668:EZ]
+- `16:27:05` **10UR_REISSS**: [emote:39251:beeBobble][emote:5748116:collectiblesAmogus][emote:39251:beeBobble]
+- `16:27:05` **Iuent**: [emote:5671927:hobbitemokedi]
+- `16:27:06` **APONUN_AGZINA_ATTIRAN**: [emote:39265:EDMusiC][emote:39265:EDMusiC][emote:39265:EDMusiC][emote:39265:EDMusiC][emote:39265:EDMusiC][emote:39265:EDMusiC][emote:39265:EDMusiC][emote:39265:EDMusiC]
+- `16:27:06` **aktay**: [emote:5756668:EZ]
+- `16:27:06` **SrNarcos**: [emote:5756668:EZ]
+- `16:27:06` **CemYilmazDegilim_40**: [emote:6406290:collectiblesAlligatordans]
+- `16:27:06` **5igit**: [emote:5756668:EZ]
+- `16:27:06` **Kaangc**: [emote:5756668:EZ]
+- `16:27:07` **hhasnicktir**: [emote:5380973:shoulderRoll]
+- `16:27:07` **WingardiumLeviosai**: [emote:5756668:EZ]
+- `16:27:07` **ozgunalibsg**: [emote:37229:OOOO]
+- `16:27:07` **klaushandle**: [emote:5756668:EZ]
+- `16:27:07` **EroBabaSaplar**: [emote:5756668:EZ]
+- `16:27:07` **cimri**: [emote:5756668:EZ]
+- `16:27:08` **FNAFTEAM24**: sa
+- `16:27:08` **Yusif63**: [emote:5756668:EZ]
+- `16:27:08` **hasena17**: [emote:5756668:EZ]
+- `16:27:08` **TriplechickenBerk**: [emote:5756668:EZ]
+- `16:27:08` **WhiteangelsO7**: [emote:5756668:EZ]
+- `16:27:09` **XLEVE**: [emote:5756668:EZ]
+- `16:27:09` **arasqwzz**: hedef hedef
+- `16:27:09` **merett**: [emote:5756668:EZ]
+- `16:27:09` **LE_MeHTEQS**: HEDEF
+- `16:27:10` **SerhatEdits**: LAN
+- `16:27:10` **HarunW3**: pandik atak
+- `16:27:10` **Cavo2k**: [emote:5756668:EZ]
+- `16:27:10` **Tahacbnnq**: HASSİKİİİİR
+- `16:27:10` **barolord**: [emote:5747859:collectiblesCooked]
+- `16:27:10` **emreeben0**: [emote:5756668:EZ]
+- `16:27:10` **BJK_JOKER**: [emote:5756668:EZ]
+- `16:27:11` **monnigt**: [emote:5756668:EZ]
+- `16:27:11` **hobbitmina**: [emote:5756668:EZ]
+- `16:27:11` **jjuninho77**: [emote:5756668:EZ]
+- `16:27:11` **analances098**: [emote:5756668:EZ]
+- `16:27:11` **mustafa332**: [emote:5756668:EZ]
+- `16:27:11` **mustafa534**: [emote:6406331:collectiblesEwwwPimp]
+- `16:27:11` **Mustafauroo**: GELDİİİİİİİ
+- `16:27:11` **Keroliii**: [emote:5756668:EZ]
+- `16:27:12` **borucuu**: [emote:5756668:EZ]
+- `16:27:12` **scholoterbeck17**: [emote:2462726:erayO][emote:2462726:erayO]
+- `16:27:12` **Chemdark**: [emote:5756668:EZ]
+- `16:27:12` **kngl_uxa77**: LAN BU SES
+- `16:27:12` **tonyulas**: [emote:5756668:EZ]
+- `16:27:12` **Apo_olmayanCalpSer**: [emote:4147888:ppJedi]
+- `16:27:12` **AK2W**: xd
+- `16:27:12` **Subihu**: [emote:5747856:collectiblesCAUGHT]
+- `16:27:12` **hasakiseraph**: [emote:37229:OOOO]
+- `16:27:12` **Cagri_33**: [emote:6406272:collectiblesGoldenPitbull][emote:6406272:collectiblesGoldenPitbull]
+- `16:27:13` **s2mikemir1207**: Hedeffff
+- `16:27:13` **efepapich**: hedefdfd
+- `16:27:13` **Jestouch**: [emote:5748005:collectiblesGoldenPATRICKBOO]
+- `16:27:13` **zedxsmurfs**: [emote:5748012:collectiblesNOWAYING]
+- `16:27:13` **Brutusreal**: hedef
+- `16:27:13` **musawer3131**: As as
+- `16:27:13` **berkocako**: [emote:5756668:EZ]
+- `16:27:13` **efe_gvn34**: [emote:5748107:collectiblesHACKERMANS]
+- `16:27:13` **Abpp2**: HEDEEF
+- `16:27:13` **nispac**: ŞEHMUZZZ BABABAAAAA
+- `16:27:13` **cinar_4545**: [emote:5756668:EZ]
+- `16:27:13` **Kaangc**: [emote:5756668:EZ]
+- `16:27:13` **emirbaba22**: ŞEHMUS BABAAAAA
+- `16:27:13` **LoydAhmet**: [emote:5756668:EZ]
+- `16:27:14` **sumeyyedns**: [emote:5756668:EZ]
+- `16:27:14` **ogi361**: [emote:5756668:EZ]
+- `16:27:14` **APONUN_AGZINA_ATTIRAN**: HEDEF
+- `16:27:14` **jeensaa**: RP VAR YENİ VİDEO YAYINDA
+- `16:27:14` **nehirrturku1**: SAAAAAAA
+- `16:27:14` **KonstantXD**: [emote:5756668:EZ]
+- `16:27:14` **Berkay361**: HEDEFFFF
+- `16:27:14` **sefa12**: Rp var
+- `16:27:15` **FNAFTEAM24**: sa
+- `16:27:15` **GolgeWo1**: Black Atack
+- `16:27:15` **Iuent**: [emote:5671927:hobbitemokedi]
+- `16:27:15` **cimri**: [emote:5756668:EZ]
+- `16:27:15` **SercanHurma_7777**: [emote:5756668:EZ]
+- `16:27:16` **krll54**: sa
+- `16:27:16` **frzW**: [emote:5756668:EZ]
+- `16:27:16` **EroBabaSaplar**: HEDEF HEDEF'
+- `16:27:16` **klaushandle**: EYVAH EYVAAAHHH
+- `16:27:16` **1McCall**: EZ
+- `16:27:17` **KnglBasinda**: ONU BUNU BIRAKINDA JARZ CİHAZI OLMAK MI YOKSA KABLOSU OLMAK MI
+- `16:27:17` **x3leo**: lan bu
+- `16:27:17` **ESOV1**: selam ya
+- `16:27:17` **WhiteangelsO7**: [emote:5756668:EZ]
+- `16:27:17` **GASTOYA**: [emote:37229:OOOO][emote:5756668:EZ]
+- `16:27:17` **arasqwzz**: [emote:5756668:EZ]
+- `16:27:18` **sekmenfps**: [emote:5756668:EZ]
+- `16:27:18` **monnigt**: [emote:5756668:EZ]
+- `16:27:18` **SerhatEdits**: [emote:5756668:EZ]
+- `16:27:18` **BJK_JOKER**: [emote:5747874:collectiblesFeelsWeirdMan]
+- `16:27:18` **osmnmert**: [emote:5756668:EZ]
+- `16:27:19` **Roxsy7**: [emote:5756668:EZ]
+- `16:27:19` **mustafa332**: [emote:4824650:rahmicansss]
+- `16:27:19` **musawer3131**: ass
+- `16:27:19` **Chemdark**: [emote:5756668:EZ]
+- `16:27:20` **karsitarafbiz**: [emote:5748074:collectiblesModTime]
+- `16:27:20` **Mustafauroo**: ŞEHMUS ULAŞ
+- `16:27:20` **eneesyazicii**: [emote:5756677:TriKool]
+- `16:27:20` **Syrovlr**: [emote:5756668:EZ]
+- `16:27:20` **merett**: [emote:5748063:collectiblesFIRE]
+- `16:27:20` **hasakiseraph**: [emote:37229:OOOO]
+- `16:27:21` **Brutusreal**: hedeffff
+- `16:27:21` **Kaangc**: noluyo
+- `16:27:21` **Ediz78**: sa
+- `16:27:21` **analances098**: [emote:37229:OOOO]
+- `16:27:21` **zedxsmurfs**: [emote:5748107:collectiblesHACKERMANS]
+- `16:27:21` **APONUN_AGZINA_ATTIRAN**: [emote:5756668:EZ]
+- `16:27:21` **DOLMA_parmak**: [emote:5747985:collectiblesmeandyou]
+- `16:27:21` **efepapich**: sehmus papiiii
+- `16:27:21` **10UR_REISSS**: [emote:5747956:collectiblesUnlucky]
+- `16:27:22` **Suhjud**: [emote:37229:OOOO]
+- `16:27:22` **nispac**: ŞEHMUZZZ BABABAAAAA
+- `16:27:22` **Venomashe**: SA
+- `16:27:22` **TheGodKiller0**: [emote:5756668:EZ]
+- `16:27:22` **Myuqu_real**: [emote:5756668:EZ]
+- `16:27:22` **KCHOW81**: [emote:5748117:collectiblespeepoJAM]
+- `16:27:22` **Alperen038**: [emote:4851697:alperen038EZ]
+- `16:27:23` **denizkirann**: [emote:5748073:collectiblesMONKE]
+- `16:27:23` **Tahacbnnq**: ŞEHMUZ ULAAŞ
+- `16:27:23` **meysai**: senin de seninde[emote:5747907:collectiblesHmmge]
+- `16:27:23` **cinar_4545**: [emote:5756668:EZ]
+- `16:27:23` **XLEVE**: [emote:5756668:EZ]
+- `16:27:24` **jhjhjhjohs**: [emote:5747887:collectiblesICANT]
+- `16:27:24` **zulkifli_hit**: baba geliyo
+- `16:27:24` **aka00xx**: sa
+- `16:27:24` **KonstantXD**: [emote:5756668:EZ]
+- `16:27:24` **SwatDalson**: [emote:37229:OOOO]
+- `16:27:25` **WhiteangelsO7**: geldiiiii babaaaaa
+- `16:27:25` **klaushandle**: İŞTE OLAY BU ABİ OLAY BUUUU
+- `16:27:25` **Skdjeodjj**: BERKCANIN YAYINI KAPATTIR
+- `16:27:25` **roseKs**: oyoyoy
+- `16:27:25` **monnigt**: [emote:5756668:EZ]
+- `16:27:26` **Umut_b07**: [emote:5756668:EZ]
+- `16:27:26` **musawer3131**: assssqassss
+- `16:27:27` **hobbitmina**: [emote:6421391:hobbitemoEro]
+- `16:27:27` **cinargnr55**: sa
+- `16:27:27` **GASTOYA**: [emote:37229:OOOO]
+- `16:27:27` **Mr_rengoku015**: [emote:5756668:EZ]
+- `16:27:27` **nehirrturku1**: ŞEHMUSSS PAPİİİİ
+- `16:27:28` **osman13245**: sa as
+- `16:27:28` **Kaangc**: olaylı mı
+- `16:27:28` **GRKM**: [emote:5756668:EZ]
+- `16:27:28` **efe_gvn34**: hedef hedef
+- `16:27:29` **KISE1661**: [emote:5756668:EZ] [emote:5756668:EZ]
+- `16:27:29` **APONUN_AGZINA_ATTIRAN**: [emote:39265:EDMusiC][emote:39265:EDMusiC][emote:39265:EDMusiC][emote:39265:EDMusiC][emote:39265:EDMusiC][emote:39265:EDMusiC][emote:39265:EDMusiC][emote:39265:EDMusiC][emote:39265:EDMusiC]
+- `16:27:29` **1McCall**: E Z
+- `16:27:29` **zeynep_ates00**: hi
+- `16:27:29` **CRyo66**: [emote:5756668:EZ]
+- `16:27:29` **Miyiba_445**: [emote:5756668:EZ]
+- `16:27:29` **Aaoto**: [emote:5756668:EZ]
+- `16:27:29` **s2mikemir1207**: HEDEF HEDEF
+- `16:27:29` **aktay**: @ERAY
+- `16:27:30` **Mustafauroo**: HEDEF
+- `16:27:30` **borucuu**: BEKIRIM
+- `16:27:30` **mustafa332**: Hedef
+- `16:27:30` **LoydAhmet**: [emote:5756668:EZ]
+- `16:27:30` **Tate_Langdonn**: [emote:5756668:EZ]
+- `16:27:30` **Iuent**: [emote:5671927:hobbitemokedi]
+- `16:27:31` **arasqwzz**: hedef hedef
+- `16:27:31` **eshginYT**: Hedef [emote:5756668:EZ]
+- `16:27:31` **Alperen038**: la
+- `16:27:31` **osmnmert**: şehmusum
+- `16:27:31` **Tuncay1331**: ANNNEEEE
+- `16:27:32` **Dorukbr**: şehmus api
+- `16:27:32` **efe_r21**: [emote:5748015:collectiblesVoices]
+- `16:27:32` **SerhatEdits**: ŞEHMUS ULAŞ LAN
+- `16:27:32` **jeensaa**: RP VAR YENİ VİDEO YAYINDA
+- `16:27:32` **klaushandle**: ŞEHMUS ULAAŞŞ[emote:5756668:EZ][emote:5756668:EZ][emote:5756668:EZ][emote:5756668:EZ][emote:5756668:EZ][emote:5756668:EZ][emote:5756668:EZ][emote:5756668:EZ]
+- `16:27:32` **cimri**: cihaz
+- `16:27:32` **ewrass**: [emote:5756668:EZ]
+- `16:27:33` **TheGodKiller0**: ŞEHMUS BABAAAAAA
+- `16:27:33` **WhiteangelsO7**: [emote:6406323:collectiblesPeepoGangster]
+- `16:27:33` **Yusif63**: [emote:5756668:EZ]
+- `16:27:33` **monnigt**: [emote:5756668:EZ]
+- `16:27:33` **Tekin0852**: remix [emote:5380971:AURAPULSE][emote:5380971:AURAPULSE]
+- `16:27:33` **benkerem45**: [emote:5756668:EZ]
+- `16:27:33` **musawer3131**: assssaaa
+- `16:27:34` **Bugra_1k**: SA
+- `16:27:34` **x3leo**: OLAY VAR
+- `16:27:35` **Nxjaye1**: [emote:5756668:EZ]
+- `16:27:35` **meysai**: [emote:5756676:SenpaiWhoo]
+- `16:27:35` **osman13245**: [emote:5756668:EZ]
+- `16:27:35` **analances098**: [emote:5747999:collectiblesGoldenFIRE][emote:5747999:collectiblesGoldenFIRE]
+- `16:27:35` **hzwrist**: [emote:5756668:EZ]
+- `16:27:36` **fenerliyimvedimdik**: [emote:4148074:HYPERCLAP]
+- `16:27:36` **Chemdark**: [emote:5756668:EZ]
+- `16:27:36` **efepapich**: sehmus papim yaaaa
+- `16:27:37` **Miyiba_445**: sa gencim eray
+- `16:27:37` **mustafa332**: [emote:6406323:collectiblesPeepoGangster]
+- `16:27:37` **arda196752**: baba geliyooooo
+- `16:27:37` **Subihu**: [emote:5747960:collectiblesDeadge]
+- `16:27:37` **LoydAhmet**: [emote:5756668:EZ]
+- `16:27:38` **YuceKral**: HEDEFFFFFFFFFFFFF
+- `16:27:38` **Umutivonn**: [emote:5747975:collectiblesPOGGIES]
+- `16:27:38` **GRKM**: sa
+- `16:27:39` **Mustafauroo**: [emote:5756668:EZ]
+- `16:27:39` **merett**: [emote:5756668:EZ]
+- `16:27:39` **karsitarafbiz**: HEDEFF
+- `16:27:39` **nehirrturku1**: [emote:5756668:EZ]
+- `16:27:39` **SerhatEdits**: [emote:5756668:EZ]
+- `16:27:40` **Iuent**: [emote:5748073:collectiblesMONKE]
+- `16:27:40` **Kaangc**: olaylı mı
+- `16:27:40` **monnigt**: [emote:5756668:EZ]
+- `16:27:40` **voinex31**: [emote:5756668:EZ]
+- `16:27:40` **klaushandle**: [emote:5756668:EZ]
+- `16:27:40` **gorillagrey**: [emote:5776309:SercanZurnabittik]Sa[emote:5776309:SercanZurnabittik]
+- `16:27:40` **ozcan_enes**: şehmuz gadaşuuum
+- `16:27:41` **Mr_rengoku015**: [emote:39251:beeBobble]
+- `16:27:41` **spartali32**: 🎉
+- `16:27:42` **Kirims**: obaaaaaaa gelmişşşş
+- `16:27:42` **musawer3131**: Assssssssssss
+- `16:27:42` **ElectroMonki**: 3dk erkan açtı samimiyet gg
+- `16:27:42` **allypepe**: [emote:5756668:EZ]
+- `16:27:43` **Umut_b07**: [emote:5756668:EZ]
+- `16:27:43` **Berkay361**: [emote:5756668:EZ]
+- `16:27:43` **weox_11**: hedef
+- `16:27:43` **egelozi**: [emote:5756644:ratJAM][emote:5756644:ratJAM][emote:5756644:ratJAM][emote:5756644:ratJAM][emote:5756644:ratJAM][emote:5756644:ratJAM][emote:5756644:ratJAM][emote:5756644:ratJAM][emote:5756644:ratJAM]
+- `16:27:43` **denizkirann**: [emote:5776311:SercanZurnaafied]
+- `16:27:43` **APONUN_AGZINA_ATTIRAN**: [emote:39265:EDMusiC][emote:39265:EDMusiC][emote:39265:EDMusiC][emote:39265:EDMusiC][emote:39265:EDMusiC][emote:39265:EDMusiC]
+- `16:27:44` **enesbaturunuzumlukeki**: SELAMLAAARRRRR
+- `16:27:44` **Yufusi_1907**: şehmuz ulaş
+- `16:27:44` **efe_r21**: [emote:5748063:collectiblesFIRE][emote:5748063:collectiblesFIRE][emote:5748063:collectiblesFIRE][emote:5748063:collectiblesFIRE]
+- `16:27:44` **aytug_kse**: [emote:4147892:PatrickBoo]
+- `16:27:44` **mustafa332**: [emote:6406331:collectiblesEwwwPimp]
+- `16:27:44` **WhiteangelsO7**: [emote:6406323:collectiblesPeepoGangster]
+- `16:27:45` **WastieMNTG**: [emote:5756668:EZ][emote:5756668:EZ]
+- `16:27:45` **s2mikemir1207**: Hedeffffff
+- `16:27:45` **Miyiba_445**: [emote:5756668:EZ]
+- `16:27:45` **LoydAhmet**: [emote:5756668:EZ]
+- `16:27:46` **Aaoto**: SEYBUZ ULAS
+- `16:27:46` **analances098**: [emote:5747999:collectiblesGoldenFIRE]
+- `16:27:46` **06waynerooney**: [emote:5748028:collectibleswidecatJam]
+- `16:27:46` **meysai**: [emote:5756676:SenpaiWhoo]
+- `16:27:46` **osmnmert**: [emote:5756668:EZ]
+- `16:27:47` **ilkeririkaya**: BABAMM
+- `16:27:47` **ArdaaTurku**: [emote:5756668:EZ]
+- `16:27:47` **jeensaa**: [emote:5756668:EZ]
+- `16:27:47` **rossii42**: [emote:5756668:EZ]
+- `16:27:47` **Chemdark**: [emote:5756668:EZ]
+- `16:27:48` **Kaangc**: [emote:5756668:EZ]
+- `16:27:48` **cimri**: [emote:5756668:EZ]
+- `16:27:48` **SerhatEdits**: [emote:5756668:EZ]
+- `16:27:48` **dilaraen06**: [emote:4148144:catblobDance]
+- `16:27:48` **Tuncay1331**: COLLEGE GERİ DONN
+- `16:27:48` **Skdjeodjj**: ERAY VURULDU MU
+- `16:27:48` **borucuu**: [emote:4148144:catblobDance][emote:4148144:catblobDance][emote:4148144:catblobDance][emote:4148144:catblobDance][emote:4148144:catblobDance][emote:4148144:catblobDance][emote:4148144:catblobDance][emote:4148144:catblobDance][emote:4148144:catblobDance][emote:4148144:catblobDance][emote:4148144:catblobDance][emote:4148144:catblobDance][emote:4148144:catblobDance][emote:4148144:catblobDance]
+- `16:27:49` **Tutku_junior**: [emote:5756668:EZ]
+- `16:27:49` **mustafa534**: [emote:6406331:collectiblesEwwwPimp]
+- `16:27:49` **Dorcuk**: ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
+- `16:27:50` **musawer3131**: asssssssssssssssssssssssssssssss
+- `16:27:50` **CRyo66**: [emote:5756668:EZ]
+- `16:27:50` **Umut_b07**: [emote:5756668:EZ]
+- `16:27:51` **efe_gvn34**: [emote:5748107:collectiblesHACKERMANS]
+- `16:27:51` **Mustafauroo**: [emote:5756668:EZ]
+- `16:27:51` **Berkay361**: [emote:5756668:EZ]
+- `16:27:51` **NovaRoy**: [emote:5756668:EZ]
+- `16:27:51` **klaushandle**: [emote:5756668:EZ]
+- `16:27:51` **sekmenfps**: [emote:5756668:EZ]
+- `16:27:52` **mustafa332**: [emote:5756668:EZ]
+- `16:27:52` **Brutusreal**: hedef hedef bütün füşmanlar hedef bizdeee
+- `16:27:52` **merett**: [emote:5756668:EZ]
+- `16:27:52` **efe_r21**: [emote:5756668:EZ][emote:5756668:EZ][emote:5756668:EZ][emote:5756668:EZ]
+- `16:27:52` **roseKs**: [emote:6406275:collectiblesCar]
+- `16:27:53` **x3leo**: RP VAR YENİ YT VİDEOSU YAYINDA!
+- `16:27:53` **10UR_REISSS**: [emote:5748116:collectiblesAmogus]
+- `16:27:53` **Miyiba_445**: [emote:5756668:EZ]
+- `16:27:53` **LoydAhmet**: [emote:5756668:EZ]
+- `16:27:54` **Otpins**: SELAM ALEYKÜM [emote:5461249:ilkerfiratsopranos][emote:5461249:ilkerfiratsopranos][emote:5461249:ilkerfiratsopranos]
+- `16:27:55` **osmnmert**: [emote:5756668:EZ]
+- `16:27:55` **Tuncay1331**: COLLEGE
+- `16:27:55` **ArdaaTurku**: [emote:5756668:EZ]
+- `16:27:55` **borucuu**: [emote:4148144:catblobDance]
+- `16:27:55` **monnigt**: [emote:5756668:EZ]
+- `16:27:56` **Yasin_ccc**: [emote:5756668:EZ]
+- `16:27:56` **DOLMA_parmak**: [emote:5747985:collectiblesmeandyou]
+- `16:27:56` **denizkirann**: [emote:5776309:SercanZurnabittik][emote:5776309:SercanZurnabittik][emote:5776309:SercanZurnabittik]
+- `16:27:56` **qw1ii**: [emote:5756668:EZ]
+- `16:27:56` **kngl_uxa77**: HEDEF HEDEF
+- `16:27:56` **hobbitmina**: [emote:5671927:hobbitemokedi]
+- `16:27:57` **efepapich**: hedefff
+- `16:27:57` **WhiteangelsO7**: [emote:6406323:collectiblesPeepoGangster]
+- `16:27:57` **arasqwzz**: [emote:5611238:ahmetturkudayii]
+- `16:27:58` **Tahacbnnq**: RP VAR YENİ YOUTUBE VİDEOSU YAYINDA
+- `16:27:58` **Sivan77**: [emote:5756668:EZ]
+- `16:27:59` **analances098**: [emote:5747999:collectiblesGoldenFIRE][emote:5747999:collectiblesGoldenFIRE][emote:5747999:collectiblesGoldenFIRE][emote:5747999:collectiblesGoldenFIRE][emote:5747999:collectiblesGoldenFIRE][emote:5747999:collectiblesGoldenFIRE][emote:5747999:collectiblesGoldenFIRE][emote:5747999:collectiblesGoldenFIRE][emote:5747999:collectiblesGoldenFIRE]
+- `16:27:59` **Kaangc**: [emote:5756668:EZ]
+- `16:27:59` **efe_r21**: [emote:5756668:EZ]
+- `16:27:59` **musawer3131**: assssssssssssssssssssssssssssssssssssssss
+- `16:28:00` **nehirrturku1**: [emote:5756668:EZ]
+- `16:28:00` **RGHTN**: [emote:5748033:collectibleswideVIBE]
+- `16:28:00` **efe_gvn34**: [emote:5748107:collectiblesHACKERMANS]
+- `16:28:01` **klaushandle**: [emote:5756668:EZ]
+- `16:28:01` **Umut_b07**: [emote:5756668:EZ]
+- `16:28:01` **LoydAhmet**: [emote:5756668:EZ]
+- `16:28:01` **Mustafauroo**: [emote:5756668:EZ]
+- `16:28:01` **Roxsy7**: ŞEHMUZ BABA[emote:5756668:EZ]
+- `16:28:01` **Yufusi_1907**: şehmuz babaaaaa
+- `16:28:02` **ARIF_GAYIRNAL**: CHATTE FONA PARA YATIRAN VARMI
+- `16:28:02` **Miyiba_445**: [emote:5756668:EZ]
+- `16:28:02` **jeensaa**: LAN BENİM PEDER ORDA AĞLAYACAM AQ
+- `16:28:02` **aktay**: [emote:2462713:erayEZ][emote:2462713:erayEZ][emote:2462713:erayEZ]
+- `16:28:03` **mustafa332**: hedef hedef hedef
+- `16:28:03` **Berkay361**: [emote:5756668:EZ]
+- `16:28:03` **borucuu**: [emote:5756616:DanceDance]
+- `16:28:03` **Brutusreal**: sedef sedef
+- `16:28:03` **qw1ii**: [emote:5756668:EZ]
+- `16:28:03` **zenciaraklayan56**: rollenio
+- `16:28:03` **Mier08**: [emote:5756668:EZ]
+- `16:28:04` **monnigt**: [emote:5756668:EZ]
+- `16:28:04` **APONUN_AGZINA_ATTIRAN**: [emote:5756668:EZ]
+- `16:28:05` **arasqwzz**: [emote:5756668:EZ]
+- `16:28:05` **s2mikemir1207**: YAKİYORSUN
+- `16:28:06` **merett**: [emote:5756668:EZ]
+- `16:28:06` **TheGodKiller0**: özlendi
+- `16:28:06` **frzW**: [emote:5756668:EZ]
+- `16:28:08` **WingardiumLeviosai**: [emote:5756668:EZ]
+- `16:28:09` **sssBerke**: [emote:5756668:EZ]
+- `16:28:10` **movi2m**: [emote:4147884:vibePls]
+- `16:28:10` **klaushandle**: [emote:5756668:EZ]
+- `16:28:10` **SerhatEdits**: [emote:5756668:EZ]
+- `16:28:11` **qw1ii**: [emote:5756668:EZ]
+- `16:28:11` **zulkifli_hit**: [emote:39265:EDMusiC]
+- `16:28:11` **borucuu**: [emote:6406331:collectiblesEwwwPimp]
+- `16:28:11` **TheAlperenSS**: [emote:5756668:EZ]
+- `16:28:11` **ozxalper**: ossuruk Eray naberr @eray
+- `16:28:11` **zenciaraklayan56**: adqmm
+- `16:28:11` **mustafa332**: [emote:3520869:rahmicanalimert]
+- `16:28:12` **analances098**: [emote:5756668:EZ]
+- `16:28:12` **ogulcanbey40**: [emote:37236:ThisIsFine]
+- `16:28:12` **caxiy**: [emote:5747850:collectibles5Head]
+- `16:28:12` **osmnmert**: [emote:5756668:EZ]
+- `16:28:13` **DonlariSwainn**: [emote:5756668:EZ]
+- `16:28:13` **yamankrral**: 1 saattir aynı sgeryi içiyor
+- `16:28:13` **xFruzzy**: sa
+- `16:28:13` **KnglBasinda**: [emote:5756668:EZ]
+- `16:28:13` **Mustafauroo**: [emote:5756668:EZ]
+- `16:28:14` **Chemdark**: [emote:5756668:EZ]
+- `16:28:14` **VEXNOX18**: SA
+- `16:28:14` **yusraddnl**: slmmmmmm
+- `16:28:15` **Shanlox**: [emote:37232:PeepoClap]
+- `16:28:15` **zErenBeyyy**: [emote:5756668:EZ]
+- `16:28:15` **ARIF_GAYIRNAL**: @everyone
+- `16:28:15` **10UR_REISSS**: [emote:5748116:collectiblesAmogus]
+- `16:28:15` **Kaangc**: [emote:5756668:EZ]
+- `16:28:15` **mryuso**: erooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo
+- `16:28:15` **Roxsy7**: [emote:5756668:EZ]
+- `16:28:15` **veli0**: [emote:5756668:EZ]
+- `16:28:16` **aliyrtgl**: Sa
+- `16:28:16` **wadra**: [emote:37226:KEKW]
+- `16:28:16` **XLEVE**: [emote:5756668:EZ]
+- `16:28:16` **monnigt**: [emote:5756668:EZ]
+- `16:28:16` **Tutku_junior**: [emote:5756668:EZ]
+- `16:28:16` **zedxsmurfs**: [emote:5748107:collectiblesHACKERMANS]
+- `16:28:17` **TonyDeSehmus**: [emote:5756668:EZ]
+- `16:28:17` **CRyo66**: [emote:5756668:EZ]
+- `16:28:18` **karsitarafbiz**: [emote:5747883:collectiblesaga][emote:5747883:collectiblesaga][emote:5747883:collectiblesaga][emote:5747883:collectiblesaga]
+- `16:28:18` **SerhatEdits**: [emote:5756668:EZ]
+- `16:28:18` **qw1ii**: [emote:5756668:EZ]
+- `16:28:19` **mustafa332**: [emote:5747896:collectiblesNaUnd]
+- `16:28:19` **jeensaa**: [emote:5756668:EZ]
+- `16:28:19` **Miyiba_445**: [emote:5756668:EZ]
+- `16:28:19` **masterpand**: [emote:5756668:EZ]
+- `16:28:19` **analances098**: [emote:5756668:EZ]
+- `16:28:19` **zulkifli_hit**: [emote:5756668:EZ]
+- `16:28:19` **MotiveXUzi**: [emote:5756668:EZ]
+- `16:28:19` **Emrx224**: [emote:6421391:hobbitemoEro]
+- `16:28:20` **xtolgs**: [emote:5756668:EZ]
+- `16:28:20` **Baran205**: [emote:5756668:EZ]
+- `16:28:20` **ilkeririkaya**: GELSENE GERİ
+- `16:28:21` **mustafa534**: [emote:6406331:collectiblesEwwwPimp]
+- `16:28:21` **borucuu**: [emote:4147884:vibePls]
+- `16:28:22` **2tx8**: [emote:5756668:EZ]
+- `16:28:22` **moses_011z**: [emote:5756668:EZ]
+- `16:28:22` **WolfTheRetro**: [emote:5380973:shoulderRoll]
+- `16:28:23` **Tarikk_35**: [emote:5756668:EZ]
+- `16:28:23` **KAYR4K**: [emote:5756668:EZ]
+- `16:28:23` **Bugra_1k**: [emote:5756668:EZ]
+- `16:28:23` **Senyor58**: [emote:39251:beeBobble][emote:5748025:collectiblesclappi][emote:5747969:collectiblesmonkaOMEGA][emote:5748021:collectiblesCinema][emote:5748000:collectiblesGoldenKEKLEO][emote:6406333:collectiblesSynthPepe][emote:1730758:emojiClown][emote:5756614:CaptFail][emote:6406298:collectiblesPalmRetro]
+- `16:28:23` **Skdjeodjj**: [emote:4147910:BBoomer]
+- `16:28:23` **WhiteangelsO7**: [emote:6406323:collectiblesPeepoGangster]
+- `16:28:23` **monnigt**: [emote:5756668:EZ]
+- `16:28:24` **06waynerooney**: as
+- `16:28:24` **klaushandle**: MÜKEMMEL BİR SOUND YA
+- `16:28:24` **goatmars**: as
+- `16:28:25` **merett**: [emote:5756668:EZ]
+- `16:28:25` **LoydAhmet**: [emote:5756668:EZ]
+- `16:28:25` **Myuqu_real**: [emote:5756668:EZ]
+- `16:28:25` **S2Gemre441**: [emote:5756668:EZ]
+- `16:28:25` **10UR_REISSS**: [emote:5748116:collectiblesAmogus]
+- `16:28:25` **Kaangc**: as
+- `16:28:25` **ARIF_GAYIRNAL**: @AK2W yavaş kral
+- `16:28:26` **Apo_olmayanCalpSer**: [emote:5756668:EZ]
+- `16:28:26` **CRyo66**: AS
+- `16:28:26` **meysai**: AS
+- `16:28:26` **yunusunki11**: abi bu gün babamın doğum günü tanıdığın bi ünlünün doğum günü varmı arkadaşlara hava atcam
+- `16:28:26` **TonyDeSehmus**: sa
+- `16:28:26` **KnglBasinda**: As
+- `16:28:26` **zErenBeyyy**: as
+- `16:28:26` **Typist016**: as
+- `16:28:26` **qw1ii**: [emote:5756668:EZ]
+- `16:28:26` **Berkay361**: [emote:5756668:EZ]
+- `16:28:27` **hasena17**: as
+- `16:28:27` **VEXNOX18**: AS
+- `16:28:27` **Roxsy7**: AS
+- `16:28:27` **Tahacbnnq**: AS
+- `16:28:27` **SrNarcos**: as
+- `16:28:27` **Dorukbr**: as
+- `16:28:27` **Kreminos6**: [emote:5747887:collectiblesICANT]
+- `16:28:27` **sujedbbd**: as
+- `16:28:27` **doncorleone555**: eray altınların nasıl
+- `16:28:27` **Recebinyo69**: as
+- `16:28:27` **nehirrturku1**: [emote:5756668:EZ]
+- `16:28:27` **TekKraLBenim**: as genç
+- `16:28:27` **karsitarafbiz**: [emote:6406279:collectiblesHeels]
+- `16:28:28` **alipi31**: as
+- `16:28:28` **zulkifli_hit**: as
+- `16:28:28` **xNagi_99**: assss
+- `16:28:28` **weox_11**: as
+- `16:28:28` **Cavo2k**: as
+- `16:28:28` **Johnnyberk**: as
+- `16:28:28` **borucuu**: [emote:4147884:vibePls]
+- `16:28:28` **SerhatEdits**: [emote:5756668:EZ]
+- `16:28:28` **Keroliii**: as
+- `16:28:28` **aktay**: as
+- `16:28:29` **emie19**: as
+- `16:28:29` **Talhabtl**: as
+- `16:28:29` **MorganYusuf**: as
+- `16:28:29` **furkhizm**: as genç
+- `16:28:29` **mustafa534**: as
+- `16:28:29` **s2mikemir1207**: As
+- `16:28:29` **eshginYT**: AS
+- `16:28:29` **EpiXl**: as
+- `16:28:29` **APONUN_AGZINA_ATTIRAN**: AS
+- `16:28:29` **Baran205**: [emote:5756668:EZ]
+- `16:28:30` **Raisen6**: as
+- `16:28:30` **fenerliyimvedimdik**: [emote:4148074:HYPERCLAP]
+- `16:28:30` **spartali32**: o
+- `16:28:30` **Miyiba_445**: as gencim
+- `16:28:30` **Iuent**: as
+- `16:28:30` **Swechia**: ALEYKÜM SELAM
+- `16:28:30` **zenciaraklayan56**: as
+- `16:28:30` **arda196752**: as
+- `16:28:30` **Jmurad**: as
+- `16:28:31` **Abpp2**: as
+- `16:28:31` **Syrovlr**: as
+- `16:28:31` **cinar_4545**: as
+- `16:28:31` **ardademrtony**: [emote:1730755:emojiBubbly]
+- `16:28:31` **mustafa332**: [emote:5756668:EZ]
+- `16:28:31` **analances098**: [emote:5747999:collectiblesGoldenFIRE]
+- `16:28:31` **Nxjaye1**: aha geldi
+- `16:28:31` **Cihan_11**: [emote:2462726:erayO]
+- `16:28:31` **Chemdark**: as
+- `16:28:31` **Bugra_1k**: AS
+- `16:28:32` **asliiyzz**: as
+- `16:28:32` **Cagri_33**: as
+- `16:28:32` **monnigt**: AS
+- `16:28:33` **Otpins**: AS @Eray
+- `16:28:33` **LoydAhmet**: AS
+- `16:28:33` **ilkeririkaya**: [emote:5756668:EZ]
+- `16:28:33` **CRyo66**: [emote:5756668:EZ]
+- `16:28:33` **scholoterbeck17**: as keralll
+- `16:28:33` **bekogt**: ERAY KRALIM ÖZLEDİK LÜTFEN YAP Bİ KRALLIK GETİR ŞU RP Yİ
+- `16:28:33` **halilxtan**: [emote:5747856:collectiblesCAUGHT]
+- `16:28:33` **KISE1661**: AS
+- `16:28:33` **WhiteangelsO7**: AAAASSSSS
+- `16:28:33` **FNAFTEAM24**: as
+- `16:28:33` **Zurnaedition**: as
+- `16:28:33` **XLEVE**: as
+- `16:28:34` **qw1ii**: [emote:5756668:EZ]
+- `16:28:34` **aliyrtgl**: Şehmus baba
+- `16:28:34` **XXKRALTR61**: AS
+- `16:28:34` **S2Gemre441**: as
+- `16:28:34` **sekmenfps**: [emote:5756668:EZ]
+- `16:28:34` **BASsofi**: AS ASSS
+- `16:28:34` **klaushandle**: AS ŞEHMUS ABİ
+- `16:28:34` **WolfTheRetro**: as as as
+- `16:28:35` **karsitarafbiz**: as gencimmmm
+- `16:28:35` **osmnmert**: [emote:5756668:EZ]
+- `16:28:35` **merett**: as
+- `16:28:35` **Yufusi_1907**: [emote:5747909:collectiblespeepoClown]
+- `16:28:35` **Alperen038**: as
+- `16:28:35` **wolty03**: as
+- `16:28:35` **Mustafauroo**: [emote:5756668:EZ]
+- `16:28:35` **YuceKral**: aleykümselam gencim
+- `16:28:36` **Canwknd**: AS ERAYIM
+- `16:28:36` **Rooltss**: as
+- `16:28:36` **lionelbaran**: SA
+- `16:28:36` **14yyigit**: [emote:5756668:EZ]
+- `16:28:37` **SerhatEdits**: AS
+- `16:28:37` **moses_011z**: AS
+- `16:28:37` **zulkifli_hit**: [emote:3578136:apocalpsersasiapo][emote:3580034:apocalpserfak]
+- `16:28:37` **Baran205**: [emote:5756668:EZ]
+- `16:28:37` **zeynep_ates00**: as
+- `16:28:37` **KRALIN_SADRAZAMl**: as
+- `16:28:37` **Emirhan311111**: BUNE AQ
+- `16:28:37` **Miyiba_445**: [emote:5756668:EZ]
+- `16:28:38` **Triperqz**: as
+- `16:28:38` **Berkay361**: AS
+- `16:28:38` **ozxalper**: naber ossuruk @eray
+- `16:28:38` **ARIF_GAYIRNAL**: as
+- `16:28:38` **efepapich**: cok sehmusa özeniyorsun eray papim
+- `16:28:39` **Myuqu_real**: [emote:37226:KEKW]
+- `16:28:39` **xNagi_99**: assssssssssssssssssssssssss
+- `16:28:39` **borucuu**: [emote:5756668:EZ]
+- `16:28:39` **Mr_rengoku015**: AS
+- `16:28:39` **Skdjeodjj**: BERKCANIN YAYINI KAPATTIR
+- `16:28:40` **vex242**: as
+- `16:28:40` **ilkeririkaya**: [emote:5756668:EZ]
+- `16:28:41` **atakanc32**: HEMŞERİMM
+- `16:28:41` **berkocako**: as kralım
+- `16:28:41` **masterpand**: as
+- `16:28:41` **qw1ii**: [emote:5756668:EZ]
+- `16:28:41` **Brutusreal**: adminlerin RP VAR! sabit mesajı özlendi amk özlendi yaaaaaaa @Eray @AK2W
+- `16:28:41` **Suhjud**: [emote:4148074:HYPERCLAP]
+- `16:28:42` **mustafa332**: OKEY
+- `16:28:42` **Kaangc**: [emote:37226:KEKW]
+- `16:28:43` **amsikici**: TMM GENÇ
+- `16:28:43` **analances098**: [emote:5756668:EZ]
+- `16:28:43` **klaushandle**: [emote:5756668:EZ]
+- `16:28:43` **retsyw**: as
+- `16:28:43` **osmnmert**: as
+- `16:28:43` **Roxsy7**: OK
+- `16:28:43` **06waynerooney**: ok bro
+- `16:28:44` **furkhizm**: ok
+- `16:28:44` **meysai**: TAMAMDİR
+- `16:28:44` **Cihan_11**: [emote:5756668:EZ]
+- `16:28:44` **RGHTN**: AS
+- `16:28:44` **Baran205**: [emote:5756668:EZ]
+- `16:28:44` **Muhammedzvy**: [emote:5756668:EZ]
+- `16:28:44` **Yufusi_1907**: as
+- `16:28:44` **EroBabaSaplar**: OKEY ASLAN
+- `16:28:45` **hasena17**: ok
+- `16:28:45` **APONUN_AGZINA_ATTIRAN**: [emote:4148074:HYPERCLAP]
+- `16:28:45` **SerhatEdits**: [emote:4148074:HYPERCLAP]
+- `16:28:45` **frzW**: OK
+- `16:28:45` **5igit**: ok
+- `16:28:45` **VEXNOX18**: Okey
+- `16:28:45` **nehirrturku1**: AS
+- `16:28:46` **KnglBasinda**: NİCK FENA
+- `16:28:46` **ARIF_GAYIRNAL**: OK
+- `16:28:46` **sekmenfps**: [emote:5756668:EZ]
+- `16:28:46` **bekogt**: OKEY
+- `16:28:46` **41elif**: okeey
+- `16:28:46` **WhiteangelsO7**: [emote:6406323:collectiblesPeepoGangster]
+- `16:28:46` **b4arrrtuu**: [emote:4148074:HYPERCLAP]
+- `16:28:47` **zenciaraklayan56**: as
+- `16:28:47` **YAMANKOPER601**: makaron
+- `16:28:47` **arasqwzz**: okey gencim
+- `16:28:47` **borucuu**: [emote:4148074:HYPERCLAP]
+- `16:28:47` **xNagi_99**: yok
+- `16:28:47` **aktay**: ok
+- `16:28:47` **voinex31**: [emote:4148074:HYPERCLAP]
+- `16:28:47` **Chemdark**: [emote:4148074:HYPERCLAP]
+- `16:28:47` **Nevaon1**: [emote:5756668:EZ]
+- `16:28:47` **Miyiba_445**: ok gencim
+- `16:28:47` **stedix7**: CANSIN
+- `16:28:48` **XXKRALTR61**: OK
+- `16:28:48` **Beyxia_17**: [emote:5756668:EZ]
+- `16:28:48` **brtAlkn**: [emote:4148074:HYPERCLAP]
+- `16:28:48` **Rooltss**: ok
+- `16:28:48` **EkwisM**: as
+- `16:28:48` **ozmen00**: [emote:6406275:collectiblesCar]
+- `16:28:48` **yamankrral**: q
+- `16:28:49` **moses_011z**: OK
+- `16:28:49` **YuceKral**: okey cano
+- `16:28:49` **efewv**: [emote:5748083:collectiblespeepoFAT]
+- `16:28:49` **Eraycan3131**: as yavrum
+- `16:28:49` **efepapich**: asss
+- `16:28:49` **qw1ii**: [emote:5756668:EZ]
+- `16:28:49` **Iuent**: ok
+- `16:28:49` **zulkifli_hit**: ok
+- `16:28:50` **FNAFTEAM24**: ok
+- `16:28:50` **Aaoto**: [emote:5747896:collectiblesNaUnd]
+- `16:28:50` **Abpp2**: okey
+- `16:28:50` **Tutku_junior**: okey
+- `16:28:50` **Kadir_16**: OKEY
+- `16:28:50` **ylzemirhan27**: [emote:5748008:collectiblesGoldenLOOT]
+- `16:28:50` **osmnmert**: [emote:4148074:HYPERCLAP]
+- `16:28:50` **Myuqu_real**: [emote:39402:Flowie]
+- `16:28:50` **SussyMonkee**: Sa
+- `16:28:51` **monnigt**: [emote:5756668:EZ]
+- `16:28:51` **hobbitmina**: [emote:5756668:EZ]
+- `16:28:51` **asliiyzz**: okey
+- `16:28:51` **denizkirann**: [emote:5748103:collectiblesTssk]
+- `16:28:51` **LoydAhmet**: okey
+- `16:28:52` **klaushandle**: okey aşk adam
+- `16:28:52` **NovaRoy**: [emote:5756668:EZ]
+- `16:28:52` **kew2mm**: ok degış
+- `16:28:52` **Sivan77**: AS
+- `16:28:52` **karsitarafbiz**: gencim yayına geç şimarma
+- `16:28:53` **Swechia**: OKEY KRALCAN
+- `16:28:53` **mustafa332**: [emote:6406331:collectiblesEwwwPimp]
+- `16:28:53` **Makro77x**: [emote:6406300:collectiblesMoney][emote:6406300:collectiblesMoney][emote:6406300:collectiblesMoney][emote:6406300:collectiblesMoney][emote:6406300:collectiblesMoney]
+- `16:28:53` **osman13245**: as
+- `16:28:53` **Ahmettt_11**: Sa
+- `16:28:53` **sujedbbd**: ok hizli
+- `16:28:53` **Muhammedzvy**: OK
+- `16:28:53` **KISE1661**: [emote:5756668:EZ]
+- `16:28:53` **yunusunki11**: Tamam
+- `16:28:54` **H4KAAN**: [emote:5748073:collectiblesMONKE]
+- `16:28:54` **Miyiba_445**: [emote:5756668:EZ]
+- `16:28:55` **Canwknd**: KONUĞUMUZ ŞEHMUS ABİ Mİ
+- `16:28:56` **ozmen00**: [emote:1730753:emojiAngry]
+- `16:28:56` **erhanhoco**: [emote:6421391:hobbitemoEro]
+- `16:28:56` **WhiteangelsO7**: [emote:6406323:collectiblesPeepoGangster]
+- `16:28:56` **CRyo66**: [emote:5756668:EZ]
+- `16:28:56` **analances098**: [emote:5747999:collectiblesGoldenFIRE]
+- `16:28:56` **Jeneb1r**: 0KEYİ
+- `16:28:56` **destroyerpn**: [emote:5756668:EZ]
+- `16:28:56` **qw1ii**: [emote:5756668:EZ]
+- `16:28:56` **Eraycan3131**: olur kuzen
+- `16:28:57` **97t1ha**: [emote:5756668:EZ]
+- `16:28:57` **andromeda17**: [emote:4328909:barandance]
+- `16:28:57` **Rooltss**: as
+- `16:28:57` **Bone_AizenN**: [emote:5748078:collectiblesNOOOO]
+- `16:28:58` **Abpp2**: [emote:5756668:EZ]
+- `16:28:58` **Beyxia_17**: [emote:5756668:EZ][emote:5756668:EZ][emote:5756668:EZ][emote:5756668:EZ][emote:5756668:EZ]
+- `16:28:58` **ozxalper**: Ok eray babba
+- `16:28:58` **veli0**: [emote:5756668:EZ]
+- `16:28:58` **APONUN_AGZINA_ATTIRAN**: @KnglBasinda TABİ YAWRUM
+- `16:28:59` **Frazny**: [emote:5756668:EZ]
+- `16:28:59` **arasqwzz**: [emote:5611238:ahmetturkudayii]
+- `16:28:59` **SussyMonkee**: SA
+- `16:28:59` **Mr_rengoku015**: [emote:5748018:collectiblesWideGooseJAM]
+- `16:29:00` **nehirrturku1**: [emote:5756668:EZ]
+- `16:29:00` **mustafa332**: [emote:6406323:collectiblesPeepoGangster]
+- `16:29:00` **borucuu**: [emote:5756668:EZ]
+- `16:29:00` **klaushandle**: [emote:5756668:EZ]
+- `16:29:00` **zeynep_ates00**: oki
+- `16:29:01` **Berkay361**: OLUR KUZEN
+- `16:29:01` **Mertocan1905**: selam şeker çocuk
+- `16:29:02` **efe_gvn34**: [emote:5748107:collectiblesHACKERMANS]
+- `16:29:02` **SerhatEdits**: [emote:5756668:EZ]
+- `16:29:02` **ogulcanbey40**: [emote:5756676:SenpaiWhoo]
+- `16:29:02` **Miyiba_445**: as
+- `16:29:03` **erhanhoco**: [emote:6421391:hobbitemoEro]
+- `16:29:03` **aytug_kse**: [emote:5748025:collectiblesclappi]
+- `16:29:04` **qw1ii**: [emote:5756668:EZ]
+- `16:29:04` **CRyo66**: AS
+- `16:29:05` **Myuqu_real**: [emote:4148074:HYPERCLAP]
+- `16:29:06` **Otpins**: [emote:5387795:ilkerfirattwerk]
+- `16:29:06` **selim2434**: lan
+- `16:29:06` **Emirrwag1**: [emote:5756668:EZ]
+- `16:29:06` **andromeda17**: [emote:4328909:barandance]
+- `16:29:08` **benkerem45**: yok
+- `16:29:08` **SussyMonkee**: [emote:5756668:EZ]
+- `16:29:08` **MorganYusuf**: [emote:5756668:EZ]
+- `16:29:09` **hobbitmina**: [emote:4147914:duckPls]
+- `16:29:09` **Brutusreal**: RP YOK!
+- `16:29:09` **arasqwzz**: [emote:5611238:ahmetturkudayii]
+- `16:29:10` **ozxalper**: öyle olsun şekerim
+- `16:29:10` **Miyiba_445**: [emote:5756668:EZ]
+- `16:29:10` **efewv**: [emote:5748083:collectiblespeepoFAT]
+- `16:29:10` **Muska12302**: [emote:39402:Flowie]
+- `16:29:11` **Cansuiv**: [emote:5747876:collectiblesGAGAGA]
+- `16:29:11` **APONUN_AGZINA_ATTIRAN**: [emote:5756668:EZ]
+- `16:29:11` **qw1ii**: [emote:5756668:EZ]
+- `16:29:11` **Fatma_nur19**: Sa
+- `16:29:11` **SerhatEdits**: [emote:5756668:EZ]
+- `16:29:11` **brtz_0**: !wraith
+- `16:29:11` **Yusif63**: [emote:5756668:EZ]
+- `16:29:11` **klaushandle**: [emote:5756668:EZ]
+- `16:29:12` **BotRix**: @brtz_0 İndirimli fiyatlar ile ürünlere erişmek için https://worp.me/eray
+- `16:29:12` **Berkay361**: [emote:5756668:EZ]
+- `16:29:12` **ErenYeager61**: [emote:5756668:EZ]
+- `16:29:13` **Otpins**: [emote:5748031:collectibleswideKEKW]
+- `16:29:13` **Mr_rengoku015**: [emote:39251:beeBobble]
+- `16:29:14` **andromeda17**: [emote:4328909:barandance]
+- `16:29:14` **efe_gvn34**: [emote:5748107:collectiblesHACKERMANS]
+- `16:29:14` **EgeCanAlp101722**: [emote:5756668:EZ]
+- `16:29:15` **Cagri_33**: [emote:5748056:collectiblesCaughtIn4K][emote:5748056:collectiblesCaughtIn4K]
+- `16:29:15` **RGHTN**: [emote:5747993:collectiblesPepeCringe]
+- `16:29:15` **fenerliyimvedimdik**: [emote:6406294:collectiblesCigAro][emote:6406294:collectiblesCigAro]
+- `16:29:16` **DonlariSwainn**: [emote:5756668:EZ]
+- `16:29:16` **VEXNOX18**: [emote:5756668:EZ]
+- `16:29:16` **zErenBeyyy**: [emote:5756668:EZ]
+- `16:29:16` **YUYU47**: rğ var mı ??????
+- `16:29:16` **borucuu**: [emote:4148144:catblobDance]
+- `16:29:17` **Tutku_junior**: [emote:5756668:EZ]
+- `16:29:17` **RORBq**: [emote:5756668:EZ]
+- `16:29:17` **soultr**: [emote:5756668:EZ]
+- `16:29:17` **diamenth**: [emote:5747989:collectiblespeepoSad]
+- `16:29:17` **krrwxm22**: [emote:5756668:EZ]
+- `16:29:17` **Muska12302**: [emote:37226:KEKW]
+- `16:29:17` **Miyiba_445**: [emote:5747936:collectiblesWICKED]
+- `16:29:17` **Muhammedzvy**: [emote:5756668:EZ]
+- `16:29:18` **ANDARBEK**: [emote:6406273:collectiblesGoldenCrocodile]
+- `16:29:18` **Skdjeodjj**: Hedef
+- `16:29:18` **xiasth**: [emote:5747993:collectiblesPepeCringe]
+- `16:29:18` **qw1ii**: [emote:5756668:EZ]
+- `16:29:19` **mustafa332**: [emote:5756668:EZ]
+- `16:29:19` **SussyMonkee**: [emote:5756668:EZ]
+- `16:29:19` **Nxjaye1**: [emote:5756668:EZ]
+- `16:29:19` **Theweep**: depremi hissedenler varmıııııı
+- `16:29:19` **Lasdarklord**: MİSAFİR KONUK ŞEHMUS ULAŞ
+- `16:29:20` **klaushandle**: [emote:5756668:EZ]
+- `16:29:20` **kerterperkerem**: [emote:5756668:EZ]
+- `16:29:20` **merett**: [emote:5756668:EZ]
+- `16:29:20` **eymenguccan**: [emote:39251:beeBobble]
+- `16:29:20` **ALTBerat**: [emote:6406275:collectiblesCar]
+- `16:29:21` **aliyrtgl**: [emote:5756668:EZ]
+- `16:29:21` **bulutson**: [emote:1579033:emojiAstonished]
+- `16:29:21` **yusufyigitt**: sa
+- `16:29:21` **WhiteangelsO7**: [emote:6406323:collectiblesPeepoGangster]
+- `16:29:21` **LEVVNT**: [emote:5756668:EZ]
+- `16:29:21` **Otpins**: [emote:5392689:ilkerfiratforfrodo]
+- `16:29:21` **Roxsy7**: [emote:5756668:EZ]
+- `16:29:22` **Bulutxtt**: [emote:37226:KEKW]
+- `16:29:22` **Cagri_33**: [emote:5748056:collectiblesCaughtIn4K][emote:5748056:collectiblesCaughtIn4K]
+- `16:29:22` **Yusif63**: [emote:5756668:EZ]
+- `16:29:22` **egelozi**: [emote:39265:EDMusiC]
+- `16:29:23` **analances098**: [emote:5756668:EZ]
+- `16:29:23` **TonyDeSehmus**: [emote:5756668:EZ]
+- `16:29:23` **KRALIN_SADRAZAMl**: OHA ŞEHMUS ÖLMEDİ Mİ YOKSAAAA😰😰😰😳😳
+- `16:29:23` **alpp102**: [emote:5756668:EZ]
+- `16:29:24` **Mesut_tks**: saaa
+- `16:29:25` **Bone_AizenN**: [emote:5748109:collectiblescatJAM]
+- `16:29:25` **borucuu**: [emote:5756616:DanceDance]
+- `16:29:25` **Couess**: SA
+- `16:29:25` **andromeda17**: [emote:4328909:barandance]
+- `16:29:26` **qw1ii**: [emote:5756668:EZ]
+- `16:29:26` **efepapich**: [emote:37232:PeepoClap]
+- `16:29:26` **KnglCagatay**: [emote:5748000:collectiblesGoldenKEKLEO]
+- `16:29:27` **scholoterbeck17**: [emote:3753119:asmonSmash]
+- `16:29:27` **mustafa332**: [emote:4824650:rahmicansss]
+- `16:29:27` **Mr_rengoku015**: [emote:4148144:catblobDance]
+- `16:29:27` **klaushandle**: [emote:5756668:EZ]
+- `16:29:27` **s2gakax**: [emote:5756668:EZ]
+- `16:29:28` **Miyiba_445**: oki doki genç adam
+- `16:29:28` **payro344**: Şehmus ulaş mı geldi yayına
+- `16:29:28` **Muska12302**: [emote:5756668:EZ]
+- `16:29:29` **CaptanRoss**: [emote:5747996:collectiblesGoldenKEKW]
+- `16:29:29` **Otpins**: [emote:5461249:ilkerfiratsopranos]
+- `16:29:30` **Mier08**: [emote:5756668:EZ]
+- `16:29:30` **fenerliyimvedimdik**: [emote:6406294:collectiblesCigAro]
+- `16:29:30` **veli0**: [emote:5747896:collectiblesNaUnd]
+- `16:29:31` **WhiteangelsO7**: [emote:6406299:collectiblesIguanaJam]
+- `16:29:31` **cavor**: [emote:6406323:collectiblesPeepoGangster]
+- `16:29:31` **mafrozen**: sa
+- `16:29:31` **KRALIN_SADRAZAMl**: [emote:5756668:EZ]
+- `16:29:32` **engelliali**: engelli kardesinizden saygilar
+- `16:29:32` **tustuss0**: [emote:5756668:EZ]
+- `16:29:32` **DonlariSwainn**: [emote:5756668:EZ]
+- `16:29:32` **borucuu**: [emote:37245:peepoDJ]
+- `16:29:33` **qw1ii**: [emote:5756668:EZ]
+- `16:29:33` **bxlisss**: SELAMIN ALEYKÜM CHAT!!
+- `16:29:33` **ARIF_GAYIRNAL**: [emote:5756668:EZ]
+- `16:29:34` **Erayy17**: [emote:6421391:hobbitemoEro]
+- `16:29:34` **wardonw**: [emote:4148074:HYPERCLAP]
+- `16:29:34` **nehirrturku1**: [emote:5756668:EZ]
+- `16:29:34` **astendsavage**: [emote:5756668:EZ]
+- `16:29:34` **zErenBeyyy**: [emote:5756668:EZ]
+- `16:29:35` **cimri**: [emote:5756668:EZ]
+- `16:29:35` **Miyiba_445**: [emote:5756668:EZ]
+- `16:29:35` **monnigt**: [emote:5756668:EZ]
+- `16:29:36` **erinsu**: [emote:5748007:collectiblesGoldenW]
+- `16:29:36` **klaushandle**: [emote:5756668:EZ]
+- `16:29:36` **furkhizm**: [emote:5756668:EZ]
+- `16:29:37` **amsikici**: [emote:37226:KEKW]
+- `16:29:37` **x3leo**: [emote:5747996:collectiblesGoldenKEKW]
+- `16:29:37` **zehranur53**: [emote:4147900:catKISS]
+- `16:29:37` **arasqwzz**: [emote:5756668:EZ]
+- `16:29:37` **bekogt**: LANLANLAN GELDİ
+- `16:29:37` **Skdjeodjj**: SAHTESİNİZ
+- `16:29:37` **Salm_34**: [emote:37226:KEKW]
+- `16:29:37` **Cansuiv**: [emote:5747887:collectiblesICANT]
+- `16:29:37` **andromeda17**: [emote:5748033:collectibleswideVIBE]
+- `16:29:38` **TC_SIVAS_ZARA_BELEDIYESI**: [emote:37226:KEKW]
+- `16:29:38` **Nekativakavaka**: [emote:5756668:EZ]
+- `16:29:38` **06waynerooney**: 1 MN PC
+- `16:29:38` **EpiXl**: [emote:5756668:EZ]
+- `16:29:38` **egelozi**: [emote:39265:EDMusiC]
+- `16:29:38` **fatiihsm**: [emote:37226:KEKW]
+- `16:29:39` **mustafa332**: YAAAAA
+- `16:29:39` **denizkirann**: [emote:5748072:collectiblesMODS]
+- `16:29:39` **efepapich**: sehmus ölemez yaa
+- `16:29:39` **cavor**: [emote:6406323:collectiblesPeepoGangster]
+- `16:29:39` **Berkay361**: [emote:5756668:EZ]
+- `16:29:39` **ALTBerat**: sa
+- `16:29:40` **hobbitmina**: ya bok pc
+- `16:29:40` **KISE1661**: [emote:37226:KEKW]
+- `16:29:40` **reymen68**: [emote:37226:KEKW]
+- `16:29:40` **APONUN_AGZINA_ATTIRAN**: [emote:5756616:DanceDance]
+- `16:29:40` **SussyMonkee**: YA
+- `16:29:40` **zenciaraklayan56**: yetmedimi
+- `16:29:40` **krrwxm22**: [emote:2462705:erayYT]
+- `16:29:40` **SrNarcos**: [emote:37226:KEKW]
+- `16:29:41` **Tate_Langdonn**: [emote:37226:KEKW]
+- `16:29:41` **borucuu**: [emote:37226:KEKW]
+- `16:29:41` **Otpins**: [emote:5747901:collectiblesPOGGERS]
+- `16:29:41` **Bone_AizenN**: KAZANIRIM KURAL FARKETMEZ
+- `16:29:41` **SerhatEdits**: [emote:5756668:EZ]
+- `16:29:42` **Fatma_nur19**: [emote:5756668:EZ]
+- `16:29:42` **Chemdark**: [emote:37226:KEKW]
+- `16:29:42` **hasena17**: yaa
+- `16:29:42` **berkeagr**: [emote:6406299:collectiblesIguanaJam]
+- `16:29:43` **ARIF_GAYIRNAL**: [emote:5756668:EZ]
+- `16:29:43` **Joonss1905**: NAPYON
+- `16:29:43` **messithebabomen**: [emote:5756668:EZ]
+- `16:29:43` **Mertocan1905**: [emote:5748110:collectiblesdanse]
+- `16:29:43` **Beyxia_17**: [emote:5747996:collectiblesGoldenKEKW]
+- `16:29:43` **Dorukbr**: bırak
+- `16:29:43` **kerterperkerem**: [emote:5756668:EZ]
+- `16:29:43` **sekmenfps**: [emote:5756668:EZ]
+- `16:29:43` **tustuss0**: [emote:37226:KEKW]
+- `16:29:43` **sujedbbd**: [emote:5756668:EZ]
+- `16:29:43` **meysai**: BOZDUN YİNE
+- `16:29:44` **qw1ii**: [emote:5756668:EZ]
+- `16:29:44` **KnglBasinda**: HEVES GG
+- `16:29:44` **erreenn597**: [emote:5756668:EZ]
+- `16:29:44` **amsikici**: [emote:37226:KEKW]
+- `16:29:44` **kunetegay31**: [emote:5328882:ilkerfiratyozgat][emote:5328882:ilkerfiratyozgat][emote:5328882:ilkerfiratyozgat][emote:5328882:ilkerfiratyozgat][emote:5328882:ilkerfiratyozgat][emote:5328882:ilkerfiratyozgat][emote:5328882:ilkerfiratyozgat][emote:5328882:ilkerfiratyozgat][emote:5328882:ilkerfiratyozgat]
+- `16:29:44` **Miyiba_445**: [emote:5748002:collectiblesGoldenL]
+- `16:29:44` **LoydAhmet**: [emote:5756668:EZ]
+- `16:29:44` **recossexe**: ROLLENME KNK (HOBBİTEMO)
+- `16:29:44` **905290522**: [emote:5748066:collectiblesL]
+- `16:29:44` **LesHhhh**: [emote:5756668:EZ]
+- `16:29:44` **CRyo66**: [emote:5756668:EZ]
+- `16:29:44` **eymenguccan**: geldiiii
+- `16:29:45` **x3leo**: [emote:5756678:WeirdChamp]
+- `16:29:45` **osmnmert**: [emote:37226:KEKW]
+- `16:29:45` **Baran205**: [emote:5756668:EZ]
+- `16:29:45` **Yusif63**: [emote:5756668:EZ]
+- `16:29:45` **aktay**: [emote:5756668:EZ]
+- `16:29:45` **Abpp2**: DUMTEKTEK
+- `16:29:45` **arasqwzz**: [emote:5756668:EZ]
+- `16:29:45` **Iuent**: [emote:5671927:hobbitemokedi]
+- `16:29:45` **furkhizm**: [emote:37226:KEKW]
+- `16:29:46` **veli0**: [emote:5756668:EZ]
+- `16:29:46` **Cansuiv**: [emote:5756668:EZ]
+- `16:29:46` **Rooltss**: [emote:5756668:EZ]
+- `16:29:46` **zErenBeyyy**: [emote:5756668:EZ]
+- `16:29:46` **Myuqu_real**: [emote:37226:KEKW]
+- `16:29:46` **efewv**: [emote:5748083:collectiblespeepoFAT]
+- `16:29:46` **EpiXl**: [emote:5756668:EZ]
+- `16:29:46` **vex242**: [emote:5756668:EZ]
+- `16:29:46` **TonyDeSehmus**: [emote:5756668:EZ]
+- `16:29:46` **analances098**: [emote:37229:OOOO]
+- `16:29:46` **Nxjaye1**: [emote:5756668:EZ]
+- `16:29:46` **Knowmaillxd**: [emote:6406302:collectiblesCashMoneyAnis]
+- `16:29:47` **jeensaa**: [emote:5756668:EZ]
+- `16:29:47` **astendsavage**: [emote:5756668:EZ]
+- `16:29:47` **Canwknd**: HAVASI KAÇTI
+- `16:29:47` **Brutusreal**: sir ali kappuçino de el merdiven
+- `16:29:47` **erenanarr**: sa ero
+- `16:29:48` **hobbitmina**: [emote:6421391:hobbitemoEro]
+- `16:29:48` **NigaAli7**: SHAÖSBWMSVWMBSMWBSMWVS
+- `16:29:48` **scholoterbeck17**: [emote:2462726:erayO]
+- `16:29:48` **bekogt**: KAZANIRIM KURAL FARKETMEZ
+- `16:29:48` **klaushandle**: LAN BİZ SANAAAA
+- `16:29:48` **ibrahimdabord**: [emote:5747914:collectiblesPog]
+- `16:29:49` **Tutku_junior**: [emote:5756668:EZ]
+- `16:29:49` **Berkay361**: [emote:37226:KEKW]
+- `16:29:49` **WhiteangelsO7**: [emote:5756668:EZ]
+- `16:29:49` **fincanca**: [emote:5756668:EZ]
+- `16:29:49` **RGHTN**: [emote:37226:KEKW]
+- `16:29:49` **EroBabaSaplar**: [emote:5756668:EZ]
+- `16:29:49` **H4KAAN**: serpme kahvaltı
+- `16:29:50` **SrNarcos**: [emote:5756668:EZ]
+- `16:29:50` **Bone_AizenN**: [emote:5756668:EZ]
+- `16:29:50` **borucuu**: [emote:5380973:shoulderRoll]
+- `16:29:50` **osman13245**: [emote:5756668:EZ]
+- `16:29:50` **musabkckydn**: [emote:5756668:EZ]
+- `16:29:50` **Chemdark**: [emote:5756668:EZ]
+- `16:29:50` **mustafa332**: KAZANIRIZ KURAL FARKETMEZ
+- `16:29:50` **VEXNOX18**: Oyyy
+- `16:29:50` **vShot**: [emote:5756668:EZ]
+- `16:29:51` **qw1ii**: [emote:5756668:EZ]
+- `16:29:51` **frzW**: [emote:5756668:EZ]
+- `16:29:51` **tustuss0**: [emote:5756668:EZ]
+- `16:29:51` **Lasdarklord**: KONUĞUMUZ ŞEHMUS ULAŞMIŞ
+- `16:29:52` **denizkirann**: [emote:4148074:HYPERCLAP]
+- `16:29:52` **ozgunalibsg**: [emote:5756668:EZ]
+- `16:29:52` **Beyxia_17**: [emote:5756668:EZ]
+- `16:29:52` **engelliali**: iyi
+- `16:29:52` **cinar_4545**: [emote:5756668:EZ]
+- `16:29:52` **KnglBasinda**: FARKETMEZ
+- `16:29:52` **xiasth**: [emote:5747993:collectiblesPepeCringe]
+- `16:29:52` **efe_gvn34**: [emote:5748107:collectiblesHACKERMANS]
+- `16:29:52` **Miyiba_445**: [emote:5748031:collectibleswideKEKW]
+- `16:29:52` **Lytrius**: [emote:5756668:EZ]
+- `16:29:52` **Adamnisinizz**: [emote:5756668:EZ]
+- `16:29:52` **Ardaa_U**: [emote:5756668:EZ]
+- `16:29:53` **akxlxld**: [emote:5756668:EZ]
+- `16:29:53` **WhiteTurku**: [emote:5756668:EZ]
+- `16:29:53` **KnglCagatay**: [emote:5748111:collectibleshappie]
+- `16:29:54` **KISE1661**: [emote:5756668:EZ] [emote:5756668:EZ]
+- `16:29:54` **cavor**: [emote:6406323:collectiblesPeepoGangster]
+- `16:29:54` **erreenn597**: [emote:5756668:EZ]
+- `16:29:54` **Otpins**: [emote:5328882:ilkerfiratyozgat]
+- `16:29:54` **aka00xx**: gecti ya
+- `16:29:54` **analances098**: [emote:5756668:EZ]
+- `16:29:54` **Myuqu_real**: [emote:5756668:EZ]
+- `16:29:54` **ylzemirhan27**: [emote:5756668:EZ]
+- `16:29:54` **Rooltss**: [emote:5756668:EZ]
+- `16:29:54` **zenciaraklayan56**: keskin sarar
+- `16:29:55` **CowboyyG**: SA
+- `16:29:55` **meysai**: [emote:5748112:collectiblesheadBang]
+- `16:29:55` **krrwxm22**: [emote:5756668:EZ]
+- `16:29:55` **zehranur53**: [emote:4147914:duckPls]
+- `16:29:55` **Brutusreal**: ayboooooooooooooo
+- `16:29:56` **Eraycan3131**: off
+- `16:29:56` **CRyo66**: [emote:5756668:EZ]
+- `16:29:56` **S2Gemre441**: [emote:5756668:EZ]
+- `16:29:56` **klaushandle**: KANGALIM HİÇ AFFETMEZ
+- `16:29:56` **00yemre**: [emote:6406272:collectiblesGoldenPitbull]
+- `16:29:56` **mustafaweww**: [emote:5756668:EZ]
+- `16:29:56` **erinsu**: [emote:4147914:duckPls]
+- `16:29:56` **cimri**: [emote:5756668:EZ]
+- `16:29:56` **kunetegay31**: [emote:5328882:ilkerfiratyozgat][emote:5328882:ilkerfiratyozgat][emote:5328882:ilkerfiratyozgat][emote:5328882:ilkerfiratyozgat][emote:5328882:ilkerfiratyozgat][emote:5328882:ilkerfiratyozgat][emote:5328882:ilkerfiratyozgat][emote:5328882:ilkerfiratyozgat][emote:5328882:ilkerfiratyozgat][emote:5328882:ilkerfiratyozgat]
+- `16:29:56` **ogulcanbey40**: [emote:5756668:EZ]
+- `16:29:57` **10UR_REISSS**: [emote:5748116:collectiblesAmogus]
+- `16:29:57` **Joonss1905**: [emote:4148074:HYPERCLAP]
+- `16:29:57` **kerterperkerem**: [emote:5756668:EZ]
+- `16:29:57` **Cagri_33**: [emote:6406272:collectiblesGoldenPitbull][emote:6406272:collectiblesGoldenPitbull][emote:6406272:collectiblesGoldenPitbull][emote:6406272:collectiblesGoldenPitbull]
+- `16:29:57` **Squaddie7**: [emote:5756668:EZ]
+- `16:29:57` **mustafa332**: [emote:5747896:collectiblesNaUnd]
+- `16:29:57` **xs3nsx**: sa
+- `16:29:58` **fenerliyimvedimdik**: [emote:37226:KEKW]
+- `16:29:58` **arasqwzz**: [emote:5611238:ahmetturkudayii]
+- `16:29:58` **qw1ii**: [emote:5756668:EZ]
+- `16:29:58` **osmnmert**: [emote:5756668:EZ]
