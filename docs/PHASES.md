@@ -109,15 +109,24 @@ commit geçmişi: `fbd4674` (push) → `241e2db` (update) → `09d7a8c` (cleanup
 
 ---
 
-## Faz 7: Scheduler (Zamanlayıcı)
+## Faz 7: Scheduler (Zamanlayıcı) ✅
 
 **Kapsam:**
-- [ ] `src/scheduler/index.js` — node-cron `*/15 * * * *`
-- [ ] Storage'daki bekleyen verileri GitHub'a push
-- [ ] Push sonrası yerel dosyaları temizleme (opsiyonel)
-- [ ] Çakışma önleme (noOverlap)
+- [x] `src/scheduler/index.js` — node-cron `*/15 * * * *` (`createScheduler`)
+- [x] `pushPendingLogs()` — `chatlogs/` altındaki bekleyen messages.json/md dosyalarını GitHub'a push eder
+- [x] `collectPendingLogs()` — yapıya uymayan yolları yok sayar, ENOENT → []
+- [x] Push sonrası yerel temizleme (opsiyonel `cleanup: true`; yalnızca tamamen push edilmiş ESKİ günler silinir, bugünkü veri durur)
+- [x] Çakışma önleme: node-cron `noOverlap: true` + process-içi in-flight kilidi (`runNow` ile cron aynı anda koşamaz)
+- [x] Job hataları loglanır ve yutulur — cron tetiklemeleri devam eder
+- [x] `runNow()` (manuel/acil push), `stop()`/`start()`/`destroy()`
 
-**Test:** Cron tetiklenir, push çağrısı yapılır.
+**Test:** 81/81 birim test geçti (`npm test`) — 18'i scheduler testi
+(mock cron + gerçek cron tetikleme + gerçek noOverlap davranışı).
+Canlı kabul: `node live-scheduler-test.js` → **11/11 kontrol geçti**:
+varsayılan `*/15 * * * *` kaydı (`task.cronExpression`), `runNow()` job
+çağrısı, gerçek cron tetiklemesi (2 sn'de 2 tetik), hata yutma +
+loglama + cron'un çalışmaya devam etmesi, `stop()` sonrası tetikleme
+olmaması, `start()` sonrası tekrar tetiklenmesi.
 
 ---
 

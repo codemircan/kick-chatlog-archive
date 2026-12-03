@@ -1,1 +1,194 @@
-// Faz 7'de doldurulacak - scheduler
+// Faz 7: Scheduler — 15 dakikada bir yerel logları GitHub'a push eder.
+//
+// - node-cron `*/15 * * * *` (varsayılan), noOverlap ile çakışma önleme
+// - pushPendingLogs: chatlogs/ altındaki tüm messages.json + messages.md
+//   dosyalarını GitHub Contents API ile push eder
+// - cleanup (opsiyonel): push sonrası yalnızca bugünün gününden ESKİ
+//   tamamlanmış günlerin yerel dosyalarını siler (bugünün verisi asla
+//   silinmez — GitHub'daki dosya gün içinde büyümeye devam eder)
+
+import cron from "node-cron";
+import { readdir, readFile, rm } from "node:fs/promises";
+import { join, relative, sep } from "node:path";
+import { DEFAULT_BASE_DIR } from "../storage/writer.js";
+import { buildRepoPath, buildCommitMessage } from "../github/pusher.js";
+
+const SEGMENT_RE = /^[A-Za-z0-9._-]+$/;
+
+/**
+ * baseDir altındaki bekleyen log dosyalarını toplar.
+ *
+ * Beklenen yapı: <baseDir>/<channel>/<yyyy>/<mm>/<dd>/messages.{json,md}
+ * Eksik/yapıya uymayan yollar yok sayılır.
+ *
+ * @param {string} [baseDir]
+ * @returns {Promise<Array<{abs: string, repoPath: string, channel: string, date: string, fileName: string}>>}
+ */
+export async function collectPendingLogs(baseDir = DEFAULT_BASE_DIR) {
+  let dirents;
+  try {
+    dirents = await readdir(baseDir, { recursive: true, withFileTypes: true });
+  } catch (err) {
+    if (err.code === "ENOENT") return []; // henüz hiç log yok
+    throw err;
+  }
+
+  const files = [];
+  for (const dirent of dirents) {
+    if (!dirent.isFile()) continue;
+    if (dirent.name !== "messages.json" && dirent.name !== "messages.md") continue;
+
+    const abs = join(dirent.parentPath, dirent.name);
+    const segments = relative(baseDir, dirent.parentPath).split(sep);
+    // <channel>/<yyyy>/<mm>/<dd> olmalı
+    if (segments.length !== 4) continue;
+    const [channel, year, month, day] = segments;
+    if (![channel, year, month, day].every((s) => SEGMENT_RE.test(s))) continue;
+    if (!/^\d{4}$/.test(year) || !/^\d{2}$/.test(month) || !/^\d{2}$/.test(day)) continue;
+
+    const date = `${year}-${month}-${day}`;
+    files.push({
+      abs,
+      repoPath: buildRepoPath(channel, `${date}T00:00:00Z`, dirent.name),
+      channel,
+      date,
+      fileName: dirent.name,
+    });
+  }
+
+  return files.sort((a, b) => a.repoPath.localeCompare(b.repoPath));
+}
+
+/**
+ * Bekleyen yerel logları GitHub'a push eder.
+ *
+ * Her dosya ayrı bir Contents API çağrısı ile push edilir; bir dosya
+ * başarısız olsa bile diğerleriyle devam edilir.
+ *
+ * @param {object} options
+ * @param {object} options.pusher - createPusher() çıktısı
+ * @param {string} [options.baseDir] - yerel staging kökü
+ * @param {boolean} [options.cleanup] - push sonrası eski gün dosyalarını sil
+ * @param {object} [options.logger]
+ * @returns {Promise<{pushed: number, failed: number, errors: Array<{path: string, error: string}>, files: Array<{repoPath: string, sha: string, commitSha: string}>}>}
+ * @throws {Error} pusher yoksa
+ */
+export async function pushPendingLogs({ pusher, baseDir = DEFAULT_BASE_DIR, cleanup = false, logger = console } = {}) {
+  if (!pusher || typeof pusher.pushFile !== "function") {
+    throw new Error("pusher gerekli (createPusher çıktısı)");
+  }
+
+  const files = await collectPendingLogs(baseDir);
+  const results = { pushed: 0, failed: 0, errors: [], files: [] };
+  if (files.length === 0) return results;
+
+  // Grup durumu: kanal + gün (cleanup için tam grup başarısı gerekli)
+  const groups = new Map();
+  for (const f of files) {
+    const key = `${f.channel}|${f.date}`;
+    if (!groups.has(key)) {
+      groups.set(key, {
+        channel: f.channel,
+        date: f.date,
+        dir: join(baseDir, f.channel, f.date.substring(0, 4), f.date.substring(5, 7), f.date.substring(8, 10)),
+        ok: true,
+        count: 0,
+      });
+    }
+    groups.get(key).count++;
+  }
+
+  const todayStr = new Date().toISOString().substring(0, 10);
+
+  for (const f of files) {
+    const key = `${f.channel}|${f.date}`;
+    try {
+      const content = await readFile(f.abs, "utf-8");
+      const message = buildCommitMessage(f.channel, `${f.date}T00:00:00Z`);
+      const res = await pusher.pushFile(f.repoPath, content, message);
+      results.pushed++;
+      results.files.push({ repoPath: f.repoPath, sha: res.sha, commitSha: res.commitSha });
+      groups.get(key).pushedCount = (groups.get(key).pushedCount ?? 0) + 1;
+      logger.log?.(`📤 Push: ${f.repoPath}`);
+    } catch (err) {
+      results.failed++;
+      results.errors.push({ path: f.repoPath, error: err.message });
+      groups.get(key).ok = false;
+      logger.error?.(`✖ Push hatası (${f.repoPath}): ${err.message}`);
+    }
+  }
+
+  // Cleanup: yalnızca tamamen push edilmiş ve bugünün gününden eski gruplar
+  if (cleanup) {
+    for (const group of groups.values()) {
+      const complete = group.ok && (group.pushedCount ?? 0) === group.count;
+      if (complete && group.date < todayStr) {
+        await rm(group.dir, { recursive: true, force: true });
+        logger.log?.(`🗑  Temizlendi: ${group.channel}/${group.date}`);
+      }
+    }
+  }
+
+  return results;
+}
+
+/**
+ * Zamanlayıcı oluşturur.
+ *
+ * Job hataları loglanır ve yutulur (cron tetiklemeleri devam eder).
+ * Ek olarak process-içi in-flight kilidi: manuel runNow() ile cron
+ * tetiklemesi aynı anda koşamaz.
+ *
+ * @param {object} options
+ * @param {Function} options.job - async () => result
+ * @param {string} [options.expression] - cron ifadesi (varsayılan: her 15 dakikada bir — "0,15,30,45 * * * *")
+ * @param {string} [options.name] - cron task adı
+ * @param {object} [options.logger]
+ * @param {object} [options.cron] - test için mock ({ schedule })
+ * @returns {{ task: object, runNow: () => Promise<any>, stop: () => void, start: () => void, destroy: () => void }}
+ * @throws {Error} job/expression geçersizse
+ */
+export function createScheduler({
+  job,
+  expression = "*/15 * * * *",
+  name = "chatlog-push",
+  logger = console,
+  cron: cronImpl = cron,
+} = {}) {
+  if (typeof job !== "function") {
+    throw new Error("job bir function olmalı");
+  }
+  if (typeof expression !== "string" || expression.trim().length === 0) {
+    throw new Error("expression bir string olmalı");
+  }
+
+  let inFlight = false;
+
+  async function wrapped() {
+    if (inFlight) {
+      logger.log?.("⏳ Önceki push hâlâ çalışıyor, bu tetikleme atlanıyor");
+      return { skipped: true };
+    }
+    inFlight = true;
+    try {
+      return await job();
+    } catch (err) {
+      // Cron tetiklemeleri çökmesin; hata loglanır
+      logger.error?.("❌ Zamanlanmış push hatası:", err.message);
+      return { error: err.message };
+    } finally {
+      inFlight = false;
+    }
+  }
+
+  const task = cronImpl.schedule(expression, wrapped, { name, noOverlap: true });
+
+  return {
+    task,
+    /** Manuel tetikleme (test ve acil push için). */
+    runNow: () => wrapped(),
+    stop: () => task.stop(),
+    start: () => task.start(),
+    destroy: () => task.destroy(),
+  };
+}
