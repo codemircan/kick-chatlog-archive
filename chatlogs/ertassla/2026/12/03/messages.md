@@ -452,3 +452,560 @@
 - `16:29:56` **BotRix**: https://www.youtube.com/@Ertassla
 - `16:29:59` **ertasslaclip19**: @sulebostannn hoşgeldin abla
 - `16:29:59` **bakii0666**: nasılsınız nasıl gidiyor
+- `16:30:00` **osmanACR**: bende iyi ama
+- `16:30:03` **bozkurt25346vol2**: [emote:4148081:Sadge]
+- `16:30:03` **ml_eftal**: Hb
+- `16:30:05` **Teksenoktay**: as hg eftal
+- `16:30:09` **sulebostannn**: hosbuldumm
+- `16:30:16` **hrnongan**: sa
+- `16:30:16` **mertologg**: nazar anam nazar
+- `16:30:17` **ertasslaclip19**: @ml_eftal hoşgeldin apla
+- `16:30:21` **halitglpr**: iyiyim, teşekkür ederim. Sizi sormalı?
+- `16:30:23` **ml_eftal**: Ooo pamuk şekerimm Nassın
+- `16:30:24` **osmanACR**: yav bu gtayı çatır cutur ama ya bi oynatmadı
+- `16:30:25` **ertasslaclip19**: [emote:37232:PeepoClap]
+- `16:30:29` **kileerr3b**: yapay zekaya sor
+- `16:30:32` **veysel846**: @halitglpr Halit hg nasılsın
+- `16:30:33` **Aliverts**: o zaman bozulur kesin banada aynısı oluyo
+- `16:30:33` **bakii0666**: Şükür bende iyim sağolun
+- `16:30:35` **sulebostannn**: iyiyim sen nasılsınnnn
+- `16:30:37` **osmanACR**: nasılsın reis
+- `16:30:38` **AYIN_YANSINALARI**: [emote:3406263:ertasslakapak]
+- `16:30:40` **hemzeyeff**: Sondur yandir
+- `16:30:48` **ml_eftal**: Çok şükür Elhamdülillah
+- `16:30:51` **bozkurt25346vol2**: @veysel846 veyselim senmisin
+- `16:30:53` **osmanACR**: bozulmasın Allah korusun
+- `16:30:55` **bakii0666**: emre abi ablamı sinir etme darılırım
+- `16:31:00` **rasgelebiri61**: sa abla
+- `16:31:00` **VRYSEL31PRO**: [emote:3406276:ertasslasa][emote:3406276:ertasslasa][emote:3406276:ertasslasa][emote:3406276:ertasslasa]
+- `16:31:04` **halitglpr**: Hoşbulduk. İyiyim, teşekkür ederim. Siz nasılsınız?
+- `16:31:06` **Aliverts**: eftalim naptın yaa
+- `16:31:07` **SametTerzi61**: sakin ol çok gerkinsin[emote:37226:KEKW] [emote:37226:KEKW][emote:37226:KEKW]
+- `16:31:09` **mertologg**: easy boyyy
+- `16:31:19` **veysel846**: @bozkurt25346vol2 o agam hg evet ya yan hesaptan izleyemiyom yaşı küçük girdim orda
+- `16:31:26` **osmanACR**: oyunun sesi yok
+- `16:31:26` **Aliverts**: ben gene ana avrat sovmek istemiom
+- `16:31:33` **veysel846**: İyiz bizde nolsun sizi gördük daha iyi oldum
+- `16:31:37` **bozkurt25346vol2**: hoşbulduk bende aynı şekil ya
+- `16:31:38` **bakii0666**: sorun o zaten Osman
+- `16:31:39` **osmanACR**: bende
+- `16:31:41` **Teksenoktay**: noldu acaba sıloş şimdi
+- `16:31:44` **halitglpr**: Aynı, bildiğiniz gibi. Teşekkür ederim. Siz naptınız?
+- `16:31:44` **osmanACR**: biliyom
+- `16:31:48` **ml_eftal**: Siz kimdiniz abe
+- `16:31:51` **24_GUS**: [emote:39251:beeBobble]
+- `16:31:54` **osmanACR**: iyi bende şükür
+- `16:31:57` **Aliverts**: veylesim naptın yaa
+- `16:31:58` **veysel846**: Bekliyozzz
+- `16:32:02` **bakii0666**: dene bakalım
+- `16:32:04` **bozkurt25346vol2**: @Teksenoktay sanada iyi yayınlar oktayım
+- `16:32:05` **osmanACR**: çek bakam
+- `16:32:06` **Besimyasin56**: diğer hesap noldu
+- `16:32:10` **veysel846**: Fkfjfkfkfkf
+- `16:32:14` **SametTerzi61**: cevrenin ta koyım
+- `16:32:14` **Teksenoktay**: as hg bozkurt
+- `16:32:16` **osmanACR**: noldu la
+- `16:32:18` **bakii0666**: anaaa noldu
+- `16:32:18` **halitglpr**: Çok teşekkür ederim, teveccühünüz.
+- `16:32:20` **ertasslaclip19**: [emote:37232:PeepoClap]
+- `16:32:23` **Aliverts**: sen beni tanımazsın ama ben senin her şeyini bilirim
+- `16:32:25` **osmanACR**: oldu gibi
+- `16:32:26` **Teksenoktay**: [emote:3406263:ertasslakapak]
+- `16:32:27` **veysel846**: İyi sen naptın
+- `16:32:27` **bozkurt25346vol2**: 17 yaş ya orda yayın 18+
+- `16:32:28` **halitglpr**: şükür
+- `16:32:32` **osmanACR**: [emote:39402:Flowie]
+- `16:32:35` **Teksenoktay**: [emote:5756632:SUSSY]
+- `16:32:37` **mertologg**: noluyo gıııı
+- `16:32:38` **Aliverts**: iyi valla bende
+- `16:32:38` **osmanACR**: [emote:37226:KEKW]
+- `16:32:40` **bakii0666**: kız biz niye sorunsuz başlayamıyoz BİSMİLLAHİRRAHMANİRRAHİM
+- `16:32:40` **Nisanur5516**: Selamm
+- `16:32:41` **SametTerzi61**: [emote:37226:KEKW][emote:37226:KEKW][emote:37226:KEKW][emote:37226:KEKW][emote:37226:KEKW]
+- `16:32:41` **bozkurt25346vol2**: hoşbulduk nasılsın
+- `16:32:41` **The_Legend_24**: [emote:37226:KEKW]
+- `16:32:44` **ismail1851**: [emote:37226:KEKW]
+- `16:32:44` **AYIN_YANSINALARI**: [emote:39251:beeBobble]
+- `16:32:48` **AYIN_YANSINALARI**: [emote:37217:Bwop]
+- `16:32:49` **Aliverts**: [emote:37226:KEKW][emote:37226:KEKW]
+- `16:32:50` **Teksenoktay**: iyidir sen nasılsın
+- `16:32:51` **ml_eftal**: Ad buyur?? [emote:5756621:kkHuh]
+- `16:32:52` **veysel846**: @Nisanur5516 kuzenim hg nerde kaldın sen
+- `16:32:53` **osmanACR**: sıla gta motor yedi gene
+- `16:32:53` **AYIN_YANSINALARI**: [emote:39251:beeBobble]
+- `16:32:57` **bakii0666**: imdaaaat yardum
+- `16:32:59` **SametTerzi61**: hahahaha
+- `16:32:59` **AYIN_YANSINALARI**: [emote:37217:Bwop]
+- `16:33:00` **oguz38**: [emote:3406266:ertasslasad]
+- `16:33:03` **rastgele_biri_11**: [emote:39265:EDMusiC][emote:39265:EDMusiC][emote:39265:EDMusiC][emote:39265:EDMusiC]
+- `16:33:03` **Teksenoktay**: as hg nisa
+- `16:33:03` **ertasslaclip19**: as hoşgeldin
+- `16:33:06` **osmanACR**: kuşlar benide alın
+- `16:33:07` **EmrullahTigrak**: Topuklu ayakkabımı nerde[emote:5747882:collectiblesHUH]
+- `16:33:08` **bozkurt25346vol2**: kötü ya oyüzden sizi özledim buraya geldim
+- `16:33:13` **AYIN_YANSINALARI**: [emote:37226:KEKW]
+- `16:33:17` **ismail1851**: olur öyle sakin ol
+- `16:33:17` **Aliverts**: lan sılak şaka yapiyom selamdamı vermeyek
+- `16:33:22` **mertologg**: bitsin bu çileeee
+- `16:33:22` **veysel846**: @emredyy abi hayat nasıl gidiyor
+- `16:33:22` **Nisanur5516**: acıkmıßtım yemek yedim yayını unuttum ya
+- `16:33:27` **osmanACR**: sakin ol sıloş
+- `16:33:29` **bakii0666**: bu kızın sinirlerini bozan her şeye lanet olsun auuuuuu
+- `16:33:33` **SametTerzi61**: cevrenin ta koyim
+- `16:33:33` **Teksenoktay**: en iysini yapmışsın sağolsın
+- `16:33:40` **veysel846**: @Nisanur5516 ya mal ya fkfkfodkdkdlöö
+- `16:33:42` **Nisanur5516**: hg nasılsınn
+- `16:33:42` **Teksenoktay**: as hg nisa
+- `16:33:45` **bozkurt25346vol2**: sizde sizde
+- `16:33:46` **Aliverts**: bu sefer biz değil o sövüyo
+- `16:33:50` **Mirac3401**: sa
+- `16:33:52` **osmanACR**: evet
+- `16:33:54` **hemzeyeff**: Sorun ne tam olarak
+- `16:33:56` **BotRix**: https://discord.gg/ertassla
+- `16:33:57` **EmrullahTigrak**: Sorun ne ki
+- `16:33:58` **ml_eftal**: Estağfurullah ver tabi ama taniyormuydumda bende unutdummu diye sordum
+- `16:33:59` **osmanACR**: ya of ya
+- `16:34:00` **bozkurt25346vol2**: Aleykümselam hoşgeldin
+- `16:34:04` **Teksenoktay**: eyvallah teşekkürler
+- `16:34:07` **Anes_ben29**: [emote:39402:Flowie]
+- `16:34:12` **bakii0666**: ses yok gelmiyo suan
+- `16:34:13` **Teksenoktay**: evet sıloş
+- `16:34:13` **Nisanur5516**: KSSODKSKSLDK çokokrem sürdüm ekmeğe yedim
+- `16:34:15` **Anes_ben29**: [emote:39402:Flowie]
+- `16:34:16` **veysel846**: @osmanACR noldu osman
+- `16:34:17` **kileerr3b**: yaaaapaaay zekaya sorrrrrrr
+- `16:34:19` **osmanACR**: bi oyun oynayamadık sıloş bizde ne bahtsızlık varmış
+- `16:34:20` **bozkurt25346vol2**: [emote:39402:Flowie]
+- `16:34:21` **EmrullahTigrak**: Hee öyleli
+- `16:34:22` **Baranw1**: SA
+- `16:34:26` **Aliverts**: ya yok yani herkeze selam veririm yani [emote:39402:Flowie]
+- `16:34:26` **Teksenoktay**: [emote:5756668:EZ]
+- `16:34:26` **BotRix**: https://www.youtube.com/@ertasslaa
+- `16:34:28` **osmanACR**: la görmüyonmu
+- `16:34:34` **Teksenoktay**: [emote:3406266:ertasslasad]
+- `16:34:34` **Nisanur5516**: Hoş buldukk
+- `16:34:37` **ml_eftal**: Eyvallah
+- `16:34:40` **Anes_ben29**: [emote:39402:Flowie]
+- `16:34:42` **veysel846**: @Nisanur5516 afiyet olsun kuzenim
+- `16:34:42` **EinHeyS**: kontrılcü kablolu ise olmaz
+- `16:34:42` **ertasslaclip19**: hb iyyimsiz
+- `16:34:43` **Aliverts**: ok hosgeldunuz
+- `16:34:45` **Baranw1**: abla senin guzelliginden oyunu nasil izlicem ben simdi
+- `16:34:45` **bakii0666**: çözülür ya bakalım ALLAH ın izni ile
+- `16:34:46` **Anes_ben29**: [emote:3406263:ertasslakapak]
+- `16:34:49` **Teksenoktay**: [emote:5756632:SUSSY]
+- `16:34:50` **Besimyasin56**: kick wrapine baktın mı platcornda
+- `16:34:53` **bozkurt25346vol2**: @Nisanur5516 sende hoşgeldin nasılsın
+- `16:34:56` **Anes_ben29**: [emote:39402:Flowie]
+- `16:34:56` **BotRix**: https://www.youtube.com/@Ertassla
+- `16:34:58` **veysel846**: @osmanACR görüyom
+- `16:35:02` **Nisanur5516**: sağolasın kuzen
+- `16:35:02` **Teksenoktay**: [emote:3406266:ertasslasad]
+- `16:35:03` **evreka_3169**: bi başım ağrıyo var ya
+- `16:35:05` **ertasslaclip19**: ne kadar çok kuzenin varmıs [emote:37226:KEKW]
+- `16:35:06` **osmanACR**: halolur inşAllah
+- `16:35:10` **Fatih1126**: oh be
+- `16:35:11` **halitglpr**: oldu
+- `16:35:12` **osmanACR**: niye soran ya
+- `16:35:12` **Teksenoktay**: [emote:4148074:HYPERCLAP]
+- `16:35:15` **bakii0666**: selam naptın
+- `16:35:16` **Nisanur5516**: iyiyim sağolun [emote:39402:Flowie]
+- `16:35:19` **ismail1851**: [emote:4148074:HYPERCLAP]
+- `16:35:20` **notorioussvictoriouss**: [emote:37226:KEKW]
+- `16:35:21` **bakii0666**: oh oldu abla
+- `16:35:22` **Aliverts**: oh be[emote:4148074:HYPERCLAP]
+- `16:35:22` **osmanACR**: emeyzingggggg
+- `16:35:26` **osmanACR**: [emote:4148074:HYPERCLAP][emote:4148074:HYPERCLAP][emote:4148074:HYPERCLAP]
+- `16:35:27` **SametTerzi61**: [emote:4148074:HYPERCLAP][emote:4148074:HYPERCLAP][emote:4148074:HYPERCLAP][emote:4148074:HYPERCLAP]
+- `16:35:28` **Teksenoktay**: şimdi oldu sıloş süper
+- `16:35:29` **Erenp_q**: [emote:4148074:HYPERCLAP]
+- `16:35:31` **mertologg**: [emote:4148074:HYPERCLAP]
+- `16:35:32` **erayf24**: [emote:4148074:HYPERCLAP]
+- `16:35:32` **Aliverts**: emeyzing
+- `16:35:32` **Teksenoktay**: [emote:4148074:HYPERCLAP]
+- `16:35:34` **Nisanur5516**: hoş buldukk [emote:39402:Flowie]
+- `16:35:36` **veysel846**: @ertasslaclip19 sen bana niye Selam vermedin. Lan kızlara veriyon anca fkfkfkfnf
+- `16:35:38` **ertasslaclip19**: daim olsun efendim gününüzün iyi geçmesi dileğiyle 🧡
+- `16:35:39` **bozkurt25346vol2**: evet en çok sılayı izlemişim 2 ci miko 3 boş ver en çokda @aysediyinyeterle cevaplaşmışım sen naptın
+- `16:35:42` **Teksenoktay**: [emote:37226:KEKW]
+- `16:35:44` **Anes_ben29**: [emote:39402:Flowie]
+- `16:35:45` **veysel846**: [emote:4148074:HYPERCLAP][emote:37232:PeepoClap]
+- `16:35:48` **Teksenoktay**: [emote:4148074:HYPERCLAP]
+- `16:35:49` **Nisanur5516**: teşekkürler iyiyim
+- `16:35:52` **bakii0666**: telefon aç
+- `16:35:53` **horus_eye_art**: [emote:37218:Clap][emote:37218:Clap][emote:37218:Clap]
+- `16:35:53` **Aliverts**: hoşgeldin
+- `16:35:54` **Hicabi**: [emote:4148074:HYPERCLAP]
+- `16:35:55` **Teksenoktay**: [emote:5756632:SUSSY]
+- `16:35:56` **EmrullahTigrak**: Hemen lucia ziyaret
+- `16:35:57` **osmanACR**: bismilahirahmanirahim
+- `16:36:02` **Nisanur5516**: iyiyim kardeş sen
+- `16:36:04` **ertasslaclip19**: sen bana selam vermedin [emote:37226:KEKW] JSNDNDNDMDMDMSSKSKZK
+- `16:36:05` **bozkurt25346vol2**: hep iyi ol [emote:39402:Flowie]
+- `16:36:05` **Anes_ben29**: [emote:37226:KEKW]
+- `16:36:07` **Teksenoktay**: hadi bismillah
+- `16:36:09` **osmanACR**: bu adam donmuyormu
+- `16:36:09` **EmrullahTigrak**: Geliyo ses
+- `16:36:10` **Anes_ben29**: [emote:37226:KEKW]
+- `16:36:12` **Teksenoktay**: [emote:37226:KEKW]
+- `16:36:13` **halitglpr**: dışarı çıkınca otomatik giyiniyordu
+- `16:36:14` **Erenp_q**: [emote:37226:KEKW]
+- `16:36:15` **ismail1851**: ohooooo
+- `16:36:15` **bakii0666**: iyim bende sağol
+- `16:36:15` **EmrullahTigrak**: Gote bak
+- `16:36:16` **Anes_ben29**: [emote:37226:KEKW]
+- `16:36:18` **NpSweroxH1**: ps varmiydi ya sende
+- `16:36:18` **Teksenoktay**: [emote:37226:KEKW]
+- `16:36:18` **osmanACR**: aaha sksksksk
+- `16:36:19` **portaL_kaL**: Oooo
+- `16:36:20` **Anes_ben29**: [emote:37226:KEKW]
+- `16:36:22` **veysel846**: @osmanACR adamın çıplak olduğu an neydi ya djfkfofkff
+- `16:36:24` **NpSweroxH1**: ohaaaa
+- `16:36:24` **ertasslaclip19**: hoşbuldum teşekkür ederim
+- `16:36:25` **07Ramiz07**: siloş sende meraklısın bu sahneye 😄😄😄😄😄
+- `16:36:25` **notorioussvictoriouss**: [emote:37226:KEKW]
+- `16:36:25` **Aliverts**: of yavrum be[emote:37226:KEKW][emote:37226:KEKW][emote:37226:KEKW][emote:37226:KEKW]
+- `16:36:28` **Anes_ben29**: [emote:39402:Flowie]
+- `16:36:30` **Teksenoktay**: [emote:3406266:ertasslasad]
+- `16:36:30` **Erenp_q**: [emote:37226:KEKW]
+- `16:36:31` **Anes_ben29**: [emote:37226:KEKW]
+- `16:36:32` **gnctrkcll20**: sen gta 6 ile erkekliğe giriş yapmış oldun fıstık
+- `16:36:33` **osmanACR**: sk
+- `16:36:33` **Nisanur5516**: teşekkürler seninde inşallah [emote:4147914:duckPls]
+- `16:36:34` **ertasslaclip19**: [emote:37226:KEKW]
+- `16:36:34` **bakii0666**: helal berkime beee
+- `16:36:35` **Teksenoktay**: [emote:5756632:SUSSY]
+- `16:36:37` **portaL_kaL**: [emote:5747999:collectiblesGoldenFIRE][emote:6098965:diddlina1hilizard]
+- `16:36:37` **Anes_ben29**: [emote:37226:KEKW]
+- `16:36:40` **Teksenoktay**: [emote:37226:KEKW]
+- `16:36:41` **123Ervanur**: AYYYY KIZZ SACIN NE KADAR GUZEL OLMUSSSS[emote:39402:Flowie][emote:39402:Flowie]
+- `16:36:42` **Anes_ben29**: [emote:39402:Flowie]
+- `16:36:43` **veysel846**: @ertasslaclip19 lan hep ben veriyordum sende ver artık
+- `16:36:44` **bozkurt25346vol2**: @ertasslaclip19 sanada selam reis naptın nasılsın
+- `16:36:45` **E_N_E_S_221**: [emote:37236:ThisIsFine]
+- `16:36:45` **SametTerzi61**: profesör yayıncı [emote:37226:KEKW] [emote:37226:KEKW]
+- `16:36:45` **osmanACR**: hala çıplak
+- `16:36:46` **Teksenoktay**: [emote:3406263:ertasslakapak]
+- `16:36:47` **ertasslaclip19**: rica ederim [emote:37232:PeepoClap]
+- `16:36:47` **Besimyasin56**: 1 ataberk 2 sıla 3 umurafan en çok alperle konuşmuşuz en iyi ikili dedi bize
+- `16:36:48` **portaL_kaL**: [emote:37226:KEKW]
+- `16:36:49` **veysel846**: Iyyyyyyyyy
+- `16:36:54` **Nisanur5516**: yaa sende[emote:39251:beeBobble]
+- `16:36:54` **gnctrkcll20**: şu an giyinik
+- `16:36:55` **EmrullahTigrak**: Tişört vergiyle gitti
+- `16:36:55` **123Ervanur**: SA CHATTTTT
+- `16:36:57` **bakii0666**: evet
+- `16:37:00` **veysel846**: Chateki kızlar gidin hemen
+- `16:37:02` **Teksenoktay**: evet
+- `16:37:02` **The_Legend_24**: [emote:37226:KEKW]
+- `16:37:02` **osmanACR**: evet
+- `16:37:07` **veysel846**: Evet
+- `16:37:08` **Aliverts**: as
+- `16:37:12` **halitglpr**: gardırop'tan giyebilirsiniz bu arada
+- `16:37:13` **Nisanur5516**: [emote:39402:Flowie]
+- `16:37:14` **bakii0666**: gece akıyrüz
+- `16:37:15` **NpSweroxH1**: kaslı jason olamican
+- `16:37:16` **Bossomerbaba**: yavv
+- `16:37:16` **ertasslaclip19**: tmm öyle yaparız beyefendi [emote:37232:PeepoClap]
+- `16:37:18` **Teksenoktay**: [emote:5756668:EZ]
+- `16:37:18` **bozkurt25346vol2**: bana gelince zorda inşallah
+- `16:37:22` **Teksenoktay**: [emote:37226:KEKW]
+- `16:37:22` **EmrullahTigrak**: Nasıl
+- `16:37:22` **Fatih1126**: sıla evi tamir etmişmiydin
+- `16:37:30` **ml_eftal**: Sırt 3 oda 1 salon Maşallah
+- `16:37:31` **Teksenoktay**: [emote:3406263:ertasslakapak]
+- `16:37:31` **ertasslaclip19**: aleyküm selam hoşgeldiniz
+- `16:37:33` **veysel846**: @ertasslaclip19 tmmdır senle biz takipleşselimi çs
+- `16:37:37` **bozkurt25346vol2**: @EmrullahTigrak selam nasılsın 1 haftada unutmadın beni dimi
+- `16:37:38` **portaL_kaL**: [emote:6098965:diddlina1hilizard]​
+- `16:37:41` **bakii0666**: birini ara bence
+- `16:37:42` **Aliverts**: lan ben sanamı yazdım onu
+- `16:37:42` **hemzeyeff**: Lusi ara
+- `16:37:44` **Teksenoktay**: [emote:5756668:EZ]
+- `16:37:48` **123Ervanur**: sacinn ne guzell olmusss kizz @ertassla
+- `16:37:49` **EmrullahTigrak**: Sen kimsin yav sksjsk
+- `16:37:49` **Teksenoktay**: [emote:37226:KEKW]
+- `16:37:52` **bozkurt25346vol2**: hoşbulduk masılsın
+- `16:37:53` **AlperTunga4409**: Sa ahali nasılsınız
+- `16:37:54` **mmustafaoz**: selamün aleyküm
+- `16:37:54` **NpSweroxH1**: jakuzidemi yuzecen ya
+- `16:37:57` **ertasslaclip19**: İnstagramı biliyosun ertasslaclip19
+- `16:37:57` **Teksenoktay**: misafir
+- `16:37:57` **bakii0666**: kovuyo kadın seni döver
+- `16:37:58` **halitglpr**: as
+- `16:37:58` **Nisanur5516**: bizimkiside iyi değil sen kendini üzme
+- `16:37:58` **EmrullahTigrak**: Galiba öyleli olmuş
+- `16:37:59` **osmanACR**: bu pic chrome niye reklam soktu
+- `16:38:01` **Teksenoktay**: [emote:37226:KEKW]
+- `16:38:01` **veysel846**: @AlperTunga4409 abi hg
+- `16:38:02` **portaL_kaL**: Kızların yanında
+- `16:38:02` **osmanACR**: [emote:37226:KEKW]
+- `16:38:03` **oguz38**: [emote:37226:KEKW]
+- `16:38:04` **halitglpr**: as
+- `16:38:04` **AlperTunga4409**: @ertassla reis nasılsın
+- `16:38:06` **Teksenoktay**: [emote:37226:KEKW]
+- `16:38:08` **portaL_kaL**: [emote:37226:KEKW]
+- `16:38:12` **mmustafaoz**: [emote:37226:KEKW]
+- `16:38:13` **Aliverts**: evet neden evet neden
+- `16:38:14` **AlperTunga4409**: [emote:37226:KEKW]
+- `16:38:15` **The_Legend_24**: [emote:37226:KEKW]
+- `16:38:15` **bakii0666**: hacım sen neye geldin buraaya
+- `16:38:17` **portaL_kaL**: [emote:3806355:Killaydaozurlu]
+- `16:38:20` **ertasslaclip19**: teşekkür ederim sizler nasılsınız efendim gününüz nasıl geçiyor
+- `16:38:20` **veysel846**: [emote:37226:KEKW]
+- `16:38:22` **Teksenoktay**: as hg mustafa
+- `16:38:22` **osmanACR**: chrome ebene atlarım bida reklam sokarsan
+- `16:38:26` **osmanACR**: [emote:37226:KEKW]
+- `16:38:30` **AlperTunga4409**: [emote:37226:KEKW]
+- `16:38:31` **Teksenoktay**: [emote:37226:KEKW]
+- `16:38:32` **ertasslaclip19**: [emote:37226:KEKW]
+- `16:38:35` **portaL_kaL**: [emote:37226:KEKW]
+- `16:38:36` **EmrullahTigrak**: Reklammı nasıl
+- `16:38:38` **Besimyasin56**: wrapine baktın mı en iyi ikili olduk
+- `16:38:39` **Aliverts**: ya ben Lucia ablayï ozledim
+- `16:38:42` **Teksenoktay**: [emote:5756632:SUSSY]
+- `16:38:44` **veysel846**: @osmanACR he yav aw böyle işin
+- `16:38:46` **onurxi**: sen yaptın o sesi sla
+- `16:38:47` **osmanACR**: chromeden geldim
+- `16:38:50` **Teksenoktay**: [emote:3406266:ertasslasad]
+- `16:38:53` **NpSweroxH1**: mandynin musluğunu tamir etsene
+- `16:38:56` **bozkurt25346vol2**: mümkün olduğunca denerim [emote:39402:Flowie]
+- `16:38:56` **BotRix**: https://discord.gg/ertassla
+- `16:38:57` **hamza1907**: İyi ki varsın <3
+- `16:38:58` **Teksenoktay**: [emote:5756668:EZ]
+- `16:38:59` **bakii0666**: sıkıntı yoksa okey ablam devam
+- `16:39:00` **AlperTunga4409**: [emote:5756632:SUSSY]
+- `16:39:00` **osmanACR**: sıloş verirsin ayarıııı
+- `16:39:01` **portaL_kaL**: !ev
+- `16:39:06` **EmrullahTigrak**: Bende chorme danımda reklam yok
+- `16:39:08` **Teksenoktay**: [emote:3406263:ertasslakapak]
+- `16:39:08` **osmanACR**: dağa kacmış
+- `16:39:10` **mmustafaoz**: [emote:37226:KEKW]
+- `16:39:11` **bozkurt25346vol2**: ı ** dooommmm
+- `16:39:12` **erayf24**: [emote:37226:KEKW]
+- `16:39:14` **Teksenoktay**: [emote:5756632:SUSSY]
+- `16:39:15` **Nisanur5516**: [emote:4148144:catblobDance][emote:4148144:catblobDance]
+- `16:39:16` **portaL_kaL**: Kadının evi bizim evimiz
+- `16:39:16` **Aliverts**: ya bu adam niye çıplak
+- `16:39:20` **AlperTunga4409**: [emote:5747889:collectiblesKEKWait][emote:5756678:WeirdChamp]
+- `16:39:22` **osmanACR**: 18 sınırı var
+- `16:39:23` **Fatih1126**: haritadan bak
+- `16:39:26` **veysel846**: @ertasslaclip19 beyefendi beni niye geçtiniz ben veyselte1234
+- `16:39:26` **BotRix**: https://www.youtube.com/@ertasslaa
+- `16:39:30` **EmrullahTigrak**: [emote:5747901:collectiblesPOGGERS]
+- `16:39:32` **ismail1851**: olur öyle olsun
+- `16:39:33` **Teksenoktay**: yok sıloş estafrullah
+- `16:39:37` **bakii0666**: abla kick verilerine göre 1 yolda en çok kullandım kelime ablay mış 😅
+- `16:39:38` **kicktwitchkesitleri**: sıla gta 6 da hiç spoiler yedinmi
+- `16:39:41` **mertologg**: ay imdatttt
+- `16:39:42` **EmrullahTigrak**: Hee anladım
+- `16:39:42` **portaL_kaL**: ertassla kızın yanına gidek​
+- `16:39:45` **Teksenoktay**: [emote:3406266:ertasslasad]
+- `16:39:45` **osmanACR**: olsun canın sağolsun
+- `16:39:47` **AlperTunga4409**: [emote:5756632:SUSSY]
+- `16:39:49` **Aliverts**: gece koşusu
+- `16:39:52` **SametTerzi61**: menüye bassana sıla [emote:37226:KEKW][emote:37226:KEKW][emote:37226:KEKW]
+- `16:39:55` **AlperTunga4409**: [emote:37226:KEKW][emote:37226:KEKW]
+- `16:39:56` **bakii0666**: auuuuuu yardım
+- `16:39:56` **BotRix**: https://www.youtube.com/@Ertassla
+- `16:39:56` **bozkurt25346vol2**: [emote:37226:KEKW]
+- `16:39:57` **osmanACR**: iyi
+- `16:40:00` **Teksenoktay**: canın sağolsun sıloş
+- `16:40:00` **erayf24**: [emote:37226:KEKW]
+- `16:40:00` **osmanACR**: [emote:37226:KEKW][emote:37226:KEKW][emote:37226:KEKW][emote:37226:KEKW]
+- `16:40:01` **portaL_kaL**: [emote:37226:KEKW][emote:3806355:Killaydaozurlu][emote:37226:KEKW]
+- `16:40:02` **ahmedenews**: cıbıldak cıbıldak geziyo sokakta ya [emote:37226:KEKW]
+- `16:40:02` **EmrullahTigrak**: Evini unutan ilk insan
+- `16:40:03` **Teksenoktay**: [emote:37226:KEKW]
+- `16:40:08` **SametTerzi61**: hahahahahahah
+- `16:40:08` **veysel846**: @osmanACR sana bişey diyimi bişey olmaz diyip ben yaşı küçük girdim 2009 keşke yapmasaydım
+- `16:40:08` **Besimyasin56**: lan baksana
+- `16:40:11` **Fatih1126**: evi tamir et
+- `16:40:14` **AlperTunga4409**: noldu lan
+- `16:40:14` **Teksenoktay**: [emote:5756632:SUSSY]
+- `16:40:17` **osmanACR**: bende aynı
+- `16:40:19` **halitglpr**: dualsense sol tarafından alt tarafa basıp evi seçebilirsiniz
+- `16:40:21` **EmrullahTigrak**: Yeni ev yap kendine boşver
+- `16:40:22` **Teksenoktay**: [emote:5756668:EZ]
+- `16:40:22` **bozkurt25346vol2**: @bakii0666 senide unutmadım 1 haftada sen nasılsın
+- `16:40:24` **Aliverts**: adamımı giydirseydik
+- `16:40:26` **lkjh895999698**: şükür
+- `16:40:27` **Teksenoktay**: [emote:3406263:ertasslakapak]
+- `16:40:28` **bakii0666**: valla normalde bakardım ilerleyen bölümlerw ama bakmadım bana da sürpriz olcak
+- `16:40:32` **Besimyasin56**: wrapine baktın mı
+- `16:40:33` **SametTerzi61**: tam bi mpcsin sılacım [emote:37226:KEKW][emote:37226:KEKW][emote:37226:KEKW][emote:37226:KEKW]
+- `16:40:33` **Teksenoktay**: [emote:37226:KEKW]
+- `16:40:35` **lkjh895999698**: vay canina
+- `16:40:36` **bakii0666**: iym sağol sen
+- `16:40:38` **mmustafaoz**: [emote:37226:KEKW]
+- `16:40:40` **portaL_kaL**: [emote:37226:KEKW][emote:3806355:Killaydaozurlu]
+- `16:40:42` **bozkurt25346vol2**: [emote:5756614:CaptFail]
+- `16:40:42` **Teksenoktay**: [emote:37226:KEKW]
+- `16:40:43` **lkjh895999698**: [emote:37226:KEKW][emote:37226:KEKW]
+- `16:40:45` **AlperTunga4409**: daha gelmedi bakayım bi
+- `16:40:48` **Teksenoktay**: [emote:5756632:SUSSY]
+- `16:40:48` **bozkurt25346vol2**: dünden daha kötüyüm
+- `16:40:50` **osmanACR**: sıloş kick verilerine göre 418 saat izlemişim seni bu yıl
+- `16:40:52` **Teksenoktay**: [emote:37226:KEKW]
+- `16:40:54` **erayf24**: [emote:37226:KEKW]
+- `16:40:57` **lkjh895999698**: [emote:4147902:KEKBye]
+- `16:40:57` **Aliverts**: [emote:37226:KEKW]
+- `16:40:58` **SametTerzi61**: [emote:37226:KEKW][emote:37226:KEKW][emote:37226:KEKW][emote:37226:KEKW][emote:37226:KEKW][emote:37226:KEKW][emote:37226:KEKW][emote:37226:KEKW]
+- `16:40:59` **osmanACR**: [emote:37226:KEKW]
+- `16:41:00` **portaL_kaL**: !pc
+- `16:41:00` **veysel846**: @osmanACR allah'ım nolur kicke bi düzeltme gelsi yılı direk 2000ne alcam
+- `16:41:01` **bakii0666**: valla yapcak bişi yok 😔
+- `16:41:01` **Teksenoktay**: [emote:37226:KEKW]
+- `16:41:01` **Besimyasin56**: platcorna bak
+- `16:41:07` **erayf24**: [emote:37226:KEKW]
+- `16:41:08` **portaL_kaL**: [emote:3806355:Killaydaozurlu][emote:37226:KEKW]
+- `16:41:10` **osmanACR**: evet
+- `16:41:11` **Teksenoktay**: [emote:37226:KEKW]
+- `16:41:14` **EmrullahTigrak**: Başardık
+- `16:41:14` **lkjh895999698**: [emote:3406276:ertasslasa]
+- `16:41:15` **bakii0666**: helal emeyzing
+- `16:41:16` **The_Legend_24**: [emote:37226:KEKW]
+- `16:41:16` **osmanACR**: [emote:37226:KEKW]
+- `16:41:16` **veysel846**: [emote:37226:KEKW][emote:37226:KEKW]
+- `16:41:18` **bozkurt25346vol2**: oha
+- `16:41:19` **osmanACR**: zınkkk
+- `16:41:21` **Teksenoktay**: emeyzing
+- `16:41:26` **lkjh895999698**: sükür ablaa
+- `16:41:28` **osmanACR**: ne sasırdın gı
+- `16:41:28` **portaL_kaL**: 5080 ni mi var
+- `16:41:33` **Teksenoktay**: [emote:5748002:collectiblesGoldenL]
+- `16:41:33` **bakii0666**: benim mikom nerde ya
+- `16:41:34` **veysel846**: [emote:37226:KEKW][emote:37226:KEKW]
+- `16:41:36` **Aliverts**: o izlenmeye nerden bakiok
+- `16:41:36` **halitglpr**: çatı da yapılabiliyor
+- `16:41:39` **Besimyasin56**: evet
+- `16:41:39` **Teksenoktay**: [emote:5756632:SUSSY]
+- `16:41:43` **lkjh895999698**: yok
+- `16:41:45` **Fatih1126**: çatıda da var
+- `16:41:46` **bozkurt25346vol2**: kaç ay yapıyo
+- `16:41:50` **lkjh895999698**: boyamicanozz
+- `16:41:51` **osmanACR**: uzun hikaye
+- `16:41:51` **veysel846**: @emredyy zorbadyy oldun abi bundan sonra hayırlı olsun
+- `16:41:53` **portaL_kaL**: Tsk teşekkürler
+- `16:41:53` **Teksenoktay**: as hg yasin
+- `16:41:55` **bakii0666**: hadi çatıyıda tadilat yapak varmış
+- `16:41:55` **ertasslaclip19**: istek attın efendim kabul edeyim
+- `16:42:00` **Teksenoktay**: [emote:3406263:ertasslakapak]
+- `16:42:00` **osmanACR**: yıl
+- `16:42:05` **Aliverts**: kısaca anlatsana
+- `16:42:06` **EmreDyy**: sınanmışlığın verdiği komiklik ve zorbalık abim WLKDJQKJD
+- `16:42:10` **osmanACR**: yapak
+- `16:42:12` **halitglpr**: hayır
+- `16:42:15` **Teksenoktay**: [emote:5756632:SUSSY]
+- `16:42:18` **bozkurt25346vol2**: sıla okadar yayın açmışmı
+- `16:42:19` **lkjh895999698**: evt
+- `16:42:19` **veysel846**: @ertasslaclip19 tabi efendim sizde gt yaparsınız demi
+- `16:42:19` **bakii0666**: anaaa
+- `16:42:24` **EmrullahTigrak**: Lucia lı görev yapılır
+- `16:42:26` **Teksenoktay**: [emote:5756632:SUSSY]
+- `16:42:30` **kicktwitchkesitleri**: yat sabah olsun
+- `16:42:31` **Besimyasin56**: hb sabahtan beri burdayım
+- `16:42:32` **osmanACR**: yo benim toplam
+- `16:42:32` **veysel846**: @emredyy KDJDKDKDKDFOROPGPFOFTKRKFK
+- `16:42:33` **erayf24**: [emote:37226:KEKW]
+- `16:42:37` **portaL_kaL**: Hayır luci giyinöesin
+- `16:42:37` **bakii0666**: lusia sana geliyoruz hzjzj
+- `16:42:41` **mmustafaoz**: [emote:37226:KEKW]
+- `16:42:41` **Nisanur5516**: biz GTA yı ne zaman bitiririz acaba merak ettim[emote:5747994:collectiblesslayyy]
+- `16:42:42` **osmanACR**: sıla ver ayaeı
+- `16:42:42` **portaL_kaL**: Helal
+- `16:42:42` **ismail1851**: sen yaparsın
+- `16:42:44` **The_Legend_24**: [emote:37226:KEKW]
+- `16:42:45` **EmrullahTigrak**: Kendi suruyor gözlere sok
+- `16:42:49` **bozkurt25346vol2**: iyiymiş
+- `16:42:49` **Teksenoktay**: [emote:5748002:collectiblesGoldenL]
+- `16:42:50` **osmanACR**: ayarı verirsin sen
+- `16:42:50` **lkjh895999698**: vaycanina
+- `16:42:54` **veysel846**: @Nisanur5516 fazla merak iyi değildir
+- `16:42:55` **SametTerzi61**: [emote:37226:KEKW][emote:37226:KEKW]
+- `16:42:57` **Teksenoktay**: [emote:5756632:SUSSY]
+- `16:43:01` **osmanACR**: evet iyi
+- `16:43:03` **EmrullahTigrak**: Yol gotti
+- `16:43:05` **bakii0666**: ah be
+- `16:43:06` **mertologg**: lucia geliyoruz bebeğim
+- `16:43:06` **portaL_kaL**: [emote:4148074:HYPERCLAP]
+- `16:43:09` **Teksenoktay**: iyisin sıloş
+- `16:43:11` **lkjh895999698**: yayın bende mi duruyor yok sa herkestemi
+- `16:43:12` **osmanACR**: yak bakam lastik
+- `16:43:16` **tudomaximus**: Koskoca Ocean Drive'da yapayalnız kaldık; eski dostların kimi toprak oldu kimi sırtımızdan vurdu. Artık bizim devrimiz kapandı ve bu şehrin neon ışıkları altında bir başımıza kaldık, bundan sonra bu sancağı siz taşıyacaksınız. Jason ve lucıa; Ben Tommy dedeniz saygılarımla
+- `16:43:16` **ertasslaclip19**: isteği ben attım efendim kabul edilmesini bekliyorum
+- `16:43:18` **Teksenoktay**: [emote:37226:KEKW]
+- `16:43:19` **ertasslaclip19**: [emote:37226:KEKW]
+- `16:43:22` **portaL_kaL**: [emote:37226:KEKW][emote:3806355:Killaydaozurlu]
+- `16:43:22` **Teksenoktay**: [emote:37226:KEKW]
+- `16:43:23` **Besimyasin56**: [emote:37226:KEKW]
+- `16:43:24` **bakii0666**: harikağ
+- `16:43:24` **ismail1851**: güzel güzel
+- `16:43:25` **osmanACR**: [emote:37226:KEKW]
+- `16:43:25` **Teksenoktay**: [emote:37226:KEKW]
+- `16:43:26` **The_Legend_24**: [emote:37226:KEKW]
+- `16:43:27` **gnctrkcll20**: [emote:5747996:collectiblesGoldenKEKW]
+- `16:43:28` **veysel846**: @ertasslaclip19 sen atamazmısın ya Chromdan çıkınca hesap gidiyor tekrar girmem lazım sonra
+- `16:43:29` **Nisanur5516**: merak ettim ama çok uzun surcekte
+- `16:43:32` **bozkurt25346vol2**: trafik canavarı
+- `16:43:32` **erayf24**: [emote:37226:KEKW]
+- `16:43:34` **bakii0666**: laaaan
+- `16:43:36` **EmrullahTigrak**: Park etti iyi
+- `16:43:38` **Teksenoktay**: [emote:5756632:SUSSY]
+- `16:43:39` **portaL_kaL**: [emote:3806355:Killaydaozurlu][emote:37226:KEKW]
+- `16:43:39` **lkjh895999698**: [emote:37226:KEKW]
+- `16:43:40` **osmanACR**: sılaya 400k cezayı yedin bile
+- `16:43:41` **E_N_E_S_221**: bişey olmaz bişey olmaz
+- `16:43:41` **Teksenoktay**: [emote:37226:KEKW]
+- `16:43:42` **lkjh895999698**: [emote:37226:KEKW]
+- `16:43:43` **Thomasprening**: Askıda kaldı ya
+- `16:43:43` **veysel846**: @Nisanur5516 sarıyor ama ya kanka
+- `16:43:44` **bakii0666**: kaldık
+- `16:43:46` **bozkurt25346vol2**: [emote:37226:KEKW]
+- `16:43:46` **portaL_kaL**: [emote:3806355:Killaydaozurlu][emote:37226:KEKW]
+- `16:43:47` **tudomaximus**: Koskoca Ocean Drive'da yapayalnız kaldık; eski dostların kimi toprak oldu kimi sırtımızdan vurdu. Artık bizim devrimiz kapandı ve bu şehrin neon ışıkları altında bir başımıza kaldık, bundan sonra bu sancağı siz taşıyacaksınız. Jason ve lucıa; Ben Tommy dedeniz saygılarımla
+- `16:43:48` **SametTerzi61**: [emote:37226:KEKW][emote:37226:KEKW]
+- `16:43:49` **veysel846**: [emote:37226:KEKW][emote:37226:KEKW]
+- `16:43:50` **bozkurt25346vol2**: [emote:37226:KEKW]
+- `16:43:52` **EmrullahTigrak**: Cezayı boşver sanayide gircek
+- `16:43:53` **Teksenoktay**: hadi be kaldı araba
+- `16:43:54` **bakii0666**: onu nası becerdin gı
+- `16:43:55` **osmanACR**: kesiciyede sokuyo
+- `16:43:55` **ertasslaclip19**: İnstagram A girince kabul edersiniz
+- `16:43:56` **BotRix**: https://discord.gg/ertassla
+- `16:44:00` **BerkEren3737**: spam yapma knk
+- `16:44:00` **osmanACR**: [emote:37226:KEKW]
+- `16:44:00` **mertologg**: çöp kutusu bi git ya
+- `16:44:02` **Nisanur5516**: evet o doğru [emote:39251:beeBobble]
+- `16:44:06` **halitglpr**: geri de gidin
+- `16:44:06` **E_N_E_S_221**: yani bunu nasıl abla ya
+- `16:44:09` **osmanACR**: [emote:37226:KEKW]
+- `16:44:09` **umutpw**: çalsana bi araba
+- `16:44:09` **Thomasprening**: Keşke önden çekişli olsaymış
+- `16:44:10` **portaL_kaL**: [emote:3806355:Killaydaozurlu][emote:37226:KEKW]
+- `16:44:10` **bakii0666**: aman yarabi
+- `16:44:13` **tudomaximus**: [emote:5857402:rhupsibocek]
+- `16:44:13` **onurxi**: sla gaza yaptı sen GTA oyunu oynamadın heralde
+- `16:44:16` **halitglpr**: hangisi
+- `16:44:22` **Teksenoktay**: hadi sıloş başarırsın sana güveniyorum
+- `16:44:25` **bakii0666**: ha gayret
+- `16:44:26` **BotRix**: https://www.youtube.com/@ertasslaa
+- `16:44:28` **osmanACR**: iyi ver gazı iyi veerr
+- `16:44:35` **osmanACR**: [emote:37226:KEKW]
+- `16:44:36` **Teksenoktay**: [emote:37226:KEKW]
+- `16:44:36` **Tarik_14537**: aha az kaldı çıkıyoruz
+- `16:44:38` **mmustafaoz**: [emote:37226:KEKW]
+- `16:44:40` **EmrullahTigrak**: Mecburluk aga
+- `16:44:40` **portaL_kaL**: [emote:3806355:Killaydaozurlu][emote:37226:KEKW]
+- `16:44:41` **bakii0666**: heyt beee
+- `16:44:41` **erayf24**: [emote:37226:KEKW]
+- `16:44:42` **ertasslaclip19**: [emote:37226:KEKW]
+- `16:44:43` **kicktwitchkesitleri**: sağ sol yap düzelir
+- `16:44:46` **ahmedenews**: bu çok kutusu beni öldürmeye çalıştı
+- `16:44:47` **osmanACR**: [emote:37226:KEKW]
+- `16:44:48` **Teksenoktay**: [emote:5756632:SUSSY]
+- `16:44:52` **portaL_kaL**: [emote:3806355:Killaydaozurlu][emote:37226:KEKW]
+- `16:44:53` **ertasslaclip19**: @kicktwitchkesitleri slm hoşgeldin
+- `16:44:56` **BotRix**: https://www.youtube.com/@Ertassla
+- `16:44:57` **AlperTunga4409**: @besimyasin56 baktım
+- `16:44:58` **Teksenoktay**: [emote:5756668:EZ]
