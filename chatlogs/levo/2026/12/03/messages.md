@@ -343,3 +343,420 @@
 - `16:29:57` **Makness**: çabuk söyle
 - `16:29:58` **madatorry**: antalyada güneş paneli şart
 - `16:29:59` **b0rd0mavi**: asgari ücret :F
+- `16:30:00` **KickUstasi**: [emote:6316000:collectiblesCatDracular]
+- `16:30:01` **imAys**: TEKTE SÖYLE
+- `16:30:01` **bilalkaya**: aweqwe
+- `16:30:01` **caraxesthebloodwyrm**: antalyada elektirik faturası yazın herkesin min 10 civari gelir
+- `16:30:01` **KutupPrensi**: [emote:37226:KEKW]
+- `16:30:02` **TurkOgluTurk34**: [emote:37226:KEKW]
+- `16:30:02` **theVuqe**: 1.5 ASKERİ ÜCRET
+- `16:30:02` **Berkoof**: [emote:5395269:Zetsuazuhahaha]
+- `16:30:02` **feverlos**: [emote:37226:KEKW]
+- `16:30:02` **TuristJimmy**: [emote:5747887:collectiblesICANT]
+- `16:30:03` **curcur**: [emote:5748003:collectiblesGoldenLULW]
+- `16:30:04` **PaladinLucie**: faturatı duyunca adam hayal edemedi
+- `16:30:04` **xSqueeZZy**: [emote:5747996:collectiblesGoldenKEKW]
+- `16:30:05` **5Pcs**: faturaya harcıyor geleni :D
+- `16:30:05` **Muucahit**: döner ekmeğe talibiz
+- `16:30:05` **Renassince**: nasıl ödüyon diyo
+- `16:30:05` **brawoo23**: size ne la
+- `16:30:06` **LuckySevenGUY**: [emote:2373608:Levos]
+- `16:30:06` **Matereyn**: aylık ne kazanıyonki diyo herife bak, levo lan bu :QNWE:wq
+- `16:30:06` **trkyvz2**: afsdgasdfadfhsdfgh
+- `16:30:06` **Locks_w**: asgeri üçretinin bi tık üstü @levo
+- `16:30:07` **Berkoof**: [emote:5395269:Zetsuazuhahaha]
+- `16:30:08` **misterberk**: [emote:5747996:collectiblesGoldenKEKW]
+- `16:30:10` **koloferrorita**: Ya olm harbiden 35k zor verecek bir adam gibi mi geliyordu amk ya [emote:37226:KEKW]
+- `16:30:10` **dunedie**: 1-1,5 arası
+- `16:30:12` **Turkengefahr**: [emote:37226:KEKW]
+- `16:30:12` **21kej**: 50 K dolar dedi forum tr konu
+- `16:30:13` **ridianoid**: [emote:5747996:collectiblesGoldenKEKW]
+- `16:30:13` **icecold0**: yayıncılar da çok yakıyormuş :)
+- `16:30:15` **tnc37**: attıgın bagısa baglı
+- `16:30:15` **j0hnwayne**: levonun parayla işi mi kaldı sizce
+- `16:30:15` **Ggokberkk**: eşi de öğretmen olup 70k alsa
+- `16:30:15` **dieskey**: mk 50yı ben alıyom sen 550 dir
+- `16:30:17` **TurkOgluTurk34**: [emote:5748018:collectiblesWideGooseJAM]
+- `16:30:18` **boncuky**: kazanıyor da ödüyo amk
+- `16:30:19` **TTManR9**: Levo aylık 500k altı kazanıyorsan adını değiştir yaşlanmışsındır
+- `16:30:19` **xGLEEX**: Farmdan aylık gelirin ne levo :D
+- `16:30:21` **oktay11**: bahar balım ödüyor de
+- `16:30:22` **EmreFluffy**: [emote:37226:KEKW]
+- `16:30:22` **geberrr**: Farm iyi atıyor demek ki
+- `16:30:22` **Muucahit**: [emote:5748042:collectiblesAAAA]
+- `16:30:25` **misterberk**: Bu adam para içinde yüzüyor beylerr
+- `16:30:25` **UltrasKSK**: sodexo var mı [emote:2373627:Levocan]
+- `16:30:25` **fritzchenn**: qwkdkqwkdqwkdqwekd
+- `16:30:25` **manager95**: günlük 50 dir o :DSASAD
+- `16:30:28` **trkyvz2**: açıkla abi artık zamanı geldi
+- `16:30:28` **badhuu**: adam günde 20 saat yayın yapıyo bırak kazansın mk sdföhm
+- `16:30:28` **xSqueeZZy**: farma düştük maaş soruyorlar aw xd
+- `16:30:29` **kodzhaonline**: bazen ego lazım reiss
+- `16:30:31` **WinterisCominggg0**: Levo asgeri ücretle nasıl geçiniyorsun açıkla
+- `16:30:32` **MSinaan**: erkeen maaşı sorulmaz :D
+- `16:30:32` **caraxesthebloodwyrm**: Antalyada neredeyse herkes lüks tüketimi ne giriyor o yüzden normal arkadaşlar
+- `16:30:32` **b0rd0mavi**: farm atıyor adam sabah akşam :D neden ödemesin :D
+- `16:30:33` **KickUstasi**: [emote:6316000:collectiblesCatDracular]
+- `16:30:35` **Father688q**: [emote:37227:LULW]
+- `16:30:38` **j0hnwayne**: adam parayla işi bitti 2 ömürlük parası var amk
+- `16:30:39` **curcur**: [emote:5748003:collectiblesGoldenLULW]
+- `16:30:40` **imAys**: 50 bin de hatun alsa iyi para
+- `16:30:41` **dalibeyyy**: aylık kılçıksız 400k :)
+- `16:30:42` **mustafa06788**: [emote:5747996:collectiblesGoldenKEKW]
+- `16:30:42` **dogancandogan**: Farm geliri de eklendi
+- `16:30:43` **boncuky**: Adam 100k upgrade yapıyo faturayı nasıl ödüyon diye sordular amk
+- `16:30:44` **ifeedg00d**: nerden baksan aylık 10 milyonu vardır levonun
+- `16:30:44` **thEVILLIDESTANI**: farmcı adam öder abi
+- `16:30:46` **D3lik31**: Arada bir 200k da item yolunca temiz oluyor :D
+- `16:30:46` **jesicoo**: !rise
+- `16:30:47` **decosco41**: [emote:5748107:collectiblesHACKERMANS]
+- `16:30:48` **yigitkutan**: ne yapacaksınız adamın maaşını ya ben makarna yediği zamanları biliyorum adamın her gün hak etti bu zamanlara kolay gelmedi
+- `16:30:49` **Gorgoll**: 500 bin rahat vardır
+- `16:30:50` **Ziyaann**: taşo
+- `16:30:57` **kodzhaonline**: kucuk dusunuyon knk
+- `16:30:59` **dunedie**: 400k ya çekjilir mi
+- `16:31:00` **xCanko**: levo 3 d yazıcıların en iyi marka sağlamlık ve teknolojik yazılımı vs açısından iyisi hangisi
+- `16:31:01` **LuckySevenGUY**: mage çeksin
+- `16:31:02` **ReptileRapRaider**: aylık 400k dan aşağı bu iş yapılmaz zaten sabah aksam otur pc basına
+- `16:31:02` **Serkan40**: slota çöktüler
+- `16:31:03` **TTManR9**: Allah daha çok versin lavo
+- `16:31:04` **Ziyaann**: işte zevki burada...
+- `16:31:05` **ifeedg00d**: [emote:1730754:emojiAwake]
+- `16:31:09` **theduraann**: [emote:6406272:collectiblesGoldenPitbull]
+- `16:31:10` **KickUstasi**: aylık 100k dolar kazanıyordur rahat
+- `16:31:17` **mybal22**: 7 saattir yayindasin yeni goruyorum ya sikcam bildirimine
+- `16:31:18` **Gorgoll**: doğru diyorsun
+- `16:31:19` **jesicoo**: sa rise ile ilgili haber veya bilgi var mı ???
+- `16:31:22` **Muucahit**: [emote:37226:KEKW]
+- `16:31:22` **axlane**: oha mq
+- `16:31:22` **AIekseyBatrakov**: [emote:5748011:collectiblesListening]
+- `16:31:23` **TTManR9**: Dolardan haberin yok heralde
+- `16:31:25` **21kej**: Yaşlı adam
+- `16:31:26` **21kej**: wefoıjwerfoıerg
+- `16:31:32` **ifeedg00d**: kıçı kırık bi yayıncı var o 6 haneli alıyorum diyordu levo 7 hanelidir
+- `16:31:33` **TTManR9**: 15 ocak
+- `16:31:34` **AIekseyBatrakov**: [emote:5747859:collectiblesCooked]
+- `16:31:35` **Gryphon0**: gerizekalı rez skilni arıyor mk kolsuzu
+- `16:31:37` **AhulanTaham**: kalp krizi sebebini çalıştığın işten kaynalı olduğunu ortaya koyabilirsen tazminatlı istifa edebilirsin ama ben pek ihtimal vermiyorum, uzak yere görevlendirme konusunda durumunu raporların tedavi evrakın vs varsa onları da ekleyerek kuruma yazılı olarak bildir uzağa görevlendirmeyin diye
+- `16:31:40` **atkanylmaz**: size farm yok buraya girişleri yasaklansın
+- `16:31:43` **KinaytOnline**: [emote:1730756:emojiCheerful]
+- `16:31:58` **KinaytOnline**: levo sakın 0 dan serisi yapma pc yi kırdırırlar sana :SDGSGDASGDAGSDA
+- `16:31:59` **theduraann**: deathlist güncelleme yok mu
+- `16:32:00` **thEVILLIDESTANI**: exp yattı mq
+- `16:32:02` **jesicoo**: levo geçicek mi
+- `16:32:08` **Serkan40**: [emote:6406290:collectiblesAlligatordans]
+- `16:32:13` **Zireael113**: ikisini de oynayacak
+- `16:32:21` **boncuky**: okçu pişiriyo sen yiyon abi
+- `16:32:22` **jimmyqueishere**: dağılın lan burdan
+- `16:32:24` **Ziyaann**: troll slot baskını
+- `16:32:25` **TTManR9**: Geçen taso ile konuşuyordu mage pt yapalım diye büyük ihtimalle oynar yeni sv hype demek hocam
+- `16:32:26` **madatorry**: hangi kurumda çalışıyosun bende kamudayım
+- `16:32:34` **Domivamis**: ok atana sövecek sandım
+- `16:32:38` **LuckySevenGUY**: exp gitti galiba
+- `16:32:41` **PolatAlemdar3152**: Okçu bize çalışıyor kit slwo mana çekem xd
+- `16:32:41` **manager95**: risede 1 gün pk at şu zevki vermiyor işte aq k0xperları olmasa
+- `16:32:41` **jesicoo**: eyw agalar sağolun
+- `16:32:42` **Kharlas**: ıyy nicke bak okçunun
+- `16:32:44` **theVuqe**: hem np kasıyo hem farm
+- `16:32:45` **Yanc24K**: Lan aylık 500k kazansa iflas eder kamil , ölüsü 20k $
+- `16:32:55` **0sergen0**: sero nerde serooo. bi o eksik
+- `16:32:56` **UltrasKSK**: armani araya gitti [emote:37227:LULW]
+- `16:33:01` **MinexOnline**: Normal troll dönmüyormuyduk abi, tw bıraktın
+- `16:33:01` **Nllorn**: [emote:6406306:collectiblesFloridaCat]
+- `16:33:04` **xSqueeZZy**: Murtaza lazım buraya xd
+- `16:33:04` **BurakkStn**: swıch falan da zamlanmıs
+- `16:33:09` **stSnape**: reis minör genie ayarı nasıl
+- `16:33:19` **TTManR9**: Levo rise da sizden 2 parti iç içe mage görür müyüz
+- `16:33:21` **Kratutsa111**: yamtar
+- `16:33:23` **SerooDgn**: geliyorum bugun
+- `16:33:23` **Culdesacx**: Onuda yaptım tam teşekküllü heyet raporu istediler güvenlik görevlisi olabilirsin olamazsın diye olabilirsin yazısı yazıyorlar sadece ekleme yapamıyorlar bu yüzden de bunu kullanıyorlar mesela benim evim Avcılarda beni Alibeyköye geçici yazıyorlar sonra daha uzağına yazıyorlar valla dayanamıyorum artık kalbim dayanmıyo cidden düşüp kalıyorum
+- `16:33:25` **xLorienx**: [emote:5747950:collectiblesKEKL]
+- `16:33:26` **decosco41**: aylık kazancın ne ki diye soran abi luna 3 lamiada koxp var diyenle aynı kisi
+- `16:33:27` **21kej**: :D
+- `16:33:27` **T1Cloud**: sa
+- `16:33:28` **otchiwa**: yamtarda yok bugğnb
+- `16:33:30` **UgurKardas037**: :D
+- `16:33:30` **KickUstasi**: kim onlar
+- `16:33:32` **DengesizFarmer**: [emote:37226:KEKW]
+- `16:33:34` **serkanaydin9**: carnacta satılık düz ske belt var ilgilenen var mı beyler
+- `16:33:35` **emiryildiriw**: morgan beleşdam
+- `16:33:36` **T1Cloud**: iyi yayınlar
+- `16:33:36` **wElektra**: farm işi iyi heralde :D
+- `16:33:38` **basimlaberabeer**: levom nasılsın
+- `16:33:43` **Mrccnsv**: Clan grade atlamadı levo isi kesilicekti ne güzel
+- `16:33:43` **21kej**: Ben yapayım abi dc gelsin anydesk
+- `16:33:48` **vlkntryk**: nasıl kicks atın alındığını gösterin
+- `16:33:49` **xCanko**: levo 3d yazıcıların en iyi markası hangisi sağlamlığı ve işçiliği açısından
+- `16:33:49` **Muucahit**: [emote:5748025:collectiblesclappi]
+- `16:33:50` **kadirasnatr**: [emote:1579036:emojiBlowKiss]
+- `16:33:50` **2mettz**: burası ne atıyor
+- `16:33:52` **KickUstasi**: oyyyy
+- `16:33:52` **cigoleyt**: oyy
+- `16:33:53` **imAys**: 555
+- `16:33:54` **SerooDgn**: ben hep burdayımm
+- `16:33:55` **Yuzarsiff13**: Sa
+- `16:33:55` **Y1K1LM4ZZZ**: [emote:4148074:HYPERCLAP]
+- `16:33:55` **Fostuqfa**: [emote:5756668:EZ]
+- `16:33:56` **FurkyyTR**: [emote:5748021:collectiblesCinema]
+- `16:33:56` **Muucahit**: [emote:5748025:collectiblesclappi]
+- `16:33:56` **T1Cloud**: [emote:5748031:collectibleswideKEKW]
+- `16:33:57` **lucymaltese**: [emote:5748031:collectibleswideKEKW]
+- `16:33:57` **TuristJimmy**: [emote:5747997:collectiblesGoldenCLAP]
+- `16:33:58` **ncrediblee**: Çağarınca geliyor
+- `16:33:58` **ridianoid**: [emote:5747996:collectiblesGoldenKEKW]
+- `16:33:58` **otchiwa**: oyyyyyy
+- `16:33:59` **kodzhaonline**: [emote:4148074:HYPERCLAP]
+- `16:33:59` **imAys**: [emote:37226:KEKW]
+- `16:33:59` **43Fath**: [emote:5747997:collectiblesGoldenCLAP]
+- `16:34:00` **ridvantavli**: [emote:4148074:HYPERCLAP]
+- `16:34:01` **CokCokCoolum**: Masaya vurdu
+- `16:34:02` **emiryildiriw**: bu oyunu silmek hafızamdan yok etmek istiyorum
+- `16:34:03` **SCDAYI**: [emote:4148074:HYPERCLAP]
+- `16:34:03` **xSqueeZZy**: [emote:4148074:HYPERCLAP]
+- `16:34:03` **decosco41**: bize gelmiyo bi abonelik
+- `16:34:04` **LoreWeaverGR**: [emote:37217:Bwop]
+- `16:34:05` **KickUstasi**: [emote:6316000:collectiblesCatDracular]
+- `16:34:06` **Suuqles**: !TFT
+- `16:34:06` **Berkoof**: [emote:5395269:Zetsuazuhahaha]
+- `16:34:06` **AIekseyBatrakov**: [emote:5748000:collectiblesGoldenKEKLEO]
+- `16:34:06` **BotRix**: TFT TAKIMI KURDUM KATILMAK İÇİN https://tr.tftclubs.teamfighttactics.leagueoflegends.com/club/bigd-1 takıma katılıp görevleri yaptıkça ödüller kazanıyoruz ve lig yükseldikçe özel tasarım t-shirtler ve challenger seviyesine ulaşırsak da özel Riot Ceketi geliyor lets gooo.
+- `16:34:06` **Ziyaann**: [emote:6406331:collectiblesEwwwPimp]
+- `16:34:07` **HalukGDN**: [emote:4148074:HYPERCLAP]
+- `16:34:07` **mehmetcancakrx**: arkandayım lan
+- `16:34:08` **therecklesss**: abone miyim :D
+- `16:34:10` **Freezop12**: kral iyi yayınlar nasılsın keyifler yerinde mi :)
+- `16:34:10` **Rothpol**: hani nerede ben görmedim
+- `16:34:10` **rick4w**: @Tehequ kıtladı reis
+- `16:34:10` **Lascalifas**: @SerooDgn Eyvallah reis
+- `16:34:10` **muratbondd**: sa
+- `16:34:11` **zartzort0**: [emote:1730759:emojiCool]
+- `16:34:12` **GARAMANCARR**: haydaa
+- `16:34:13` **Vanroyen**: [emote:5748012:collectiblesNOWAYING]
+- `16:34:17` **SerooDgn**: [emote:2373607:Levokalp]
+- `16:34:18` **theVuqe**: Tasomun sinyal vermeyi nerden öğrendiği anlaşıldı [emote:37226:KEKW]
+- `16:34:19` **EfendimOlamaZ**: [emote:37226:KEKW]
+- `16:34:21` **Denizovski**: 1
+- `16:34:21` **Tehequ**: vallahi düştü bana da görüyor musun şansı [emote:37226:KEKW]
+- `16:34:22` **emiryildiriw**: vurun kahplere levom
+- `16:34:23` **ShironeArian**: 😅
+- `16:34:26` **therecklesss**: adamsın sero
+- `16:34:27` **4rapkatil1**: @SerooDgn 4100 kişi arasından bana denk geldi sağol :D
+- `16:34:28` **Tvfk**: haha
+- `16:34:35` **Gorgoll**: [emote:1730753:emojiAngry]
+- `16:34:42` **fpolatgf**: Lunada farm için priest arayan var mı
+- `16:34:46` **xCanko**: levo 3d yazıcıların en iyi markası hangisi sağlamlığı ve işçiliği açısından
+- `16:34:48` **AIekseyBatrakov**: [emote:5748000:collectiblesGoldenKEKLEO]
+- `16:34:48` **Tehequ**: @SerooDgn teşekkürler [emote:5748086:collectiblesPLEASE]
+- `16:34:49` **DengesizFarmer**: [emote:4148074:HYPERCLAP]
+- `16:34:50` **SerooDgn**: [emote:2373607:Levokalp]
+- `16:34:50` **0sergen0**: tek tek düşüyor gelen [emote:37226:KEKW]
+- `16:34:53` **emiryildiriw**: geldikleri gibi giderler
+- `16:34:54` **RinneTensei**: slot savaşlarına bak üfff
+- `16:34:54` **predator5934**: o kadar hediye abonelik geliyor 1 kere denk gelmedi aqq
+- `16:34:55` **NecromancerCx**: tek yiyorlar ne güzel ekmek bunlar ekmek
+- `16:35:02` **DengesizFarmer**: OY OY OY OY [emote:37226:KEKW]
+- `16:35:05` **Babush1606**: sürüye dalan kurt gibi :D
+- `16:35:05` **ncrediblee**: npt yapıyorlar imdaaaaat
+- `16:35:06` **Muucahit**: ekmek ekmek
+- `16:35:09` **theVuqe**: arkadaşlar gelip gelip ölmeyin NPT sancaklar [emote:37226:KEKW]
+- `16:35:10` **Ziyaann**: işte oyunun olayı bu. gb alıp char dızınce bunlart yaşanmıyo :D
+- `16:35:10` **Culdesacx**: Offf offff
+- `16:35:16` **KickUstasi**: yatalak oldu hepsi zaaaa
+- `16:35:17` **AIekseyBatrakov**: [emote:5748000:collectiblesGoldenKEKLEO]
+- `16:35:17` **wElektra**: slotta gördüler farmer sandılar :D
+- `16:35:19` **AhulanTaham**: iş hastalığı değildir muhtemelen ondan vermiyorlardır, mevcut durumuna göre bakıp uygun buluyolar demekki eğer o rapor mevcut işte calısamaz diye çıkarsa o zaman olur Allah acil şifalar versin başka yapacak bişey yok gibi aklıma gelen suan
+- `16:35:22` **bymarkei**: free np ve farm
+- `16:35:22` **otchiwa**: hem pk hem farm levo bu content çok iyi
+- `16:35:25` **AltanESER**: bunlarda buranın mı mafyası
+- `16:35:26` **DengesizFarmer**: geldikleri gibi giderler dedi levooo [emote:37226:KEKW]
+- `16:35:27` **Muucahit**: [emote:5748042:collectiblesAAAA]
+- `16:35:29` **kadoworld**: dayak şowwwww :D
+- `16:35:30` **dogancandogan**: Şu çok acı bir durum işte. 2 parti kesecez diye gelip kaçarak geri gitmek :D
+- `16:35:38` **B4TRAK0V**: bence yine olmaz
+- `16:35:39` **wElektra**: bahçede gördünüz bahçıvan mı sandınız hee :D
+- `16:35:42` **ekmekci0145**: boş işleri bırak abi, Farm yapalım
+- `16:35:51` **KickUstasi**: Tokat şovvvvv
+- `16:35:58` **Ziyaann**: def yoktuı
+- `16:36:10` **LuckySevenGUY**: [emote:5748047:collectiblesAloo]
+- `16:36:13` **otchiwa**: seroo baba geldi
+- `16:36:16` **brasilianj_bjj**: [emote:37229:OOOO][emote:37229:OOOO]
+- `16:36:18` **0sergen0**: serro kutu kırıyo.
+- `16:36:18` **RinneTensei**: slot savaşı daha keyifli
+- `16:36:26` **xCanko**: levo 3d yazıcıların en iyi markası hangisi sağlamlığı ve işçiliği açısından
+- `16:36:28` **tasarlayici**: !tft
+- `16:36:28` **BotRix**: TFT TAKIMI KURDUM KATILMAK İÇİN https://tr.tftclubs.teamfighttactics.leagueoflegends.com/club/bigd-1 takıma katılıp görevleri yaptıkça ödüller kazanıyoruz ve lig yükseldikçe özel tasarım t-shirtler ve challenger seviyesine ulaşırsak da özel Riot Ceketi geliyor lets gooo.
+- `16:36:29` **xGLEEX**: [emote:5748122:collectiblespepeD]
+- `16:36:29` **KickUstasi**: taş alsın mage
+- `16:36:29` **brasilianj_bjj**: asasların efendisi levo
+- `16:36:30` **AIekseyBatrakov**: [emote:5748011:collectiblesListening]
+- `16:36:31` **theduraann**: bide scsiz ona göre :D
+- `16:36:35` **xGLEEX**: [emote:5747996:collectiblesGoldenKEKW]
+- `16:36:35` **KutupPrensi**: [emote:37226:KEKW]
+- `16:36:36` **Culdesacx**: ☹️
+- `16:36:37` **xGurme**: levo koltuğun modeli nedir zio
+- `16:36:38` **mehmetcancakrx**: :D
+- `16:36:41` **LoreWeaverGR**: [emote:37217:Bwop]
+- `16:36:41` **oktay11**: [emote:37227:LULW]
+- `16:36:41` **otchiwa**: :DDD
+- `16:36:43` **RinneTensei**: [emote:37226:KEKW]
+- `16:36:48` **Berkoof**: [emote:5748000:collectiblesGoldenKEKLEO]
+- `16:36:51` **SerooDgn**: geliiyorum ırk basıp
+- `16:36:53` **imAys**: [emote:37226:KEKW]
+- `16:36:53` **AIekseyBatrakov**: [emote:5748000:collectiblesGoldenKEKLEO]
+- `16:37:01` **oktay11**: eylem bitti mi reis
+- `16:37:02` **Mrccnsv**: Clan neden hala G3
+- `16:37:04` **xCanko**: levo 3d yazıcıların en iyi markası hangisi sağlamlığı ve işçiliği açısından
+- `16:37:09` **MCTTheOriginal**: sa hala oynanıyo mu bu çöp oyun
+- `16:37:14` **ademctnkyaa**: bugün depremi hisseden oldu mu
+- `16:37:26` **Veronsaa**: Levent sence Streamlabs mi obs mi 2 si arasında hangisine önerirsin ...
+- `16:37:27` **scolasal**: yayına bakıp çıkıcaktım şarkı sardı bitsin gidicem jkasdfjksd
+- `16:37:27` **AIekseyBatrakov**: [emote:5748000:collectiblesGoldenKEKLEO]
+- `16:37:33` **theduraann**: as izleme kanka cıkabilirsin
+- `16:37:42` **13urakk**: clandan parti add isteyen var
+- `16:37:43` **RinneTensei**: 15 ocakta yeni server geliyomuş
+- `16:37:44` **Werekurt**: @Levo Rica etsem sagdaki görevi silermisin rotteni
+- `16:37:46` **xCanko**: levo 3d yazıcıların en iyi markası hangisi sağlamlığı ve işçiliği açısından
+- `16:37:48` **FelagundFinrodd**: Bir ara oyuna item kiralama gelmişti hatırlayan var mı​
+- `16:37:48` **charlesblair**: abi bas sc sunlara ya
+- `16:37:52` **xGurme**: premium valor fabric aldık hiç denemedik sizin kullanımınıza güvenerek. memnun kalırız di mi mesaide kullanmak için aldık.
+- `16:38:00` **Zireael113**: niye birader rahatsızlık mı var
+- `16:38:04` **MCTTheOriginal**: hadi ii akşamlar
+- `16:38:07` **Werekurt**: Malesef
+- `16:38:11` **muratbondd**: rise online oynamak knight onlineye büyük hakarettir
+- `16:38:13` **xSqueeZZy**: inisiyatif Mustafa uzaydan konuşuyor gibi xd
+- `16:38:15` **PaladinLucie**: Kalırsın ben deriden fabric geçtim
+- `16:38:15` **AIekseyBatrakov**: evet oyunculara yararlı olduğunu görünce kaldırmışlardı
+- `16:38:16` **xALCAPONEE**: rise yeni server açınca ikisinede devam etcekmisin Levo ?
+- `16:38:22` **AltanESER**: venom xl kullanıyorum güzel
+- `16:38:25` **toten3**: bende valor kullanıyorum gayet iyi
+- `16:38:25` **D3lik31**: hawkçıyız
+- `16:38:25` **hailmary35**: Alınabilcek en iyisi bu
+- `16:38:28` **FurkyyTR**: 2 senedir kullanıyorum, başka koltuğa götümü koymam
+- `16:38:31` **oktay11**: sorun oldu mu anında çözüyorlar
+- `16:38:31` **xGurme**: teşekkürler
+- `16:38:33` **SarAbime250Gram**: Lup at [emote:37230:POLICE]
+- `16:38:35` **Jasiin**: ben aldım senin levo10 kodundan
+- `16:38:35` **fpolatgf**: Lunada farm için kalıcı priest arayan var mı
+- `16:38:36` **JusttBai**: Fabric kullanıyorum cok iyi
+- `16:38:36` **RinneTensei**: deri terletiyor mu
+- `16:38:38` **erdoAno**: 3 senedir kullanıyorum daha gıcırdamadı bile
+- `16:38:38` **ninjamahmut**: deri var bende terletiyo full
+- `16:38:38` **EfecanTR**: Deri göt terletiyo
+- `16:38:40` **ozreborn**: Fabric candır yazın hiç rahatsız ettiğini görmedim
+- `16:38:41` **PaladinLucie**: Bi de şu kol zımbırtısı var onu ekletin
+- `16:38:43` **EfendimOlamaZ**: Fosil kes levom cok guzeş coin atıoyr
+- `16:38:45` **tembel**: ko nun ve tivicin amk
+- `16:38:48` **imAys**: DERİ DAŞŞAK KOKUSU YAPIYO
+- `16:38:51` **larcencial**: var ama sakın XL alma 1.86cm boyum var XL kim için bilmiyorum boynum boyun yastığına gelmiyor XL model almayın 2.5 metre falan değilseniz
+- `16:38:51` **kadoworld**: levo bir markadan aldım bilindik bir marka 5 para etmez keşke zio alsaydım
+- `16:38:52` **thEVILLIDESTANI**: yazın oturulmaz deriye göt ıslak ıslak ohh
+- `16:38:55` **Jasiin**: fabric aldım 4 5 senedir taş gibi
+- `16:38:56` **blvckkahve**: izmir karabağlarda hala
+- `16:38:57` **supeltura35**: bende de fabric var 140 kg iken almıştım şuan 95 kg yim ama efsane 2 yıldır kullanıyorum
+- `16:39:00` **FelagundFinrodd**: Yok ben item kıraya koymuştum bi daha geri gelmemişti
+- `16:39:03` **AltanESER**: izmir bucada fabrikası var ordan daha ucuza alabilinuz öyle yaptım
+- `16:39:04` **SharL0**: zio mukemmel
+- `16:39:04` **onurk7**: !tft
+- `16:39:05` **BotRix**: TFT TAKIMI KURDUM KATILMAK İÇİN https://tr.tftclubs.teamfighttactics.leagueoflegends.com/club/bigd-1 takıma katılıp görevleri yaptıkça ödüller kazanıyoruz ve lig yükseldikçe özel tasarım t-shirtler ve challenger seviyesine ulaşırsak da özel Riot Ceketi geliyor lets gooo.
+- `16:39:05` **KickUstasi**: deri hem yazın hem kışın sıkıntı. yazın terletiyor. kışın ısınmıyor. en iyisi kumaş
+- `16:39:05` **Gorgoll**: plasitik sandalye altı minder
+- `16:39:05` **cakmaradyolog**: ben 2022 de almıştım. levonun koduyla almıştım o zamanlar
+- `16:39:15` **PaladinLucie**: XL hem uzun hem kilolu aşırı uzun değilseniz valor alın
+- `16:39:16` **myzRR**: deriye yazın götün yapışıyor amk
+- `16:39:30` **RinneTensei**: adamlar kapıyı tutuyor
+- `16:39:34` **hailmary35**: Ben 2-3 koltuk piç ettim gerçekten en sağlam ve rahatı zio XL seçin ama mümkünse
+- `16:39:36` **swilon**: bunlar sc şstşyor ya
+- `16:39:38` **cakmaradyolog**: ben kadife kumaşlı olanı aldım 130 kilo iken çok rahatdı
+- `16:39:39` **PilotOl**: bowldan kalabalık
+- `16:39:41` **KinaytOnline**: @myzRR yemin olsun hayatımdaki en büyük hatam deri almak oldu :D
+- `16:39:56` **Gorgoll**: 130 kilo mu vay arkadaş
+- `16:39:57` **cakmaradyolog**: keten kumaş pardon
+- `16:39:57` **jimmyqueishere**: scle reis
+- `16:40:02` **Heinaxx**: ssefaya cüce mage cok yakışıyodu ya bu human olmamış
+- `16:40:06` **AltanESER**: knk 80 kiloyum 187 boy venom xl aldım çok iyi hanıma düzünü aldım onunki dar bana
+- `16:40:13` **silhouette17**: deri almıştım üstüne mecburen kumaş eklenti gibi bişey aldım öyle oturuyom deri almayın
+- `16:40:19` **cakmaradyolog**: @Gorgoll Ahdhdhsjjs o zamanlar öyleydi Pubg oynayarak 30kg almıştım
+- `16:40:21` **kekw4206931**: ben bu götü herman miller dan başka markaya oturtmam kusura bakmayın...
+- `16:40:25` **Sultanter**: yurt disi siparisleri var mi acaba zio nun
+- `16:40:33` **Gorgoll**: verdiysen süper
+- `16:40:42` **KickUstasi**: @cakmaradyolog orbez misin knk
+- `16:40:51` **PaladinLucie**: @AltanESER Ben valor aldım XL olan bana uzun geldi
+- `16:40:55` **cakmaradyolog**: verdim verdim gkfkkfkf şuan 85 kg yim
+- `16:41:01` **Fuace**: bulundugun ülkeye hangi yolla gitmiştin kral
+- `16:41:04` **cakmaradyolog**: Pubg yi bıraktım rahatladım
+- `16:41:06` **jimmyqueishere**: lupp
+- `16:41:09` **Y1K1LM4ZZZ**: nasıl verdin hoca
+- `16:41:14` **Sultanter**: Greencard ile
+- `16:41:29` **Gorgoll**: çok iyi vermişsin helal
+- `16:41:37` **cakmaradyolog**: kanka basit ama tek tavsiye akşam 18:00 dan sonra hiç bir şey yemeyecek çok acıkırsan da erkenden yatcan
+- `16:41:41` **Fuace**: çekilişten mi çıktı
+- `16:41:44` **BYC33**: dex sc @Levo
+- `16:41:48` **AltanESER**: oturma yeride geniş ama ben bazen oturuyorum falan rahat oluo ama düzde oturamıom
+- `16:41:52` **Sultanter**: evet 2023 kazananiyim
+- `16:42:03` **Parex34**: acilen toplanın pezevenklerin saldırısı altındayız
+- `16:42:17` **cakmaradyolog**: koltuğa gelirsek benim sağ sol eşit değildi iletişime geçtim o zamanlar çözemediler ama sünger aldım bi tarafa 2 kat koydum çözmüştüm
+- `16:42:27` **furkanmurp**: reis şu dd scdenn bassana Bitane 29 tane duruyor orda
+- `16:42:43` **Fuace**: vay be h.o artık çekiliş de yok bide son olarak başvurular açıldığı anlarda mı başvurdun yoksa ortalarda mı sonlarda mı
+- `16:42:47` **mehmetcancakrx**: su an kadonun okcu olsa ne akardı varya
+- `16:42:50` **xCandii**: polemik de olsa zevkli olur :D
+- `16:42:56` **KickUstasi**: @cakmaradyolog hoca nasıl geldin 85e 130 kilodan 85e inmek inanılmaz hadi geldin diyelim o kiloda kalmak daha büyük sıkıntı 130a gelmiş bir vücut tekrar o kiloya gitmek isteyecektir. mide ameliyatı filan mı oldun
+- `16:43:02` **RinneTensei**: gelişine
+- `16:43:06` **Gebboi**: [emote:37226:KEKW]
+- `16:43:06` **Muucahit**: [emote:5748033:collectibleswideVIBE]
+- `16:43:09` **styliest**: uçan spikeee
+- `16:43:12` **Kzagan**: tam ayağıma oturdu hergele
+- `16:43:12` **ozreborn**: orta kafa gol deriz
+- `16:43:12` **Sultanter**: tesekkur ederim. Kanka ben sonlara dogru basvurmustum ya bitmesine 15-20 gun vardi
+- `16:43:17` **j0hnwayne**: [emote:5748028:collectibleswidecatJam]
+- `16:43:18` **Heinaxx**: koşu yoluna lamine yamal gibi kesti ortayı
+- `16:43:30` **ouzhnbnl**: bademBıyık Levoooo diye nick açman yok mu ? :D
+- `16:43:32` **emree231**: wariorlara wolf lazım olmucak mı böyle
+- `16:43:36` **Fuace**: last tickettan almışsın demek ki güzel artık çekiliş yok ama aklımda bulunsun :D
+- `16:43:38` **AltanESER**: hangsine bırakcaz
+- `16:43:43` **ALP4RSL4N**: [emote:5748083:collectiblespeepoFAT]
+- `16:43:45` **PaladinLucie**: [emote:5748033:collectibleswideVIBE]
+- `16:43:47` **BcgPc**: levo rise 15 ocak yeni server açıyor ne yapacaksın oynayacak mısın karar verdin mi
+- `16:43:49` **turuncu399**: [emote:4148074:HYPERCLAP]
+- `16:43:52` **Quickly06**: .
+- `16:43:54` **HalukGDN**: [emote:4148074:HYPERCLAP]
+- `16:43:58` **SCDAYI**: [emote:4148074:HYPERCLAP]
+- `16:44:00` **imAys**: [emote:37226:KEKW]
+- `16:44:01` **Heinaxx**: [emote:4148074:HYPERCLAP]
+- `16:44:02` **barkin27**: !rise gelsin
+- `16:44:03` **Denizovski**: ben tasoya bastım levent abi üzgünüm diğer aya artık :D
+- `16:44:03` **mehmetcancakrx**: [emote:37226:KEKW][emote:37226:KEKW][emote:37226:KEKW][emote:37226:KEKW][emote:37226:KEKW][emote:37226:KEKW]
+- `16:44:04` **NevilleML**: [emote:5747856:collectiblesCAUGHT]
+- `16:44:04` **tYwzz**: [emote:37226:KEKW]
+- `16:44:05` **Renassince**: asdasdasd
+- `16:44:05` **AhulanTaham**: [emote:5748023:collectiblesLMAO]
+- `16:44:08` **MuhalifTurtle**: kanala sabitle kurtul [emote:37226:KEKW]
+- `16:44:13` **emiryildiriw**: yerli mmoya destek verir abim
+- `16:44:14` **isominati**: rise botları zaten bunlar a:SD:wq
+- `16:44:16` **theVuqe**: bi tane klip alıp onu link olarak bıraksak mı yada sabit yorum falan :D
+- `16:44:16` **BurakkStn**: baydınız valla amk
+- `16:44:16` **Renassince**: levo rise ywni sw dsadasd
+- `16:44:18` **D3lik31**: 5 dk sonra sıra bende kimse sormasın
+- `16:44:18` **tYwzz**: tövbesstt qweqweqw :D
+- `16:44:19` **Formaldehit**: [emote:5748000:collectiblesGoldenKEKLEO]
+- `16:44:25` **ahmt944**: aa 80mi geldi
+- `16:44:27` **JeayBabYy**: bana oynamıcakmışsın gibi geldi
+- `16:44:27` **RinneTensei**: bota yazdır bence çok soran olur
+- `16:44:29` **imAys**: POE OYNAYACAN MI
+- `16:44:29` **BcgPc**: insta kullanmıyorum
+- `16:44:30` **oguzcs**: Abi rise'daki çara noldu o sw devam ediyor mu?
+- `16:44:31` **KuFi34**: alış levo. KO server açarken her yayıncıya 5 dakkada bir ko oynayacakmısın diyorlardı şimdi rise
+- `16:44:33` **Sultanter**: Gelir cekilis greencardi kapatamazlar bu sene boyle oldu ama seneye falan duzeltirler. American Dream demek greencard.
+- `16:44:34` **1Hektor1**: levent sc bastında partiye wolf lazım sanırım
+- `16:44:35` **mtncsgun**: hiç rise oynamamış birisi başlasa yeni servera sence çok geri kalır mı
+- `16:44:36` **13urakk**: 2. slotuda alalım TW de
+- `16:44:40` **gargamel3461**: dropm dusurebıldınmı burdan
+- `16:44:40` **Gorgoll**: lol 2027 yeni görsel güncelleme ile deneyecek misin levent abi
+- `16:44:41` **Formaldehit**: öldürdü beni bu be :D
+- `16:44:41` **venture11**: Levo Bomberman nezaman oynucan!
+- `16:44:55` **Engoo**: benim olaylarla alakam yok niye rise başlayınca knight bırakılmak zorunda gibi davranılıyorr
+- `16:44:55` **isominati**: olsun kanka etkileşim işte
+- `16:44:57` **Denizovski**: ben tasoya bastım levent abi üzgünüm diğer aya artık :D
+- `16:44:57` **NevilleML**: partye wolf lazım sende sc var
+- `16:44:58` **voidninja**: ekranın tam ortasına yaz yine sorarlar
+- `16:44:58` **muratovic**: ekrana oynıcağın oyunları yaz sol üste yine sorsunlar :D
+- `16:44:58` **Yanc24K**: Rise güzel oyun baba , knight ile bir tutulmaz yani
