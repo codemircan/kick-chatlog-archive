@@ -35,3 +35,40 @@
 - `16:54:23` **Fluxsu**: ACİL GELİN
 - `16:54:25` **Fluxsu**: CAGO AÇTI
 - `16:54:26` **Fluxsu**: [emote:3084113:Jahreinbaldwin]
+- `17:00:33` **Fluxsu**: [emote:4148074:HYPERCLAP]
+- `17:00:37` **BotRix**: Tavsiye Ettiğim Ürünlerin Listeleri: https://linkstap.com/jahreinHB
+- `17:02:42` **Borugen**: assssssikktiiirr
+- `17:02:46` **Borugen**: şşşşşşş
+- `17:03:43` **CagolayanSkaledman**: [emote:4748479:burhihehehe]
+- `17:03:44` **CagolayanSkaledman**: [emote:4748479:burhihehehe]
+- `17:03:45` **CagolayanSkaledman**: [emote:4748479:burhihehehe]
+- `17:03:45` **CagolayanSkaledman**: [emote:4748479:burhihehehe]
+- `17:03:45` **CagolayanSkaledman**: [emote:4748479:burhihehehe]
+- `17:03:49` **BotRix**: Tüm Zip Hoodie'ler şimdi satışta! Sımsıcak, yumuşacık. Bu kış üşümek yok savaşçı! https://bushido-shop.com/zip-hoodie
+- `17:03:56` **Borugen**: sınavında
+- `17:04:02` **TylerBurger**: [emote:5748119:collectiblespeepoWave]
+- `17:04:16` **DannielDizzy**: [emote:5276578:Jahreinwololo]
+- `17:04:20` **DannielDizzy**: [emote:5276578:Jahreinwololo]
+- `17:04:20` **DannielDizzy**: [emote:5276578:Jahreinwololo]
+- `17:04:20` **DannielDizzy**: [emote:5276578:Jahreinwololo]
+- `17:04:21` **DannielDizzy**: [emote:5276578:Jahreinwololo]
+- `17:04:25` **BotRix**: https://www.reddit.com/r/Jaharia/
+- `17:04:37` **Fluxsu**: [emote:2214013:swaggybarkhehehe]
+- `17:04:38` **Fluxsu**: [emote:2214013:swaggybarkhehehe]
+- `17:04:38` **Fluxsu**: [emote:2214013:swaggybarkhehehe]
+- `17:04:38` **Fluxsu**: [emote:2214013:swaggybarkhehehe]
+- `17:04:39` **Fluxsu**: [emote:2214013:swaggybarkhehehe]
+- `17:04:42` **BotRix**: 🚨 Jahrein koduyla Pindirim'den %3 indirimli VP, RP , MLBB Elmas, PUBG UC vs oyun kodlarını alabilirsiniz. --> https://www.pindirim.com/p/Jahrein/ref
+- `17:05:01` **Borugen**: notu bir de sileceğin altına koymuş ya
+- `17:07:39` **Fluxsu**: [emote:2214013:swaggybarkhehehe]
+- `17:07:40` **Fluxsu**: [emote:2214013:swaggybarkhehehe]
+- `17:07:40` **Fluxsu**: [emote:2214013:swaggybarkhehehe]
+- `17:07:41` **Fluxsu**: [emote:2214013:swaggybarkhehehe]
+- `17:07:41` **Fluxsu**: [emote:2214013:swaggybarkhehehe]
+- `17:07:41` **BotRix**: Tüm Zip Hoodie'ler şimdi satışta! Sımsıcak, yumuşacık. Bu kış üşümek yok savaşçı! https://bushido-shop.com/zip-hoodie
+- `17:07:57` **insanolu00**: [emote:2214161:swaggybarkclap]
+- `17:07:57` **insanolu00**: [emote:2214161:swaggybarkclap]
+- `17:07:57` **insanolu00**: [emote:2214161:swaggybarkclap]
+- `17:07:57` **insanolu00**: [emote:2214161:swaggybarkclap]
+- `17:07:57` **insanolu00**: [emote:2214161:swaggybarkclap]
+- `17:08:06` **BotRix**: Tavsiye Ettiğim Ürünlerin Listeleri: https://linkstap.com/jahreinHB
