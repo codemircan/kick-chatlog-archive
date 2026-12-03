@@ -760,3 +760,486 @@
 - `16:44:58` **voidninja**: ekranın tam ortasına yaz yine sorarlar
 - `16:44:58` **muratovic**: ekrana oynıcağın oyunları yaz sol üste yine sorsunlar :D
 - `16:44:58` **Yanc24K**: Rise güzel oyun baba , knight ile bir tutulmaz yani
+- `16:45:02` **b0rd0mavi**: rise server yeni levo açarsa oynarmısın :F
+- `16:45:02` **Fuace**: çok büyük bi olay ya insanın hayatını komple değiştirir
+- `16:45:03` **Gebboi**: Kick'de okuma oranı yok. Yazma oranı var sadece Levo. :D
+- `16:45:04` **Formaldehit**: !rise
+- `16:45:04` **AhulanTaham**: rise başlayınca kınaytı bırakcaz mı @levo
+- `16:45:06` **Sthe51**: yayın ekranına reklam gibi yazsan yine sorulur :D
+- `16:45:07` **cakmaradyolog**: yok yahu en az 1 sene sürdü gelmek. manita yaptım o teşvik etti devamlı dışarda gezdim. dolandım yürüyüş yaptım. bıraksam 3 aya alırım. yemeye bayılıyorum. mide küçüldü ama yiye yiye büyütüyorum zaman zaman. yani bu tamamen yaşam stilini değiştirme ile alakalı 😇 daha fazla tavsiye istersen dm den yaz elimden geldiğinde yardımcı olurum
+- `16:45:08` **sedatatillayildiz**: [emote:1730755:emojiBubbly]
+- `16:45:08` **calamarsa**: levo warrior +8 chitin don ve kafalık lazım olan varmı tanıdığın
+- `16:45:10` **jerichoswainn**: abi kınayt onlayn yeni sörvır geçecek misin abbi
+- `16:45:13` **LuferBALIGI**: adam klasgame yayıncısı rise baslayacak tabi andavallar
+- `16:45:13` **Gryphon0**: Abi ekranın 4:3 üne rise oynayacağım yazsan yine abi rise oynayacak mısın diyen aveller olur
+- `16:45:15` **Sultanter**: Rise basladiginda seninle beraber baslayicam Levo hic oynamadim hicbir bilgim yok cunku
+- `16:45:15` **MuhalifTurtle**: çünkü daha güzel oyun
+- `16:45:18` **Formaldehit**: hayır
+- `16:45:22` **OgiBKG**: 2 sene sonunda tüp mide videosuna ekleyeceğin düşünce var mı artı eksi ? @levo
+- `16:45:22` **TheLunatic8**: azıcık müzigi acabilir misin levo
+- `16:45:23` **Aveinx**: aoc noldu orada kaldım ben
+- `16:45:26` **emiryildiriw**: kalır illaha ama alışırsın hemen hemen cok benzeri ko ile zaten mekanik açıdan gerisinde ko nun sadece
+- `16:45:26` **IWoxyI**: dünkü gibi karlı geçicek mi farm bakalım
+- `16:45:31` **Engoo**: @MuhalifTurtle ikisini oynayıp sıkılınca değiştirilemiyor mu
+- `16:45:33` **ouzhnbnl**: ko ile rise aynı anda yürütebilicekmisin ki yada nekadar yürütebiliceksin
+- `16:45:35` **GurkanGr**: LEVO serios sam oynucan mı
+- `16:45:35` **selambenmet**: LEVO ORACLEDE İRON NECK SATIYORUZ Bİ YARDIM ET BE
+- `16:45:37` **Hasirtheblackboard**: bu partiyle dm kesilir aga levo
+- `16:45:42` **selambenmet**: LEVO ORACLEDE İRON NECK SATIYORUZ Bİ YARDIM ET BE
+- `16:45:47` **Sultanter**: oyle ya ben polis memuruydum falan biraktik geldik simdi fabrikada calisiyorm ama keyfim yerimde :)
+- `16:45:51` **HOLEES**: iyi yayınlar levoo
+- `16:45:54` **manager95**: o zaman nasıl olucak levo dönüşümlümü oynayacan rise ile koyu aynı anda
+- `16:45:58` **Kharlas**: ben veremiyom mental yetmiyor levo 2-3 ay anca dayanıyor mental
+- `16:45:58` **ozreborn**: reis b12 yaptırmayı unutma bu arada
+- `16:45:59` **MuhalifTurtle**: buda seçenek tabi insan canı ne istiyorsa onu yapmalı
+- `16:46:01` **Engoo**: bende mounjaro kullanıyorum harika bir şey
+- `16:46:04` **WhiteWizard08**: wipe gelince yayın açıcan mı engom
+- `16:46:05` **ChojiKO**: LEVO MS DURUMUN NASIL OLDU
+- `16:46:05` **xSqueeZZy**: [emote:5747996:collectiblesGoldenKEKW]
+- `16:46:07` **selambenmet**: senin eşin dostun vardır :)
+- `16:46:07` **JartiyerliJanna**: twitch tarafını saldın mı komple
+- `16:46:09` **Formaldehit**: ben olsam komisyonlu bir yardım yapardım :D
+- `16:46:09` **manipulasyon**: [emote:5748039:collectibleswidepeepoShy]
+- `16:46:12` **berkay1543**: 7kişi burda farm kurtarıyor mu
+- `16:46:13` **Fuace**: [emote:4148074:HYPERCLAP]
+- `16:46:16` **jerichoswainn**: klassgame den komisyonumuzu alalım yardım edelim abi
+- `16:46:16` **Yanc24K**: Eline alıp gezmeni istiyor galiba :D
+- `16:46:20` **calamarsa**: twich saldın mı levo sadece burdamı açıyorsun artık
+- `16:46:20` **NevilleML**: bende arabayı satıyorum kral yardım lazım gazıosmanpasadan nissan juke
+- `16:46:21` **Sultanter**: [emote:1730752:emojiAngel]
+- `16:46:22` **snarky0**: levo peki rise ile 80 aynı anda gelirse ne yapacaksın
+- `16:46:22` **ncrediblee**: [emote:6406312:collectiblesVHSUP]
+- `16:46:22` **khanem**: aion giriyor musun arada
+- `16:46:23` **RinneTensei**: [emote:37226:KEKW]
+- `16:46:23` **tYwzz**: üfffffffffff fenaaa
+- `16:46:23` **PaladinLucie**: [emote:5748064:collectiblesCOGGERS]
+- `16:46:25` **Engoo**: @WhiteWizard08 burada böyle bir sohbet etmem doğru olmaz hocam
+- `16:46:27` **AnatolianFPS**: sınırsız content:D
+- `16:46:28` **theVuqe**: dopamin patlaması
+- `16:46:28` **Denizovski**: abi çekiliş için abonelere özel mi olacak yoksa herkes mi
+- `16:46:29` **isominati**: yan ekrandan tft
+- `16:46:31` **Markadish**: sonsuz kawga farm govüj
+- `16:46:32` **rzgvn**: few hours laterrrr konko rise oynoyocon mo
+- `16:46:32` **TTManR9**: Levo bi önerim var itme reklamı yapandan 10m alalım
+- `16:46:33` **RinneTensei**: contentin sonu yok
+- `16:46:33` **141Schneeschieber**: tft ve aion 2 de açarsın
+- `16:46:34` **chaoticdrugula**: çok hayatsız geldi
+- `16:46:34` **cakmaradyolog**: bence iyi @levo
+- `16:46:35` **rushifaofficial**: faker şekli
+- `16:46:36` **serkanaydin9**: rise da farm yok mu :D
+- `16:46:36` **HOLEES**: xigenon ardream efsanesi holees'i tanıyor musun :))
+- `16:46:39` **ChojiKO**: ms hastalığın ne durumda levo
+- `16:46:39` **iwannn59**: levent 130 kilo oldunmu yoksa zayifladınmı kanka
+- `16:46:40` **Formaldehit**: [emote:5747887:collectiblesICANT]
+- `16:46:41` **tnc37**: rise mı knıght mı
+- `16:46:42` **Sultanter**: RIse online Rehber lazim bana ya hic bilmiyorum
+- `16:46:43` **Yanc24K**: kdjshfuısdfosd
+- `16:46:43` **mmert92**: rise 'dan gelenlerin hepsi o şekilde oynuyor zaten
+- `16:46:44` **Turkengefahr**: [emote:5748031:collectibleswideKEKW]
+- `16:46:46` **JeayBabYy**: 80 aralık içinde gelir herhalde dimi ya?
+- `16:46:48` **xSakultah**: rise'ta oynıcagın server belli mi
+- `16:46:49` **selambenmet**: SELL ORACLEDE İRON NECK
+- `16:46:49` **cakmaradyolog**: ahdjdjdjjdjdjd
+- `16:46:50` **theVuqe**: knightın selasını okuruz o zamana kadar
+- `16:46:51` **mehmetcancakrx**: alttan ekstra bide Ori and the Blind oynarsın abi eskilerden :D
+- `16:46:51` **khanem**: aiona geçeriz
+- `16:46:51` **Eqwa11**: 80 gelse 83 diyeceksin değişen bişi olmaz bence
+- `16:46:54` **FurkyyTR**: sadece 80 gelse ne olacak ki, content gelmesi lazım
+- `16:46:55` **Berkoof**: [emote:5748000:collectiblesGoldenKEKLEO]
+- `16:46:56` **xGLEEX**: [emote:5748000:collectiblesGoldenKEKLEO]
+- `16:46:56` **isominati**: riseye bekletirse
+- `16:46:59` **NevilleML**: [emote:4148074:HYPERCLAP]
+- `16:47:00` **ozreborn**: 80 gelse şu cp ile ne akar asas ya
+- `16:47:03` **juzkes**: valla bende koyarım
+- `16:47:03` **Okii7y**: yok abi rise için pre parası kasıcaz farmla
+- `16:47:04` **MchTT**: 80 bu pre bitiminde gelmezse gelene kadar pre falan cekmem
+- `16:47:06` **ulaaannn**: 80 capte şov mu yapcan reis
+- `16:47:06` **SixHundredSixtySix**: güle güle 70 cap candır
+- `16:47:07` **Denizovski**: abi çekiliş için abonelere özel mi olacak yoksa herkes mi
+- `16:47:09` **mehmetcancakrx**: alttan ekstra bide Ori and the Blind oynarsın abi eskilerden :D
+- `16:47:10` **HolmesCage99**: Abi POE2 de ne oynucaksın ?
+- `16:47:11` **Hasirtheblackboard**: Levo Dm denesenize bro
+- `16:47:11` **FurkyyTR**: [emote:5747996:collectiblesGoldenKEKW]
+- `16:47:12` **rzgvn**: levo rise başlangıçte complete pre mi alıyoruz
+- `16:47:14` **Drizzt24**: 80 gelir haftaya 83 15 ocağa gelirse ne olcak
+- `16:47:15` **MiraccDemir**: 80 değilde cr + +9u falan açsalar @levo
+- `16:47:15` **bodynighttt**: niye ne alaka haftaya gelmezse neden bırakıyorsun ki ?
+- `16:47:16` **PaladinLucie**: jr gelecek oyunda bişey olacak
+- `16:47:20` **xSakultah**: rise'ta oynıcagın server belli mi
+- `16:47:20` **Mehmeturgut48**: Levo bütün oyunların aynı anda denk gelmesi peki 😂
+- `16:47:21` **Gryphon0**: 9cap açılır jr daha fazla content olur
+- `16:47:21` **TTManR9**: evet
+- `16:47:23` **manager95**: bence preler bitince 80 gelir yeni pre için rise açıncada +9 acarlar
+- `16:47:24` **ozreborn**: reis mage farm iş yapmaz mı peki cz de
+- `16:47:26` **otchiwa**: partyi bölüp cift slot dönseniz ya abi
+- `16:47:31` **Kzagan**: jr bile çok şey değiştirir
+- `16:47:32` **Denizovski**: abi çekiliş için abonelere özel mi olacak yoksa herkes mi
+- `16:47:36` **Gurbetci177**: 9 açılır 80 de bide
+- `16:47:36` **ChivasRegaL1903**: kado burda takılır sen rise de
+- `16:47:39` **RinneTensei**: 80 iyi ya gene 70 de dayanamıyorsun
+- `16:47:40` **Enq0034**: farm yapmak hoşuna gitti mi abi chill takılmak
+- `16:47:44` **viskivodkaa**: oyunda yapacak 1 tane sey yok cunku bdw dısında etkinlik yok bombos oyun adam kesemiyon daha sayayım mı xd
+- `16:47:45` **Berkoof**: [emote:5748000:collectiblesGoldenKEKLEO]
+- `16:47:47` **TTManR9**: aylık 20k cash masrafı
+- `16:47:47` **Chadorn**: ekranı 2 ye bölersin ikiside geniede kasılır
+- `16:47:47` **theduraann**: [emote:5748085:collectiblesPETTHEMODS]
+- `16:47:48` **Hasirtheblackboard**: Levocum Dark mare farmı denediniz mi?
+- `16:47:52` **KeryFly**: Risede hiç değilse solo olarak takılabiliyosun zindan falan derken. KO'da malesef o çok eksik
+- `16:47:58` **tembel**: peki araya misa sıkıştırır mı
+- `16:47:58` **KimsesizMarin**: şarkı çok iyi
+- `16:47:58` **KafSinKaf**: 6 bilinmeyenli denklemi çakıştırıyorlar :D
+- `16:47:59` **gargamel3461**: levo zeroda IamLevo nickli birisine kızdım senın adını kujllandı dıe
+- `16:48:01` **sydbarr7**: reis aylığım 50 lira bunlar bizim zevkimiz hayal kuruoz
+- `16:48:01` **cakmaradyolog**: kasma değil yahu muhabbet konusu 😂
+- `16:48:01` **3cocuklu**: Genie + row üstü poe 2 t16,5 map dönme burası.
+- `16:48:02` **Denizovski**: abi çekiliş için abonelere özel mi olacak yoksa herkes mi
+- `16:48:03` **Gryphon0**: Rise'da inş lvl kasma olayı eskisi gibi kahır olmaz rise da lvl kasma muhabbeti çok bayık
+- `16:48:04` **Cemonidas**: Rise server açıkladı mı
+- `16:48:04` **RinneTensei**: anı yaşayacan
+- `16:48:05` **emiryildiriw**: chill abiya ha 1 hafta geç olsa neolur olmasa nolur herşeyi bu kadar hızlı tüketmemek lazm
+- `16:48:07` **Nurimon**: yakın zaman levo aion2 yi koooomple bıraktın mı sorusu sorulmadı galiba
+- `16:48:09` **gr_i**: kafaya taktıklarından değilki sohbet ediyorlar
+- `16:48:10` **ChivasRegaL1903**: 83 grlsin direk
+- `16:48:12` **JartiyerliJanna**: misa acılır knight 83 gelirse rise acılırsa ne yapcan kabir sorusu
+- `16:48:16` **KuFi34**: anı yaşayın beyler altı üstü oyun uzun uzun planlamaya gerek yok
+- `16:48:16` **Formaldehit**: [emote:5748000:collectiblesGoldenKEKLEO]
+- `16:48:16` **fpolatgf**: rise onlineda pus fiyatları daha mı uygun ?
+- `16:48:17` **imAys**: [emote:37226:KEKW]
+- `16:48:17` **Okii7y**: yeni server>80
+- `16:48:18` **Sultanter**: Buradaki Warrior orada da mi Warrior olarak geciyor peki
+- `16:48:18` **xSakultah**: rise'ta oynıcagın server belli mi
+- `16:48:18` **calamarsa**: düşünüyormusun geçmeyi
+- `16:48:19` **KOZMOWWW**: rise çok hpyelandım
+- `16:48:22` **Sthe51**: aion 2 tamamen bıraktın mı ?
+- `16:48:26` **TTManR9**: 15 ocak iyi tarih gibi
+- `16:48:29` **tembel**: kaç sw açccaklar
+- `16:48:30` **Denizovski**: abi çekiliş için abonelere özel mi olacak yoksa herkes mi
+- `16:48:31` **sydbarr7**: Levo abi aylık 50 bine nasıl geçinebilrim tavsiyen warmı
+- `16:48:32` **RinneTensei**: panik xD
+- `16:48:32` **otchiwa**: partyi bölüp çift slot yapsanız ya abş
+- `16:48:34` **Parex34**: bugün drop var mı güzel
+- `16:48:36` **basimlaberabeer**: evet çok ciddiye alan arkadaşlar var :D oyun oynuyorsunuz
+- `16:48:37` **theVuqe**: PANİK YAP HER ŞEYİ SAT
+- `16:48:41` **Formaldehit**: bozsunlarda ucuzdan toplayalım :D
+- `16:48:46` **sydbarr7**: tekim abi
+- `16:48:51` **emree231**: levo rise in nesini sevdin mesela merak ettigimden soruyorum kngihta göre cok dandik geliyo da bana
+- `16:48:51` **isominati**: otuzbir mi çekelim kediyi mi okşuyalım
+- `16:48:53` **KeryFly**: Hangi şehir
+- `16:48:53` **sydbarr7**: bekarım
+- `16:48:53` **cakmaradyolog**: 83 gelse de cz de yargı dağıtacağın zamanları görebilsek
+- `16:48:53` **Gogo19255**: User olarak Rise mi daha fazla ko mu
+- `16:48:54` **FloridaMan31**: Rise f2p oynanabilir mi bol grindla
+- `16:48:56` **sves**: nerde yaşıyon
+- `16:49:02` **sydbarr7**: iznik abi aile ewi
+- `16:49:02` **Jasiin**: tek
+- `16:49:03` **imAys**: oyoyoy
+- `16:49:05` **fenyrope**: aylık 400k ile geçinilir mi
+- `16:49:06` **SharL0**: nayt oynarken rise acıksa naytta dc verdiriyordu bi ara
+- `16:49:07` **MedineDilencisii**: knight online yi birak kardeş kesin yaşarsın :D @sydbarr7
+- `16:49:08` **tembel**: yaşamaya devam edersin
+- `16:49:08` **TTManR9**: levo galia mantiste olanları hatırlıyorum hangi sv girersen oraya başlarım mantisin halini gördük
+- `16:49:08` **ozreborn**: wb kaç m bu arada
+- `16:49:08` **FurkyyTR**: +15m
+- `16:49:09` **KOZMOWWW**: iznik gölü mü
+- `16:49:10` **emiryildiriw**: kira vermiyosan 50bine oyle böyle geçinmezsin süper
+- `16:49:13` **DANELDIAZ**: REİS 15K KİRA ÖDEYEREK HER YERDE YAŞARSIN
+- `16:49:15` **KuFi34**: levoyu farmer yapan KO bize neler yapmaz
+- `16:49:16` **ChojiKO**: MS DURUMUN NASIL OLDU LEVOOOO
+- `16:49:18` **imAys**: h.o +8 bastık mı
+- `16:49:19` **rick4w**: 1+1 eve kiraya çık ilk iş
+- `16:49:20` **DengesizFarmer**: sefa şansı diyebilir miyiz peki? [emote:37226:KEKW]
+- `16:49:22` **Denizovski**: abi çekiliş için abonelere özel mi olacak yoksa herkes mi
+- `16:49:22` **cakmaradyolog**: aylık 50 k ya tek kirasız bir birey iyi yaşar bence
+- `16:49:25` **Hasirtheblackboard**: Dark mare farmı denediniz mi?
+- `16:49:25` **BcgPc**: dungeonlara girsen yeter
+- `16:49:27` **KimsesizMarin**: yarrak yaşarsın
+- `16:49:27` **gerketto**: iyi yayınlar
+- `16:49:28` **Enq0034**: phantom blade baktın mı abi
+- `16:49:28` **ACIMASIZ2**: ! item
+- `16:49:29` **BotRix**: 8 shell göğüs chitin set +8 hepa shard ve fs +8 +1 eme +2 re +1 aod +1 elf belt old rol iron belt
+- `16:49:29` **naynlost**: kira vermiyorsa 50k iyi gibi
+- `16:49:31` **KeryFly**: İznikte 50k ile aile evinde rahat rahat yaşaman lazım :D
+- `16:49:34` **chaoticdrugula**: evliyim kiradayım antalyadayım işsizim nasıl geçinebilirim [emote:3645850:EDDIE]
+- `16:49:34` **rubynum**: metin2 private serverlarında yang satarak veya ko oynayarak ekstra gelir elde edebilirsin. metin2'den para kazanamk koya kıyasla daha rahat ama solo oynanabiliyor çünkü.
+- `16:49:34` **NevilleML**: kral saglık durumun ne halde
+- `16:49:36` **IEddieE**: [emote:5748091:collectiblesPraying]
+- `16:49:37` **doqu33**: Arkadaslar Rise oynamak icin nasil bir pc lazım
+- `16:49:37` **Pwnerd**: sadece toplama vs yapsa yeter
+- `16:49:37` **Chorus69**: aile evinde 50k alıyor 0 masraf nasıl gecincem diyo ak
+- `16:49:38` **AYARMACHINE**: Bİ SİKTİR GİT AQ
+- `16:49:42` **fpolatgf**: rise pus fiyatları daha mı uygun
+- `16:49:44` **Hasirtheblackboard**: Dark mare farmı denediniz mi
+- `16:49:46` **DANELDIAZ**: Reis ne demek yarrak yaşarsın 35k parayla 1 ay geçinirsin amk
+- `16:49:48` **manager95**: rise iyi oyun ama ben knight ın sadeliğini seviyorum ya
+- `16:49:53` **ACIMASIZ2**: bana abonelik gelmiş kim gönderdiyse teşekkürler 💚
+- `16:49:53` **B4TRAK0V**: rise'da afk farm olayı var mı işteyken falan karakteri geliştirebilir miyiz ?
+- `16:49:54` **kskukakz**: çalışmıyor sanırım
+- `16:49:55` **DragoNFairr**: maneste rangers pendant düştü bana 12 bin tl sattım 2 yıl önce
+- `16:49:55` **anlbass**: Multiciler gelirse bok dizeriz abi bu arada
+- `16:49:55` **theVuqe**: yapayım abi 5dk da yapay zeka ile
+- `16:50:05` **eboneBK**: mealbird olabilir
+- `16:50:05` **Engoo**: sadece makarna öneriyor
+- `16:50:11` **kskukakz**: ama çok iyi uygulama
+- `16:50:13` **FurkyyTR**: [emote:5747996:collectiblesGoldenKEKW]
+- `16:50:13` **KOZMOWWW**: bana makarna önerdi
+- `16:50:14` **Chadorn**: hangi uygulama o
+- `16:50:15` **RinneTensei**: tr makarna similasyonu
+- `16:50:15` **AltanESER**: neymiş o
+- `16:50:15` **Gebboi**: yalvarırım ismini ver :D
+- `16:50:15` **Shipax**: Benmeal
+- `16:50:16` **rick4w**: öncelikle senin amına koyarım ikinci olarak aile evinde hiçbir şekilde bi yere gidemez önce tek başına yaşamayı öğrenecek o kirayı verecek 10 15k borcu harcı yoksa yaşar
+- `16:50:16` **tembel**: yoğurtlu makarna yumurta ye geç
+- `16:50:16` **KimsesizMarin**: iyi anlamdademiştim
+- `16:50:17` **theVuqe**: @Engoo 200 dolar veriyorum claude a her ay fişini çekerim valla
+- `16:50:17` **ichSwetLana**: [emote:1730794:emojiLol]
+- `16:50:18` **Yasindursun101**: 600 tlm var
+- `16:50:18` **Tehequ**: [emote:37226:KEKW]
+- `16:50:19` **Erdgn53**: hangı uygulama
+- `16:50:19` **TTManR9**: ben karıma diyorum aynı şeyi alışverişi de yapıyor yemeği de
+- `16:50:20` **Culdesacx**: Çalışıyo ben 4 ay kullandım 94 kiloydum 73 e kadar düştüm sporla birlikte
+- `16:50:21` **KickUstasi**: @cakmaradyolog anladım tebrikler o zaman 112 kiloyum bende ama boy 191 olduğum için vücut ordan kurtarıyor. hafif göbek var ama davul gibi değil tabi. koranadan önce spor yapıyordum ondan sonra komple salmıştım sporu. 1 ay önce spora başladım yine yıllar sonra dümenden yapıyorum spor ama yemeyi çok seviyorum diyet filan hiç yapamam ama 90 kiloya filan insem çok iyi olacakta bu gidişle hiç bir zaman olmaz gibi bakalım hayırlısı
+- `16:50:22` **IEddieE**: [emote:5748025:collectiblesclappi]
+- `16:50:22` **basimlaberabeer**: biz hep makarna yiyoruz gerek yok
+- `16:50:23` **aral123**: Riseda BP var mı @Levo
+- `16:50:23` **Shipax**: Benmeal adı
+- `16:50:25` **gokean**: yaptin uygulamnayi tr de sattin orda
+- `16:50:26` **RinneTensei**: tr makarna similasyonu
+- `16:50:28` **Renassince**: yağlı ekmek dedi bana 30 gün
+- `16:50:28` **ISIKTEKNISYENI**: yurtdışında migros yapıyor
+- `16:50:30` **DANELDIAZ**: ALDÖLSDÖLADA
+- `16:50:31` **Okii7y**: neateat
+- `16:50:32` **ilkarpedal**: iyi yayinlar
+- `16:50:35` **Denizovski**: abi çekiliş için abonelere özel mi olacak yoksa herkes mi
+- `16:50:36` **cakmaradyolog**: @levo ben de gördüm tr de o çalışmaz. çünkü güncel fiyatları sağlıklı çekemez. bende gördüm onu yapacaktım ama o uygulama clickbite
+- `16:50:37` **Tr_RushX5**: :dddddddd
+- `16:50:38` **dogancandogan**: Bizdeki fiyat saatlik değişmesi lazım :D
+- `16:50:45` **kskukakz**: nextmeal?
+- `16:50:47` **D3lik31**: Yapmışlar Türk versiyonunu gördüm. Uygulama adını hatırlamıyorum ama çok iyi çalışıyor.
+- `16:50:48` **shittype**: Türkiyede makarnadan başka ne önerecek ki düşük bütçede? :D
+- `16:50:50` **Shipax**: BENMEAL adı
+- `16:50:53` **TTManR9**: borsa gibi fiyat mı girecekler saatlik
+- `16:50:55` **Juravis**: TR versiyonu da var onun ya ben görmüştüm bi influencerda, a101 bim migros falan seçip bütçe yazıyosun güncel fiyatlarla o marketten satın alıp sana öğün öğün tarifleriyle birlikte çıkarıyor
+- `16:50:56` **BurakkStn**: Rise da droplar nasıl pekı
+- `16:50:58` **hypenossS**: var zaten alcagin markete kadar seciyorsun
+- `16:51:00` **Lb00n**: Türkiye’de fiyatlar 1 hafta sabit kalmıyor ki
+- `16:51:02` **TrDevilBaby**: rise'da mage party olmazsanız hangi class'ı açacaksın
+- `16:51:05` **cakmaradyolog**: süper umarım hedeflerine ulaşırsın
+- `16:51:07` **sedatatillayildiz**: Bim uygulaması var
+- `16:51:08` **fpolatgf**: türkiyede fiyatlar günlük değişiyor
+- `16:51:10` **Culdesacx**: 20 günlüğüne 18 bin TL vermiştim işe de getiriyorlardı eve de
+- `16:51:10` **eboneBK**: mealbird var işte kanka trde
+- `16:51:11` **calamarsa**: rise toplayıcılıkda çok iyi hem eğlenceli hem farm iyi dizi izlerken falan yapılıyor sevmiştim baya
+- `16:51:12` **theVuqe**: hemen yaptırıyorum türkçesini
+- `16:51:13` **blackissback**: [emote:4148076:HaHaa]
+- `16:51:20` **Shipax**: türkçesi var zaten benmeal adı
+- `16:51:22` **ALL00L**: rise e yeni başlasan ve hiç bilmiyorsun hangi job oynardın
+- `16:51:25` **Ziyaann**: levo kedim cok tüy döküyo sendede cok kedi var nasıl uğraşıyosn ya üstüme alıyorum full tüy
+- `16:51:26` **Juravis**: TR versiyonu da var onun ya ben görmüştüm bi influencerda, a101 bim migros falan seçip bütçe yazıyosun güncel fiyatlarla o marketten satın alıp sana öğün öğün tarifleriyle birlikte çıkarıyor
+- `16:51:26` **hustler144**: supeprcook da çok iyi
+- `16:51:26` **PaladinLucie**: mealbird var bizde aynısı
+- `16:51:29` **RiprovaTKN**: ne atıyor burası
+- `16:51:36` **rick4w**: çökün çök
+- `16:51:38` **BcgPc**: kesicez mi :D
+- `16:51:38` **neseee2**: [emote:5747883:collectiblesaga]
+- `16:51:42` **thevision35**: [emote:5748021:collectiblesCinema]
+- `16:51:42` **serkanaydin9**: Carnacta düz ske belt var satılık beyler düşünen var mı
+- `16:51:43` **seco0o**: 2. Slot açılsın kalabalık oldunuz
+- `16:51:46` **sves**: [emote:37226:KEKW]
+- `16:51:52` **Serkan40**: çökecezzzz
+- `16:51:52` **Tehequ**: ne içerikli mama veriyorsun ve marka ne
+- `16:51:54` **manipulasyon**: [emote:39251:beeBobble]
+- `16:51:58` **Renassince**: garibanların slotunada çöküyolar ya tühh
+- `16:52:04` **muptezhelgg**: DELOSA GİDİP ÇÖKÜN BURDA NAPIYONZ AQ
+- `16:52:04` **Darkwo_od**: [emote:6316000:collectiblesCatDracular]
+- `16:52:05` **Ziyaann**: @Tehequ internetten hep proplan alıyorum
+- `16:52:09` **manipulasyon**: mafya levo
+- `16:52:09` **theVuqe**: tüh
+- `16:52:10` **0psimath**: birisi 1 haftalık bütçesini giriyordu ondan sonra program her gün için bir program hazırlıyordu. programın adını bilen var mı
+- `16:52:11` **Heinaxx**: sadmkfaslmkdflmsadlfmlksda
+- `16:52:11` **SerooDgn**: mealbrid tarzı mobil app yapıyorum türkiyede olcak
+- `16:52:12` **PaladinLucie**: @Ziyaann İyi mamaya geç biz Acana geçtik meğer bizim kedi tüy dökmüyormus
+- `16:52:20` **Bananaa2**: [emote:5747996:collectiblesGoldenKEKW]
+- `16:52:21` **SharL0**: delos 2 kat hob goblin alsanız bunlardan daha iyi
+- `16:52:21` **GARAMANCARR**: tek slot durun mage çeksin seri seri
+- `16:52:22` **cakmaradyolog**: @levo tr de market fiyatlarını otomatik çekecek bot yok. yapmaya yaparsın ama sadece bilindik mağazalardan ürün fiyatları çekersin migros hemen getir büyük falan. ben o uygulamayı gördüm yapacaktım ama yapılması zor.
+- `16:52:24` **Tehequ**: neyli ama tavuklu mu balıklı mı birde hangi siteden
+- `16:52:25` **Heinaxx**: levoya viledayla adam dövdürttüler
+- `16:52:26` **Fuqara**: delos eğlenceli değil
+- `16:52:26` **Ziyaann**: @PaladinLucie yapma ya okadar mı fark ediyo
+- `16:52:28` **FurkyyTR**: [emote:37232:PeepoClap]
+- `16:52:30` **agressive34**: levo sulhu bozdun farmcılara daldın :D
+- `16:52:32` **DengesizFarmer**: dün oraya da çöktük [emote:37226:KEKW]
+- `16:52:33` **muptezhelgg**: KNKA REPAER SLOTUNDAN GELEN PARA BU OYUNDA HİÇ BİR YERDEN GELMİYOR
+- `16:52:34` **Fuace**: karuslarda 15dkdır diyodur bunlar niye dalmıyolar acaba diye
+- `16:52:37` **SharL0**: hob goblin baktınız mı ?
+- `16:52:40` **BlackMarvel**: arkadaşlar delosta contentde yok
+- `16:52:42` **Ziyaann**: @Tehequ trendyoldan alıyom bi tavuk bi balık
+- `16:52:50` **PaladinLucie**: @Ziyaann Proplan yerken avuç avuç tüy döküyordu Acana geçtikten sonra çok çok az
+- `16:52:51` **tembel**: sefa günlük 1 gb kasıyon mu
+- `16:52:53` **Ziyaann**: [emote:5747876:collectiblesGAGAGA]
+- `16:52:54` **TheRigby8**: kanser slot burası ya ya arka arkaya drop atar yada saatlerce beklersin
+- `16:52:55` **juzkes**: 80 bian önce gelmesi lazım valla cok baydı
+- `16:52:56` **MaesONE**: daha nereden cekeceksin fiziksel pazar araştırması yapmıyacağına göre
+- `16:53:02` **emiryildiriw**: arayış ne abi slotta
+- `16:53:03` **Ziyaann**: levo kedim cok tüy döküyo sendede cok kedi var nasıl uğraşıyosn ya üstüme alıyorum full tüy
+- `16:53:06` **sves**: [emote:37226:KEKW]
+- `16:53:08` **3coal**: kral çok ayıp yaptığın
+- `16:53:15` **Heinaxx**: doğru dönemiyoruz o kadar haklısın ki
+- `16:53:15` **rick4w**: delos multi char için karlıdır belki
+- `16:53:15` **Ziyaann**: @PaladinLucie knk acana mı adı
+- `16:53:15` **bedovski**: somonlu mama ver
+- `16:53:16` **katalizer**: burası 1 günde 10 saatte ne kadar bırakıyor
+- `16:53:21` **Tehequ**: düzenli somon balığa geçir tüy dökülmesi azalır, bir de alabiliyorsan amazondan al sahte mama denk gelebilir diğer yerlerde güvenilir satıcıdan alacaksın yada
+- `16:53:21` **alphadestroyer**: yok levom en iyi slot eslant paramun daha sonrasında reaper
+- `16:53:27` **KafSinKaf**: @Ziyaann benim kedi de proplan somonluya geçince tüyü tamamen bitti mesela 5-6 aydır sıfır
+- `16:53:30` **PaladinLucie**: @Ziyaann Acana evet Kanada markası iyidir zaten
+- `16:53:33` **Chicox9**: partide warrior 70 berserk mi yoksa def warrior mu
+- `16:53:33` **emiryildiriw**: tüysüz kedi besle ozaman soruya bak
+- `16:53:35` **iwannn59**: levent kilo vermek icin mi o neet eat programı bremin?
+- `16:53:39` **agressive34**: 9 kedi var bende biraz bakım gerekiyor :D
+- `16:53:40` **RinneTensei**: [emote:37226:KEKW]
+- `16:53:42` **DengesizFarmer**: [emote:37226:KEKW]
+- `16:53:42` **leonidass8181**: sg slotunu kaça sattık abim ?
+- `16:53:42` **ceditli553**: :D
+- `16:53:47` **Fuace**: hahahahahah
+- `16:53:47` **N1ghtw1sh**: Farmcı levoooo [emote:37226:KEKW]
+- `16:53:49` **tembel**: bende 4 kedi var 2 si hiç tüy dökmüyor 2 si baya döküyor aynı mamayı yiyorlar
+- `16:53:55` **Muucahit**: [emote:5748025:collectiblesclappi]
+- `16:53:56` **pNk4ize**: abi kuşum var çok ötüyor napmam lazım
+- `16:53:57` **PaladinLucie**: Onun bi de bi pahalısı daha var o da Orjien de o tuzlu
+- `16:53:57` **KickUstasi**: [emote:6316000:collectiblesCatDracular]
+- `16:53:58` **RinneTensei**: [emote:37226:KEKW]
+- `16:54:00` **Mynraw**: [emote:6316000:collectiblesCatDracular]
+- `16:54:01` **ulaaannn**: brom 80 capinde şov yapıcam diyor musun
+- `16:54:04` **GARAMANCARR**: hiç bi slot cznin üstünde olmaz mk sallamayın
+- `16:54:07` **leonidass8181**: sg slotunu kaça sattık abim ?
+- `16:54:07` **SharL0**: afklar arka slotta dursun bence
+- `16:54:07` **Ziyaann**: @PaladinLucie nerden satın alcaz moruk onu
+- `16:54:09` **FSharp**: sefa sıçtı taşın dibine
+- `16:54:12` **madatorry**: dasdasdasdas
+- `16:54:15` **ichSwetLana**: [emote:1730794:emojiLol]
+- `16:54:18` **Gryphon0**: En iyisi Apostle slotu
+- `16:54:19` **chemisst**: Sefaya sürekli kayıyor reis
+- `16:54:20` **ichSwetLana**: [emote:1730794:emojiLol]
+- `16:54:21` **Muucahit**: [emote:5748042:collectiblesAAAA]
+- `16:54:23` **SharL0**: afkları arka slota alın levo siz önde durun
+- `16:54:23` **PaladinLucie**: @Ziyaann Amazon a bak bi de Petlebi ama Amazon da indirime giriyor
+- `16:54:23` **Alphared1**: rise sorusu geldi mi 5 dakikayı çokta geçti
+- `16:54:30` **rick4w**: pk 10:30
+- `16:54:30` **Carlakse**: hiç ko oynarken rage olduğun oluyor mu ben tft izleyicisiyim bu oyunda full pvp
+- `16:54:34` **cakmaradyolog**: Anadolu da çoğu bölgede bunlar bile hizmet vermiyor. kullanıcı kitlen büyük şehirler. ayrıca fiyatlar her gün değişiyor enflasyonist ülke sorunsalları. o uygulamayı sen araştırmadığın için şimdi sana anlatması zor. ben inceledim. o yüzden diyorum
+- `16:54:34` **ozreborn**: mage pk akmaz mı peki
+- `16:54:38` **Ziyaann**: @PaladinLucie petlebi kullanıyodum bi ara @Tehequ petlebi iyimi
+- `16:54:39` **Berkaykabakci**: bu slot ne atıyor
+- `16:54:40` **NecromancerCx**: [emote:5747996:collectiblesGoldenKEKW]
+- `16:54:42` **KOZMOWWW**: kadom sonra bayılsın
+- `16:54:43` **Gebboi**: ez
+- `16:54:47` **kskukakz**: yıllık 2350 liraymış neateat
+- `16:54:50` **ArifIsikHaliKlimTravel**: farm'da ne atiyor levo buradan da para yapiyorsun ?
+- `16:54:50` **DengesizFarmer**: [emote:4148074:HYPERCLAP]
+- `16:54:54` **Muucahit**: [emote:5748033:collectibleswideVIBE]
+- `16:54:54` **sves**: istiklal marşı ve kapanış
+- `16:55:00` **RinneTensei**: wb
+- `16:55:02` **13urakk**: taso upgrade e gider kesin
+- `16:55:04` **Alparslan1717**: Levo MP rec takınca AP n kaç oluyor?
+- `16:55:06` **KOZMOWWW**: andımızla uyanış
+- `16:55:06` **Gebboi**: doğrusun
+- `16:55:06` **FSharp**: uykunun kaliteye gel xdxd
+- `16:55:08` **ozreborn**: sen kaçta uyuyorsun reis
+- `16:55:08` **BlackMarvel**: öğlen bdwsi kaçar olmaz
+- `16:55:08` **4rapkatil1**: gerçek farmcı 2 günde 8 saat uyur
+- `16:55:09` **StheLoyalBadger**: 2 olmaz 1 bdwsi kaçar
+- `16:55:10` **PaladinLucie**: Petlebi yılların markası sorunsuz resmi satıcısı zaten @Ziyaann
+- `16:55:10` **Hasirtheblackboard**: Dark mare farmı denediniz mi levooooooooo
+- `16:55:14` **DengesizFarmer**: doğru abi
+- `16:55:14` **FurkyyTR**: bossları da kesip geri pk dönüş
+- `16:55:15` **amasra**: işe kim gitcek
+- `16:55:16` **Okii7y**: ne uykusu abi farm nolucak
+- `16:55:18` **Heymenx**: dogru
+- `16:55:20` **str4nglehold**: haklısın hatta 1 gün hiç uyumazsın sonraki gün uyursun
+- `16:55:20` **oguzhanildes**: 8 saat uyku çok olmaz
+- `16:55:26` **shadowejder**: doğru
+- `16:55:29` **Oguzrf**: yanlışsın 6 dan 12 kadar kadir chaos giriyor mavi kutu farmı gitmesin sjxmxjxjx lütfen reisim
+- `16:55:30` **HondaForza250**: Nazmi bıraktı mı
+- `16:55:30` **ayneenknk**: Oyuncu adamın uyku düzeni olmaz takıma göre hareket eder :D
+- `16:55:32` **ShawnHQ**: levonun farmer modu çok tehlikeliymiş he
+- `16:55:33` **Fuace**: 6da yatıp öğlen 12de agızda bok tadıyla uyanılır
+- `16:55:41` **Hasirtheblackboard**: DARK MARE farmı denediniz mi levo??
+- `16:55:44` **cakmaradyolog**: uygulama sana en uygun bütçe ile sana uygun menüleri ve o menülerde kullanacağın şeyleri almanı sağlayacak bir uygulama
+- `16:56:00` **kskukakz**: güzel bu arada
+- `16:56:08` **PaladinLucie**: Mealbird var abi bizde aynısı
+- `16:56:09` **deadsecer**: beyler aktif olarak poe 2 oynayan var mı şuanda
+- `16:56:26` **SerooDgn**: levo suan yaptıgı mmobil app tam olarak bu türkiye pazarınıda eklıcem
+- `16:56:28` **Mynraw**: bunun için ciddi uygulamaya ihtiyaç var mı ya
+- `16:56:29` **str4nglehold**: Çok kolay ki bu programı yazmak levo , ai direkt hallediyo , kendin claude ile yaptırabilirsin 2-3 saatlik iş bu
+- `16:56:31` **rmzn54**: file markatin mi ne uygulaması vardı
+- `16:56:33` **deneje34**: levo dün muronun yayınında gm çoğu kişiyi banladı ve kosp olanları forumdan bildirin dedi gördün mü
+- `16:56:41` **Okii7y**: tüm shortslar öyledir abi tıkla birine
+- `16:56:42` **PaladinLucie**: Mealbird aynısı
+- `16:56:43` **shaxfps**: ben bş türkten görnüştüm abi
+- `16:56:44` **MaesONE**: ofansif algılama yani development yapacağın ürünün için en az 4 tane anlık ve doğru online fiyat çekebileceğin yer olması gayet iyi demek istedim
+- `16:56:44` **benerooo**: migrosla uyumlu görmüştüm
+- `16:56:52` **FrankLloydWright**: marketi seçen ben de görmüştüm
+- `16:56:53` **FurkyyTR**: Sero'da yapıyormuş uygulama
+- `16:56:56` **rmzn54**: FİLE MARKET
+- `16:57:04` **Ziyaann**: ete hergün zam geliyo bizde çalışmaz o :D
+- `16:57:18` **iamhtt**: yalan o uygulamalar ya
+- `16:57:20` **PaladinLucie**: File dicek
+- `16:57:22` **ninaazarova**: Aynı app’i 8 shard verene yaparım dostlar yarın akşama hazır.
+- `16:57:24` **A_K_A_Kenzei**: fiyatlara canlı update atarlar
+- `16:57:25` **pNk4ize**: uygulamayı buldum ama 30 doları nereden bulcaz
+- `16:57:29` **NevilleML**: tuvalet kagıdı fılan bunun ıcındemı
+- `16:57:36` **Gebboi**: [emote:37226:KEKW]
+- `16:57:38` **theVuqe**: tamamda asıl problem bu mu? Yemek yapmak alış verişi dahil etmesen bile ROI en kötü olan zaman harcama yöntemlerinden biri
+- `16:57:40` **Serkan40**: burda çalışmaz o hergün zam zam zam
+- `16:57:41` **PaladinLucie**: Sağlıklı menüler çıkarıyor
+- `16:57:43` **aaglott**: reis 30 dolar yurtdışında güçlü 1 haftalık market alışverişi zaten
+- `16:57:43` **Ziyaann**: @A_K_A_Kenzei o anlamda çalışamz demedm
+- `16:57:44` **Mynraw**: 2 kg makarna bırakıp çıkıyodur
+- `16:57:47` **caglarFTW**: ben yazdım bütçemi program silindi
+- `16:57:54` **BENJO31**: [emote:5747996:collectiblesGoldenKEKW]
+- `16:57:55` **Levigesis**: yakında gelip yemegi agzımıza verecek robotlar
+- `16:57:56` **Chadorn**: yok öyle bir şey
+- `16:57:57` **reon61**: 30 kolı yumurta çakar geçer
+- `16:58:05` **KafSinKaf**: [emote:5747848:collectibles4HEad]
+- `16:58:08` **PaladinLucie**: Tr de onun dengi mealbird aynısı
+- `16:58:09` **IJAMESFRANCO**: levo kedilere hangi marka mama kullaniyorsun
+- `16:58:12` **Kaernosa**: Türkiyede market fiyatlarını güncel çekemediği için yapılamaz o. Amerika'da anında çekebilidği için maksimumda çalışlyor app
+- `16:58:13` **shadowejder**: [emote:3753119:asmonSmash]
+- `16:58:15` **Okii7y**: bütçe programa yetmiyor [emote:5747899:collectiblesOkayChamp]
+- `16:58:16` **theVuqe**: 3 ögün simit çay
+- `16:58:19` **str4nglehold**: migros vb programı iyi çalışır kendi datalarına izin verir çünkü , orda sorun dataya ulaşmak , iyi çalışıyordur
+- `16:58:23` **BENJO31**: konserve barbunya
+- `16:58:23` **Turkengefahr**: 10 paket aç bitir
+- `16:58:24` **BlackMarvel**: meksika hırsız marketinde bile 30 dolara 1 hafta doyamazsın
+- `16:58:26` **AltanESER**: tavuk dürümde pahalı aq
+- `16:58:34` **Tehequ**: lütfen makarnayı da unutmayalım
+- `16:58:38` **sydbarr7**: abi yoksullarla dalga geçmeseniz daha güzel olur kalbi kırılanlar olablir
+- `16:58:42` **migrbest**: n
+- `16:58:44` **Formaldehit**: tavuk dürüm iki öğün yer bu arada :D
+- `16:58:44` **emiryildiriw**: gidişat kötü abi
+- `16:58:45` **Haagzz**: tw ne atıyo yeni geldim
+- `16:58:47` **Azizzooo**: bu amk kicki niye sürekli reset atiyor videoya ya delircem aq
+- `16:58:54` **KafSinKaf**: migros, şok diyorlar. kendi ürünlerinin güncellerini niye çekemesin. 1 haftalık diyorsan yine önemli değil adam peşin satmış oluyor ürünleri sana zaten
+- `16:58:54` **migrbest**: nası reklam atabiliyor ya bide byno
+- `16:58:54` **cakmaradyolog**: @levo ben bu haftasonu biraz bakınayım da olabilirse sana bi deme video yolluyum o zaman
+- `16:59:08` **rmzn54**: mealbird adlı uygulamaya bak dedin bu olabilir yeni geldim
+- `16:59:09` **calamarsa**: satılık assas iteminiz varmı levo shard 8 chitin takı vs
+- `16:59:10` **serserikurbaga**: Bu ne olm gbler zeroyu yakaladı 1 ay dolmadı :D
+- `16:59:12` **Heymenx**: haftalık bütçe maks 1k
+- `16:59:17` **BlackMarvel**: aod 0
+- `16:59:18` **muser06**: Tarayıcıdan açarsan görüntü ayarını rasgele değiştirmez Azizo
+- `16:59:25` **tYwzz**: beyler lunada beni kasacak varmı 57 lvl im ona göre pre cekicem xd
+- `16:59:27` **JartiyerliJanna**: twitch i saldık mı levo
+- `16:59:27` **Culdesacx**: Benimki öyle değildi x bi yemek firmasıydi 20 günlüğüne 18 bine anlaşmıştım sabah öğlen akşam ister iş yerine getiriyorlardı ister eve
+- `16:59:29` **KafSinKaf**: gönderiyodur kesin
+- `16:59:33` **DaiZelomoN**: drop durumu nedir beyler
+- `16:59:35` **caganyalman**: @levo şimdiye kadar neler kastık? Farm nasıl gidiyor?
+- `16:59:38` **MaesONE**: full görev gitsene
+- `16:59:40` **Kaernosa**: Çekemiyorsn kardeşim. İnternet teslim fiyatları o. Adam Costcoya walmarttan direk çekiyor gidiyor hatta. walmartta direkt sana hangi rafta olduğunu falan da gösteriyor
+- `16:59:41` **PaladinLucie**: İstersen gönderiyor tamamla diyorsun
+- `16:59:43` **Okii7y**: yemeği de yapsalar da uğraşmasak
+- `16:59:47` **PercyLeonard**: migros yemek gönderiyor
+- `16:59:48` **cakmaradyolog**: senin gördüğün video da kompleks idi herşeyi oluşturup eve sipariş de geçiyordu
+- `16:59:57` **Erenates16**: alo diyet var
+- `16:59:59` **fenyrope**: paket mutfak öyle i
