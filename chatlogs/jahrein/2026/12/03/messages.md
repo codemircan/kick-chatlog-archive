@@ -74,3 +74,102 @@
 - `17:08:06` **BotRix**: Tavsiye Ettiğim Ürünlerin Listeleri: https://linkstap.com/jahreinHB
 - `17:16:39` **ISimurg**: [emote:5528220:swaggybarkkolonya]
 - `17:25:36` **Fluxsu**: cago swaggyde [emote:5747986:collectiblespepoHmm]
+- `17:32:01` **Xtreme_Shoot**: [emote:3081516:JahreinW]
+- `17:32:05` **Xtreme_Shoot**: LORDUM
+- `17:32:08` **Xtreme_Shoot**: NEREDESİN!?!
+- `17:32:56` **BotRix**: https://www.reddit.com/r/Jaharia/
+- `17:36:37` **thoosy**: BİŞİ
+- `17:36:38` **thoosy**: DİYİM Mİ
+- `17:37:10` **Kumanli**: !totti
+- `17:37:10` **BotRix**: Boracım... Totti totti totti too!!! Boramir'im... Favori dayın ben miyim dayıcımm??? Neden Vietnam flashback yaşıyorsun dayıcım?... Totti to totti to!!
+- `17:37:11` **ISimurg**: ne söyleyeceksin?
+- `17:37:30` **CagolayanSkaledman**: bişi
+- `17:37:31` **CagolayanSkaledman**: [emote:4748479:burhihehehe]
+- `17:37:32` **ArdaGearSecando**: dinliyorum[emote:5748081:collectiblesNOTED]
+- `17:37:40` **BotRix**: Tavsiye Ettiğim Ürünlerin Listeleri: https://linkstap.com/jahreinHB
+- `17:37:59` **yiefTurk**: [emote:5747859:collectiblesCooked]
+- `17:38:03` **ISimurg**: [emote:2214013:swaggybarkhehehe]
+- `17:38:08` **ISimurg**: !totti
+- `17:38:08` **BotRix**: Boracım... Totti totti totti too!!! Boramir'im... Favori dayın ben miyim dayıcımm??? Neden Vietnam flashback yaşıyorsun dayıcım?... Totti to totti to!!
+- `17:38:10` **ISimurg**: [emote:3084584:Jahreinkalp]
+- `17:38:12` **thoosy**: bak
+- `17:38:13` **Fluxsu**: [emote:2680060:swaggybarksew]
+- `17:38:13` **thoosy**: BAK
+- `17:38:14` **CagolayanSkaledman**: [emote:2214013:swaggybarkhehehe]
+- `17:38:15` **ISimurg**: [emote:4419797:swaggybarkmath]
+- `17:38:16` **thoosy**: [emote:5747935:collectiblesUltraMad]
+- `17:38:16` **BotRix**: Kermese katılmak için abone olmanız ve discorddan abone yetkisini almanız yeterlidir. Abone yetkisini almak için https://discord.gg/jahrein adresinden dc'ye katılıp #✅kick-abonelik kanalındaki tutoriala bakınız. Sonuçlar #kermes kanalında yayınlanacaktır. Gündem kermes ürünü Soundcore Space 2 https://app.hb.biz/AflDIoXLmI3J
+- `17:38:17` **ISimurg**: öhö öhö
+- `17:38:18` **CagolayanSkaledman**: simurgggg
+- `17:38:18` **thoosy**: SAĞ KROŞEYİ
+- `17:38:24` **thoosy**: [emote:5747935:collectiblesUltraMad]
+- `17:38:25` **thoosy**: [emote:5747935:collectiblesUltraMad]
+- `17:38:25` **BotRix**: 🚨 Jahrein koduyla Pindirim'den %3 indirimli VP, RP , MLBB Elmas, PUBG UC vs oyun kodlarını alabilirsiniz. --> https://www.pindirim.com/p/Jahrein/ref
+- `17:38:30` **thoosy**: ŞAKAMI ÇALMA
+- `17:38:35` **ISimurg**: cagolayanskaledciğiiimmm
+- `17:38:36` **ArdaGearSecando**: [emote:4860502:Jahreinhmm]
+- `17:38:39` **CagolayanSkaledman**: simurg dayı izledin mi dediğim animeyi
+- `17:38:45` **ISimurg**: öhö öhö [emote:4419797:swaggybarkmath]
+- `17:38:50` **CagolayanSkaledman**: [emote:4860502:Jahreinhmm]
+- `17:38:51` **thoosy**: [emote:5698542:swaggybarkhorror]
+- `17:38:52` **BotRix**: Tavsiye Ettiğim Ürünlerin Listeleri: https://linkstap.com/jahreinHB
+- `17:38:56` **ISimurg**: izlemedim dayı işlerim vardı
+- `17:39:02` **ISimurg**: ama izleyeceğim
+- `17:39:02` **CagolayanSkaledman**: oki
+- `17:39:04` **ISimurg**: en kısa sürede
+- `17:39:08` **ISimurg**: [emote:3084584:Jahreinkalp]
+- `17:39:12` **BotRix**: Tüm Zip Hoodie'ler şimdi satışta! Sımsıcak, yumuşacık. Bu kış üşümek yok savaşçı! https://bushido-shop.com/zip-hoodie
+- `17:39:16` **fenomen320**: len
+- `17:39:16` **CagolayanSkaledman**: jujutsu izledin mi
+- `17:39:20` **CagolayanSkaledman**: [emote:4860502:Jahreinhmm]
+- `17:39:21` **ISimurg**: aha kaç kaç
+- `17:39:23` **ISimurg**: sahibi geldi
+- `17:39:26` **BotRix**: Jaharia özel blerp listesinden istediğin görsel ve sesi yayına göndermek için -> https://blerp.com/x/jahrein
+- `17:39:27` **fenomen320**: yayın basını baba geliyo atmak benim isim dostum
+- `17:39:33` **fenomen320**: [emote:4860506:Jahreinragee]
+- `17:39:36` **ISimurg**: [emote:2214013:swaggybarkhehehe]
+- `17:39:39` **thoosy**: jujutsu diyince aklıma çocukluğumun şarkısı geldi
+- `17:39:39` **fenomen320**: [emote:3081516:JahreinW]
+- `17:39:42` **thoosy**: atim mi
+- `17:39:45` **thoosy**: merak eden varsa
+- `17:39:47` **ISimurg**: ikisini de izleyeceğim dayım
+- `17:39:52` **BotRix**: Takip edenin kazandığı, cago'nun özel indirim bildirdiği ve ürün tavsiye ettiği özel instagram kanalı! https://www.instagram.com/channel/9A3ZjJcAzL4zyrLh/
+- `17:40:04` **CagolayanSkaledman**: [emote:2680060:swaggybarksew]izle dayı sarıyo
+- `17:40:12` **ISimurg**: [emote:4419797:swaggybarkmath][emote:3084584:Jahreinkalp]
+- `17:40:19` **thoosy**: [emote:4860481:Jahreinoldsadge]
+- `17:40:25` **ISimurg**: [emote:6316000:collectiblesCatDracular]
+- `17:40:27` **CagolayanSkaledman**: [emote:4365461:swaggybarkskaled]
+- `17:40:31` **thoosy**: [emote:4860481:Jahreinoldsadge]
+- `17:40:33` **ISimurg**: [emote:4365461:swaggybarkskaled]
+- `17:40:54` **thoosy**: bugün kötü insanlarsınız
+- `17:40:56` **Fluxsu**: [emote:4365461:swaggybarkskaled]
+- `17:40:56` **BotRix**: Jaharia Topluluk Discord'u - https://discord.gg/jahrein
+- `17:41:18` **ISimurg**: hayat her zaman istediğin gibi gitmez tosimosi
+- `17:41:21` **ISimurg**: [emote:6316000:collectiblesCatDracular]
+- `17:41:24` **Akizast**: @eminehilalyelekci twinimmis kickwrapzde
+- `17:41:27` **thoosy**: [emote:4860481:Jahreinoldsadge]
+- `17:42:12` **ArdaGearSecando**: !manifest
+- `17:42:12` **BotRix**: Sen Manifest'ten Menajer Tolgasın @ArdaGearSecando
+- `17:42:14` **CagolayanSkaledman**: kesha ile twinim dağılın
+- `17:42:16` **CagolayanSkaledman**: [emote:2214013:swaggybarkhehehe]
+- `17:42:24` **BotRix**: Jaharia Topluluk Discord'u - https://discord.gg/jahrein
+- `17:42:46` **Borugen**: aaaasssssiiikkktiirrrrrr
+- `17:42:52` **Borugen**: sınavında
+- `17:43:03` **CagolayanSkaledman**: [emote:3081516:JahreinW]
+- `17:43:05` **ISimurg**: [emote:2214004:swaggybarkbased]
+- `17:43:14` **ISimurg**: uyyyyyyyyyy
+- `17:43:22` **CagolayanSkaledman**: uyyy
+- `17:43:25` **BotRix**: https://www.reddit.com/r/Jaharia/
+- `17:43:30` **ISimurg**: [emote:4148074:HYPERCLAP]
+- `17:43:30` **thoosy**: @bumint burda mısın twinim
+- `17:43:31` **ISimurg**: [emote:4148074:HYPERCLAP]
+- `17:43:31` **ISimurg**: [emote:4148074:HYPERCLAP]
+- `17:43:31` **ISimurg**: [emote:4148074:HYPERCLAP]
+- `17:43:31` **ISimurg**: [emote:4148074:HYPERCLAP]
+- `17:43:41` **thoosy**: olm bu da riskli amk ya adam sıkıntılı çettırsa
+- `17:43:41` **BotRix**: Tavsiye Ettiğim Ürünlerin Listeleri: https://linkstap.com/jahreinHB
+- `17:43:47` **ISimurg**: [emote:2214013:swaggybarkhehehe]
+- `17:44:00` **thoosy**: durduk yere ölen adam olmayalım
+- `17:44:05` **ISimurg**: [emote:6316000:collectiblesCatDracular]
+- `17:44:45` **CagolayanSkaledman**: [emote:6316000:collectiblesCatDracular]
+- `17:44:54` **BotRix**: Jaharia özel blerp listesinden istediğin görsel ve sesi yayına göndermek için -> https://blerp.com/x/jahrein
