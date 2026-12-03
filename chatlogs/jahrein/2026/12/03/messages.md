@@ -72,3 +72,5 @@
 - `17:07:57` **insanolu00**: [emote:2214161:swaggybarkclap]
 - `17:07:57` **insanolu00**: [emote:2214161:swaggybarkclap]
 - `17:08:06` **BotRix**: Tavsiye Ettiğim Ürünlerin Listeleri: https://linkstap.com/jahreinHB
+- `17:16:39` **ISimurg**: [emote:5528220:swaggybarkkolonya]
+- `17:25:36` **Fluxsu**: cago swaggyde [emote:5747986:collectiblespepoHmm]
