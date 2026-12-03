@@ -1243,3 +1243,447 @@
 - `16:59:48` **cakmaradyolog**: senin gördüğün video da kompleks idi herşeyi oluşturup eve sipariş de geçiyordu
 - `16:59:57` **Erenates16**: alo diyet var
 - `16:59:59` **fenyrope**: paket mutfak öyle i
+- `17:00:02` **amasra**: catering işte
+- `17:00:03` **theVuqe**: bu daha mantıklı
+- `17:00:05` **MuhalifTurtle**: catring şirketleri yapıyor onu
+- `17:00:06` **PaladinLucie**: Onu ben diyet yaparkan aldım 3 öğün gönderiyor da ucuz değil
+- `17:00:09` **Gorkembasgan**: evet ben bi sure kullandim o ogunle yemek getirenleri fena degildi
+- `17:00:12` **Fuace**: evet var ben 1 tanesine bakmıştım meraktan aylık 26 bin tl istiyodu geçen sene
+- `17:00:15` **fenyrope**: paket mutfak istanbulda öyle günlük 1600 3 ögün
+- `17:00:16` **OzbiBTW**: evet var bu arada ama bazılar gerçekten gereksiz pahalı
+- `17:00:24` **Troyce**: sa as oh be
+- `17:00:24` **Davsux**: chatgpt var levo ne uygulaması ya
+- `17:00:25` **MuhalifTurtle**: ulan ayda 50k ya ben bebek gibi geçi
+- `17:00:29` **tYwzz**: kanki tek basımayım hafta ıcı gıremıyorum calısıyorum bi hafta sonu var pre falan cekmedım daha eğer lvl kasıcak birilerini bulursam yanıma arkadas hafta sonu kasacam
+- `17:00:32` **Tehequ**: mealbird olabilir mi abi @levo
+- `17:00:36` **MuhalifTurtle**: 50k ya bir kişi bebek gibi yaşar
+- `17:00:39` **oktay11**: salça makarna yumurta girince sistemin çökme hızı :D
+- `17:00:41` **Moogiee**: ismi ne uygulamanın ya da senin dediğin şeyin reis yeni girdim yayına
+- `17:00:41` **pNk4ize**: ben fona atıp birikim yaptım
+- `17:00:42` **amasra**: 50 bin liraya paşa paşa yaşar ben evliyim 1 çocuk var asgari ücrete yaşıyorum evde kira başka da gelirim yok
+- `17:00:44` **Troyce**: teşekkür ederim cansınız
+- `17:00:44` **Chadorn**: 50k ya yaşar da para biriktiremez
+- `17:00:47` **Mcy20211**: o geçinme işini knightta degılde Rise da yaparsın
+- `17:00:51` **Ziyaann**: @PaladinLucie knk uygulamayı kurdum aldıgın mamanın adı ne tam
+- `17:00:54` **Tehequ**: [emote:5748086:collectiblesPLEASE]
+- `17:00:57` **sergenYalcnn**: Para ile basılan pot var
+- `17:00:59` **theDuQQ**: 50K ya sadece yaşarsın hiç bir şey sahibi olamadan
+- `17:01:00` **serserikurbaga**: yanında x e bas sürekli
+- `17:01:01` **MuhalifTurtle**: allah yardımcın olsun kral
+- `17:01:02` **theMuratB**: Levo bi soru sorucam priestle can botu bassam satılır mı kar edilir mi var mı bi bilgin
+- `17:01:05` **Kubilay23**: levo bus ve trina için slot söyler misn reis
+- `17:01:07` **Davsux**: levo o programa gerek yok chatgpt aynısını yapıyor
+- `17:01:08` **YUG10H96**: parasız yaşayacaksak sabah yumurta akşam makarna bol bol tost bıttı bıttı :)
+- `17:01:11` **Gloriavz**: Zeytinköyden selamlar
+- `17:01:15` **seroook24**: h den yap
+- `17:01:17` **Troyce**: [emote:5748101:collectiblesTriSad]
+- `17:01:17` **amasra**: eyv reis
+- `17:01:23` **seroook24**: h den clan join enterenter
+- `17:01:24` **Nekosdera**: dogru bu arada her gun un lapası yese yasar evıde yozgatta fılan olursa
+- `17:01:26` **bodynighttt**: şu an isilion kesmek zormu pelerin almak zormu levo reis ?
+- `17:01:27` **Gebboi**: troll seçili olduğu için olabilir Levo
+- `17:01:28` **caraxesthebloodwyrm**: chatgpt nasıl yapcak
+- `17:01:29` **61mm61**: levo abi atack warior dizsem kac param gider tahmini bütcem 50bin tl
+- `17:01:32` **Turkengefahr**: [emote:5748031:collectibleswideKEKW]
+- `17:01:39` **Tehequ**: mealbird olabilir mi abi baktınız mı
+- `17:01:41` **Chadorn**: chatgbt market fiyatını çekemez ki
+- `17:01:44` **bodynighttt**: şu an isilion kesmek zormu pelerin almak zormu levo reis ?
+- `17:01:44` **khanem**: claude en yüksek sürümü her boku yapıyor bu arada
+- `17:01:45` **Troyce**: [emote:5748123:collectiblespepeJAM]
+- `17:01:46` **muser06**: @amasra Nasıl yaa ben bekarım 40binle geçinemiyom ev kira
+- `17:01:47` **JartiyerliJanna**: niye kankam ben 50 k alıyorum gecen ay 700 k ya motor aldım
+- `17:01:47` **theVuqe**: yok be max 1 haftalık iş
+- `17:01:48` **ozreborn**: gpt gemini götten sallıyo biraz o işlerde fiyatları alamaz yani
+- `17:01:51` **Afro214**: 80 gelmeden dizme ya çöp 70 cap inde warrior
+- `17:01:53` **0psimath**: istanbul'da kirada yaşarsan zor
+- `17:01:53` **serserikurbaga**: Tabi o hale gelene kadar chatgpt 3. gün pırasayı götüne sokturtur sapıtır
+- `17:01:56` **MuhalifTurtle**: knk ver bana ayda 50k düzenli izmir de 20k kira verir 30k ile gül gibi yaşarım bak 1 kişi ama
+- `17:02:02` **bodynighttt**: şu an isilion kesmek zormu pelerin almak zormu levo reis ?
+- `17:02:02` **KutupPrensi**: [emote:37226:KEKW]
+- `17:02:05` **batuhanzd**: [emote:5747871:collectiblesPondering]
+- `17:02:06` **theVuqe**: onlar para vermez reklama
+- `17:02:08` **Nuxeus**: levo carı kaca satıon
+- `17:02:15` **amasra**: 2 yıldır ayağıma çorap bile almıyorum canım çikolata çekiyor almıyorum öyle geçiniliyor
+- `17:02:17` **Wholydan**: rise da 2 arkadaş farm için oynasa 2 bp mi daha mantıklı olur 2 archer mı
+- `17:02:18` **DaiZelomoN**: ekmek çıktı
+- `17:02:19` **Bothu**: haftalık bakiye kaç para olucak abi sınırsız mı xd
+- `17:02:21` **A_K_A_Kenzei**: @levo aynısının çar dizen versiyonunu yapsın biri bütçe yazalım item ayarlasın [emote:37226:KEKW]
+- `17:02:25` **SerooDgn**: knighttakiler 1 yıldız verme ihtimali nedir aısjdasıd
+- `17:02:29` **bodynighttt**: şu an isilion kesmek zormu pelerin almak zormu levo reis ?
+- `17:02:30` **serserikurbaga**: Levo nereye dokunuyon
+- `17:02:31` **Formaldehit**: bugün 600k dün 500dü :D
+- `17:02:33` **Nekosdera**: sadece gülerim :D söz bir gün birine böyle 50k verecek maddı durumum olursa senı bulucam
+- `17:02:35` **MuhalifTurtle**: kral istanbulun ak o şehirde yaşanır mı ya
+- `17:02:36` **muser06**: @amasra Allah yardımcın olsun kral
+- `17:02:37` **scmoonly**: çarı satıyorsan bırakmaya hazırsın demek :D
+- `17:02:37` **sves**: 2 pazarcı
+- `17:02:43` **dreuu07**: abi 80 cap diyoda herkes 80 apdede mageler çook güçlü değilmi yanlısmı hatırlıyorm
+- `17:02:44` **Nuxeus**: yani almayı düşünürüm ama cok pahalı geliyor nedense :D
+- `17:02:45` **goozteke**: canım çekti ne güzel kaşıdın götüne
+- `17:02:47` **A_K_A_Kenzei**: [emote:37226:KEKW]
+- `17:02:48` **Yanc24K**: Levom kadir i , 1 v 1 de alır mısın ? :D:D
+- `17:02:48` **uh70**: ahahahah
+- `17:02:48` **amasra**: amin cümlemize
+- `17:02:49` **Formaldehit**: [emote:5747887:collectiblesICANT]
+- `17:02:49` **RinneTensei**: [emote:37226:KEKW]
+- `17:02:49` **Muucahit**: [emote:5748042:collectiblesAAAA]
+- `17:02:50` **Levigesis**: [emote:6316000:collectiblesCatDracular]
+- `17:02:52` **tYwzz**: [emote:37226:KEKW]
+- `17:02:52` **batuhanzd**: [emote:37225:KEKLEO]
+- `17:02:53` **khanem**: analizciler geldi
+- `17:02:54` **Engoo**: [emote:3247049:engoouyy]
+- `17:02:55` **amasra**: [emote:5748031:collectibleswideKEKW]
+- `17:02:55` **fenyrope**: tabi patlattı lunayı sıra rise da xD
+- `17:02:59` **Prizmatikk**: hahahahhaaa
+- `17:02:59` **emiryildiriw**: 10 liraya bu aracı terk eder gideirm
+- `17:03:01` **RinneTensei**: hesaplaylaım
+- `17:03:03` **ichSwetLana**: [emote:5756616:DanceDance]
+- `17:03:03` **Eqwa11**: hemen bırak gitmezsin demi acc işleri felan hallederi,z asdasdasdasda
+- `17:03:04` **ISYLVESTERSTALLONEI**: AS:Dasfkjhsdf
+- `17:03:04` **theVuqe**: demek ki ciddi değil
+- `17:03:09` **mustafa06788**: abi senin bu sesini değiştirerek okuduğun yorumları önceden sezip bunu yapmanı beklemek cok eglenceli
+- `17:03:11` **Formaldehit**: mprec çok pahalı geldi bana
+- `17:03:12` **OzbiBTW**: bu çarda pahalı olsun mk :D
+- `17:03:20` **IJAMESFRANCO**: 80 cap geldi mi asas tadından yenmez Cp ile adam tekleme işi çok sarar
+- `17:03:24` **Denizovski**: abi mikrofona çok yaklaşıyorsun tahrik oluyorum yapma
+- `17:03:28` **Cengizhan_By**: tw ne atıyor levo yeni geldim kaçırmış olabilirim iyi yayınlar bu arada
+- `17:03:31` **KATIKSIZHAYVAN**: önümüzdeki hafta 80 cap ve +9 gelir gibi
+- `17:03:32` **ISYLVESTERSTALLONEI**: sizene ister oynar ister satar siz char alıp satarken levoya mı soruyonuz ?
+- `17:03:37` **Okii7y**: mp rec bile var farm da atıyor
+- `17:03:38` **Fizyoterapisttt**: tofaş takas var mı ???
+- `17:03:40` **Nekosdera**: tam bı farm canavarı dıye pazarlayak bu charı
+- `17:03:40` **tYwzz**: WB TS
+- `17:03:41` **Azizzooo**: 250 demistin levoo
+- `17:03:42` **RinneTensei**: 6k dolar
+- `17:03:46` **ErquT1st**: 20 ver
+- `17:03:47` **bodynighttt**: şu an isilion kesmek zormu pelerin almak zormu levo reis ?
+- `17:03:47` **MuhalifTurtle**: abartıyorsun kral bak benim kuzenim kız arkadaşı ile ayrı evde 2 asgari ücret ile 24k kiraları var izmirin kötü denilmeyecek yerinde bornovada gayet iyi yaşıyorlar
+- `17:03:49` **Engoo**: silahpara ex ya da hepa oldugunda farklı parlama animasyonu yapsalar keske dıştan anlaşılsa
+- `17:03:50` **mustafa06788**: abi senin bu sesini değiştirerek okuduğun yorumları önceden sezip bunu yapmanı beklemek cok eglenceli :D
+- `17:03:50` **theVuqe**: farmda iyi para dönüyor fiyatı arttı
+- `17:03:52` **oz4n3952**: sınırsız pus diye bir şey mi var oyunda
+- `17:03:53` **Vefa45**: 15 ocakta rise a gelicen dimi levo
+- `17:03:53` **tolgakavas**: farm canavarı çar daha ne olsun 300 ideal
+- `17:03:55` **HollywoodMMO**: iyi yayınlar levent bey
+- `17:03:57` **MiraccDemir**: levo sende fazladan aodex falan varmış satar mısın bana 2 lemeyecek tdedi taso @levo zaten benden almıştın
+- `17:03:57` **Yanc24K**: 6bin$ kanka çok degil
+- `17:03:58` **kekw4206931**: az değil mi sanki eskiden milyonluk 2 milyonluk falan çarlar vardı?
+- `17:04:00` **Azizzooo**: 200e anlastik gibi levo
+- `17:04:01` **kenanderebey**: [emote:1730754:emojiAwake]
+- `17:04:05` **Nuxeus**: 300 kalın gelir reis teşekkür ederim
+- `17:04:09` **bodynighttt**: şu an isilion kesmek zormu pelerin almak zormu levo reis ?
+- `17:04:09` **kenanderebey**: sen demi farma düştün
+- `17:04:11` **Gkhntpz17**: cz ırk kaynıyor levom bi el at :)
+- `17:04:12` **Yasindursun101**: abi video izlesek ya
+- `17:04:13` **Freezop12**: farmdan ne kadar topladık kral yayına yeni geldim de
+- `17:04:17` **hooliagun**: selamun aleykum
+- `17:04:20` **amasra**: kaç kalın gelmez agam
+- `17:04:21` **JannKee**: !tft
+- `17:04:22` **BotRix**: TFT TAKIMI KURDUM KATILMAK İÇİN https://tr.tftclubs.teamfighttactics.leagueoflegends.com/club/bigd-1 takıma katılıp görevleri yaptıkça ödüller kazanıyoruz ve lig yükseldikçe özel tasarım t-shirtler ve challenger seviyesine ulaşırsak da özel Riot Ceketi geliyor lets gooo.
+- `17:04:28` **Davsux**: knight online veda
+- `17:04:32` **calamarsa**: satılık 8 shard chitin falan varmı @levo
+- `17:04:35` **MiraccDemir**: @levo benden almıştı nzaten hatırlıyorsan aynı paraya geri alalım olur mu
+- `17:04:36` **platoon0x**: daha item koymaya gerek yok rise gelince alt f4 zaten
+- `17:04:36` **tYwzz**: Taso nerde yaa ?
+- `17:04:44` **sacred36**: Slotu kaça bırakırsın Levo
+- `17:04:45` **Levent92**: bu kickte senin kanalda takip ettiğinde ilk 120 dakika bişey yazamıyorsun o 120 dakika bitince bir de 1 gün gene beklemek gerekiyor sen mi öyle yaptın ayarları levo
+- `17:05:04` **bodynighttt**: şu an isilion kesmek zormu pelerin almak zormu levo reis ?
+- `17:05:20` **mmert92**: çekiliş ne zman yapıcaz
+- `17:05:27` **x_rayy**: Farm yayını için teşekkürler Levo
+- `17:05:27` **ozreborn**: glave attı kaç k pazarda şu an
+- `17:05:46` **vnlnt**: senin çar harbi, serronun çardan iyi görünüyor
+- `17:05:47` **agloTades**: Levo nasılsın iyi yayınlar
+- `17:05:50` **KenzeiZ**: Normaldir
+- `17:05:50` **oktay11**: para etmiyor
+- `17:05:52` **Babatorrik**: seni ne zamandır takip ettiğimi görebiliyormuyum
+- `17:05:58` **mal_adam1**: !TFT
+- `17:05:58` **BotRix**: TFT TAKIMI KURDUM KATILMAK İÇİN https://tr.tftclubs.teamfighttactics.leagueoflegends.com/club/bigd-1 takıma katılıp görevleri yaptıkça ödüller kazanıyoruz ve lig yükseldikçe özel tasarım t-shirtler ve challenger seviyesine ulaşırsak da özel Riot Ceketi geliyor lets gooo.
+- `17:06:01` **takmaxkafana**: [emote:5747996:collectiblesGoldenKEKW]
+- `17:06:02` **Chadorn**: Levo knighta başlamak 6000 tl vs. Rise da kaç tl ye başlanır sence
+- `17:06:03` **Tehequ**: Buranın ve troll'ün wb, ts hesabına göre hangisi daha avantajlı abi burası wb zor atıyor galiba ortalama da?
+- `17:06:04` **zethDwnage**: ben de yeni açtım ama twitchden takip ediyordum :))
+- `17:06:05` **Oguz1635**: hiç yazmadan yıllardır izleyenler var ben gibi
+- `17:06:09` **lerony0606**: levo charı değilde gel cz de slotları satalım koruma garantili :DDD
+- `17:06:13` **ShawtyBeko**: burası ne atıyor ?
+- `17:06:15` **burakktezcan**: [emote:6406294:collectiblesCigAro]
+- `17:06:16` **ozreborn**: evil wizard farmı nasıl şu an mageyle
+- `17:06:16` **Cengizhan_By**: sıradaki hedef nedir levo item olarak reis
+- `17:06:17` **sacred36**: slotu kaça bırakırsın Levocan
+- `17:06:20` **TheRigby8**: abone olsun hemen yazaabilsin
+- `17:06:21` **p4radoks**: 10 senede 10 defa yazdık nerdeyse chat e 1 gün de dayanılır ya
+- `17:06:26` **Levent92**: twitchte yayın yapıyorsun diye burda hesap açmamıstım burda açınca mecbur burda yeni açtım hesap
+- `17:06:26` **Loxanthe**: mitril set geldiğinde ne yapacan
+- `17:06:30` **Babatorrik**: LEVO SENİ NE ZAMANDIR TAKİP ETTİĞİMİ GÖREBİLİYORMUYUM
+- `17:06:33` **ArrienX**: aha gta kazandım :D
+- `17:06:36` **OgeVius**: olan benim levocoinlere oldu antreman için biriktiriyordum..
+- `17:06:41` **FurkyyTR**: daha sabah pazartesi günü gibiydi, şimdi cuma gününe giricez. Günler o kadar hızlı geçiyor ki anlayamıyorum.
+- `17:06:44` **Berkoof**: Takip ediliyor 2 Haz 2024
+- `17:06:46` **HollywoodMMO**: benna pacam
+- `17:06:55` **DrMiko341**: sg 3 slot kapatsanz burda durmaktan ıyı degılmı
+- `17:06:55` **IJAMESFRANCO**: eski sistem Rebirth sistemi gelse güzel olur reb bastığın sheller parlasa düz olanlar parlamasa
+- `17:06:57` **Sueza7**: mytril görmeden oyun gg :D
+- `17:06:58` **dreuu07**: altardaki gibi reb16 giga tarzı bişey denenirmi gereksiz masrafmı olur
+- `17:06:59` **xxs_extraextrasmall**: bence rise online oynarsın
+- `17:07:00` **abibulucaonlarig**: sa abi iyi yayınlar
+- `17:07:01` **Babatorrik**: 2024 den berimi
+- `17:07:02` **mcanozbuluc**: def ne kadar fark ediyor levom Shell ile arası da
+- `17:07:05` **Sultanter**: tasonun char ne kadar eder acaba
+- `17:07:06` **serserikurbaga**: Levo hayatın boyunca 1 tek mmorpg oynayacaksın deseler hangisini seçerdin başka oyun yok mmorpg
+- `17:07:07` **lerony0606**: levo charı değilde cz slotları satalım koruma garantili :D
+- `17:07:08` **gongaonfire**: şimdi kadydederler hani warrior oynicaktın diye asas oynasna 83te
+- `17:07:12` **insunx**: levo wb nin range fazla ya sağ ele takınca diğer elede dagger takınca range uzuyormu ?
+- `17:07:14` **Jhaloss**: slotlara gidince dc oluyoruz bu nedir
+- `17:07:15` **Oguz1635**: !watchtime
+- `17:07:16` **tYwzz**: SG ne atıyor kral denediler hiç drop alamadılar
+- `17:07:16` **Berkoof**: nickinin üstüne tıkla gözüküyor
+- `17:07:17` **Cengizhan_By**: !item
+- `17:07:17` **BotRix**: 8 shell göğüs chitin set +8 hepa shard ve fs +8 +1 eme +2 re +1 aod +1 elf belt old rol iron belt
+- `17:07:21` **supeltura35**: !followage
+- `17:07:22` **ozreborn**: reis 80 gelince bp farmı denemez miyiz sıfırdan farmer serisi gibi
+- `17:07:27` **Berkoof**: [emote:5792743:Zetsuaasinema]
+- `17:07:28` **iwannn59**: levent baba gta 6 hediye edermisin cocuguma cok istiyorda :D
+- `17:07:28` **moldedredbeard**: 80 LWL GELİYORMUS HAFTAYA DOĞRUMU ?
+- `17:07:35` **Chadorn**: Levo Knightta sa demek 6000 tl . Rise'a başlamak kaç tl tutar sence
+- `17:07:42` **Mizoteist**: uzuyor
+- `17:07:45` **xxs_extraextrasmall**: aynı knk
+- `17:07:47` **Cengizhan_By**: LEVO tahmini 83 lv ne zaman gelir ne kadar sürer daha bu 70 lv olayı?
+- `17:07:47` **verabim**: sağ sol farketmıyo uzuyo yine
+- `17:07:50` **fb631792**: [emote:6406300:collectiblesMoney]
+- `17:07:50` **platoon0x**: bugdu o sol elin range vermesi
+- `17:07:50` **Mizoteist**: ana elde uzuyor
+- `17:07:52` **CMRYS**: @ArrienX 10 saat izleme kutusundan mı 3 saatlikten mi attı
+- `17:07:54` **ArrienX**: ne oynayacağına göre değişir
+- `17:07:58` **MKXCIV**: warriora wb takınca çok saçma fazla vuruyor
+- `17:08:02` **wannabe3**: RİSEDA PREMİUM FİYATLARI KO GGİBİ Mİ
+- `17:08:05` **TurkishNomad**: Yüzlerce binlerce koxper dururken sadece pazar yapan benim pazardaki 1 charımı banlamışlar ticketlara da bakmıyorlar? Dün gece ban yiyen oldu mu
+- `17:08:05` **OgeVius**: nerede sikimdirik şey var onu fixliyorlar zaten aq
+- `17:08:09` **Totti1903**: 1.5k Complete pre var
+- `17:08:11` **MarsUuxD**: akıyor amk
+- `17:08:13` **Afro214**: abi rise geçtiğinizde uskoyu salmış olursunuz muhtemelen değil mi ?
+- `17:08:13` **TurkOgluTurk34**: oha
+- `17:08:15` **embik**: minor basmayı bıraksan daga mantıklı değil mi mana pot daha pahalı oluyo farmdan
+- `17:08:15` **Gebboi**: ez 45m xd
+- `17:08:16` **FurkyyTR**: bugün iskender yiyeceğiz
+- `17:08:17` **Okii7y**: knightta farm atarsan rise kadar beleşe gelir
+- `17:08:18` **ozreborn**: rise a ilk defa başlicam mage açıp tek başıma keyifli olur mu acaba sıfırdan çar kasması. Para kazanma derdim falan yok dümdüz keyif almalık
+- `17:08:19` **sves**: ne kadar ki wb
+- `17:08:19` **PercyLeonard**: wb ne kadar
+- `17:08:24` **Berkoof**: [emote:5748012:collectiblesNOWAYING]
+- `17:08:24` **dddoflamingo**: 8 e basıyomuyuz levo
+- `17:08:26` **RedHotTokatPeppers**: zurnayı hak ettik mi
+- `17:08:26` **Rondoprime**: server başına bi 6700lük cash çekmek gerekiyor eksiksiz girmek istiyosan
+- `17:08:28` **TurkOgluTurk34**: [emote:37226:KEKW]
+- `17:08:29` **FrankLloydWright**: hani saate 1 tane atıyordu
+- `17:08:29` **dreuu07**: 2 çarda trolleri alsa :D
+- `17:08:29` **ANONIMUZ**: [emote:5748000:collectiblesGoldenKEKLEO]
+- `17:08:30` **Formaldehit**: [emote:5747887:collectiblesICANT]
+- `17:08:30` **Muucahit**: [emote:37226:KEKW]
+- `17:08:31` **byeddy14**: sağdan İtem kısmına tiklada sadece düşenleri görelim istersen levo
+- `17:08:32` **Blaenex**: yıllardır izliyorum belki bunu çok duydun ama senin gibi delikanlı bir arkadaşım olsun isterdim iyi adamsın vesselam ailenle mutluluklar kardesim
+- `17:08:32` **Gebboi**: [emote:37226:KEKW]
+- `17:08:33` **RinneTensei**: asdkhjaklsjdhasıuhdas
+- `17:08:34` **ArrienX**: sunsed case den
+- `17:08:35` **Cengizhan_By**: [emote:37232:PeepoClap]
+- `17:08:35` **Anubul**: 3 3
+- `17:08:35` **amasra**: [emote:5748031:collectibleswideKEKW]
+- `17:08:36` **verabim**: 4m buy dan alabilirm wb lreinizi
+- `17:08:38` **UgurKardas037**: :D
+- `17:08:39` **TurkOgluTurk34**: KARIN TOKLUĞUNA İÇERİK İÇİN [emote:37226:KEKW]
+- `17:08:39` **ozreborn**: Sefa teyakkuzda hasdhfah kapitalistimdir o benim
+- `17:08:39` **Muucahit**: sefa çözmüş işi
+- `17:08:39` **bilge71**: sayma işini kapattılar mı servere tıklıyorum sayı gelmiyor
+- `17:08:41` **Gebboi**: [emote:5748033:collectibleswideVIBE]
+- `17:08:48` **gongaonfire**: yeni set nasıl levom
+- `17:08:48` **Berkoof**: [emote:5748000:collectiblesGoldenKEKLEO]
+- `17:08:48` **Formaldehit**: 10m ediyosa levo toplasın basar :D
+- `17:08:49` **MarsUuxD**: şu slottan tam 18 saat wb almadıgımı biliyorum ben
+- `17:08:53` **myzRR**: full + full scler ile birlikte 4 k falan sanırım
+- `17:08:53` **calamarsa**: SELL// WARRIOR +8 DON VE KAFALIK // OLD ROC---- OLD AMULET OF STR8ç s
+- `17:08:57` **Totti1903**: Keyif istiyorsan mage alma solo zindan vs dönemezsin görevler zor olur bence asas aç
+- `17:08:57` **TurkOgluTurk34**: [emote:5748018:collectiblesWideGooseJAM]
+- `17:08:59` **ozreborn**: REİS FARKINDA hadsfh
+- `17:09:02` **Berkoof**: 3 pt ks geliyoruz Levo Kappa
+- `17:09:04` **Cengizhan_By**: 83 lv comp ne zaman gelir sence LEVO
+- `17:09:07` **Dum_4n**: Bu sebepsiz yere banlanma işleri var bunla alakalı konuşuldu mu genie de farm karakterim banlanmış
+- `17:09:11` **ceditli553**: mümkün değil
+- `17:09:11` **amasra**: 20-30 tane wb biriktirip 8 basmak lazım
+- `17:09:13` **TurkOgluTurk34**: 18 saat slotu mu izledin
+- `17:09:14` **MarsUuxD**: yeminederim ama sonra bi açıldı arka arkaya attı ful
+- `17:09:19` **iwannn59**: levent baba gta6 hediye edermisin ?
+- `17:09:19` **hedoman1**: isilion ne zaman kesiyoruz kanka
+- `17:09:19` **justlove077**: levo elinde olsa bu oyunda değiştireceğin ilk şey ne olurdu
+- `17:09:21` **isominati**: large breaker +4 7 fabricle dönüp 18 saatte 100 kere öldüysen normal knk
+- `17:09:21` **KenzeiZ**: Abart birde Feriha xd
+- `17:09:22` **Kickhesabi**: [emote:5747953:collectiblesLieMeter]
+- `17:09:22` **verabim**: izliyerek almaya çalışmış glaiba arkadaş uzaktan tw lere bakmış alamamış 18saat .d
+- `17:09:23` **SekVeBuzlu**: seroya glave de geldi
+- `17:09:28` **pNk4ize**: çöp ts falan atmıyor heralde
+- `17:09:29` **ozreborn**: reis magenin alan skilleriyle dönme işi çok keyif veriyor bana rise da harpy türevi akacak bi şey yok mudur
+- `17:09:30` **MarsUuxD**: yok olm 8 çarım vardı
+- `17:09:32` **TurkishNomad**: Pazarda oturan pazar charım banlanmış benim de :D
+- `17:09:35` **Mynraw**: gm biraz da diğer slotlara dağıt [emote:5747853:collectiblesBASED]
+- `17:09:36` **MrKEROOO**: 18 saat worm kesse weapon breaker atar. Boş yaptı :İD
+- `17:09:43` **Totti1903**: var var onlar da çok sağlam dizmek lazım
+- `17:09:43` **isominati**: imkansız kanka
+- `17:09:45` **Dum_4n**: garip valla anlamadım
+- `17:09:56` **ozreborn**: eyv kral bi denicez o zaman
+- `17:10:00` **doguukan**: doğru
+- `17:10:01` **platoon0x**: doğru evet
+- `17:10:01` **Pwnerd**: doğru bu
+- `17:10:01` **Gebboi**: doğru
+- `17:10:03` **TurkOgluTurk34**: [emote:5748018:collectiblesWideGooseJAM]
+- `17:10:03` **kusursuzcinayet**: !TFT
+- `17:10:03` **BotRix**: TFT TAKIMI KURDUM KATILMAK İÇİN https://tr.tftclubs.teamfighttactics.leagueoflegends.com/club/bigd-1 takıma katılıp görevleri yaptıkça ödüller kazanıyoruz ve lig yükseldikçe özel tasarım t-shirtler ve challenger seviyesine ulaşırsak da özel Riot Ceketi geliyor lets gooo.
+- `17:10:04` **AnatolianFPS**: dogru
+- `17:10:04` **BcgPc**: hurafe değil
+- `17:10:05` **x_rayy**: Doğru
+- `17:10:06` **xxs_extraextrasmall**: hurafe değil
+- `17:10:08` **JackOnAir**: hurafe değil
+- `17:10:08` **MaesONE**: hurafe değil ki 20 yıllık şey
+- `17:10:08` **doguukan**: doğru
+- `17:10:08` **MiraccDemir**: Doğru
+- `17:10:08` **Formaldehit**: yani seed
+- `17:10:09` **gnns**: çıkmıyor sende de çıkmadı ya levo
+- `17:10:10` **zechsein**: evet doğru
+- `17:10:10` **viskivodkaa**: dogru zaten
+- `17:10:10` **PLayerOlgunKeLeS**: hurafe değil gerçek
+- `17:10:14` **BlackSheep60**: doğru worm kesince çıkıyor yoksa çıkmıyor
+- `17:10:17` **Dotaist**: doğru çocuk ilk wormu kesince çıkıyor
+- `17:10:18` **MarsUuxD**: kank atmadı işte amk full dönüyordum ben zeroda burayı wariorlarla ama sabah olunca arka arkaya deli gibi atmaya başladı
+- `17:10:19` **gnns**: en hiç worm kesmedim mi ya dedin
+- `17:10:20` **rushifaofficial**: ne faydası var :D
+- `17:10:22` **RinneTensei**: hiç çıkmıyomuş
+- `17:10:22` **doguukan**: doğru bu arada
+- `17:10:24` **swinker**: hurafe değil bu reel
+- `17:10:25` **MedineDilencisii**: [emote:6406296:collectiblesSunsetRetro]
+- `17:10:29` **ozreborn**: ya o alert de gelsin tadı tuzudur oyunun
+- `17:10:30` **jawskel**: çocuğu wormun karnından kurtarıyorsun
+- `17:10:31` **Parhuto**: kapatılacagını bilmiyo mu acaba
+- `17:10:31` **xxs_extraextrasmall**: Worm'a vurmazsan Max oyunda olmuyor @abibulucaonlarig
+- `17:10:32` **Cengizhan_By**: lanet olası worm yemiş çocuğu kurtarıyosun ondan sonra full hayatında :D
+- `17:10:33` **MedineDilencisii**: hadi denedik
+- `17:10:35` **ceditli553**: hayatımızı değiştiren bir bilgi :D
+- `17:10:36` **emresama06**: doğru gelmiyo ben kesmedim
+- `17:10:36` **ANONIMUZ**: sağ alttaki alerti diyon anladım
+- `17:10:36` **gnns**: levo sen de yaptınn
+- `17:10:37` **AwenGERS**: ilk char kurdugunda girişte çıkmıyomuydu
+- `17:10:37` **Lprha**: yalan aq char açınca 5 dk bekle çocuk çıkıyor
+- `17:10:39` **CemmKayaaa**: çocuk kapatılıyo kanka niye öyle bişe yapasın ki :D
+- `17:10:41` **Degisik1**: doğru cıkmıyor
+- `17:10:41` **sideluv**: asdjnsajndjasdnassadas
+- `17:10:42` **iamhtt**: 25 yıllık oyunun koyduğu easter egg'e bak ya @levo
+- `17:10:42` **SharL0**: derde bak ak
+- `17:10:42` **ErquT1st**: Gereksiz bilgilerde bugün
+- `17:10:44` **enexius**: [emote:37226:KEKW]
+- `17:10:45` **Bothu**: peki partideyken biri vurursa geliyo mu buda araştırılsın
+- `17:10:45` **pNk4ize**: benim civciv hesabım vardı yıllarca sakladım sonra civcivlik gitti dimi şu an o hesabı bulsam bile civciv olmaz dimi
+- `17:10:46` **TurkishNomad**: Gelmiyor evet sağ üstte sarı görev sabit duruyor worm kesmedikçe
+- `17:10:54` **Degisik1**: prininkini yeni açtım daha
+- `17:10:55` **RinneTensei**: worme vurmadan da nasıl oynadın yaw
+- `17:10:57` **Mynraw**: levom hepsini istiyor ama hepsini
+- `17:10:57` **Fegolfin**: konu değiştirme hızı
+- `17:10:57` **MiraccDemir**: geliyom ben +1 klle trole geçelim
+- `17:10:58` **Gorgoll**: sklmedi reis konuyu hahah
+- `17:11:03` **sideluv**: pokesi worma vurmuş kavga çıkartmış yardı amk
+- `17:11:05` **RoronoaZoro07**: levo mafyalaşma yolunda emin adımlarlar ilerliyor troll mafyası levo :D
+- `17:11:06` **xxs_extraextrasmall**: @pNk4ize civcivlik aldıysan duruyordu
+- `17:11:07` **shadowejder**: okçu tek yeter
+- `17:11:10` **myzRR**: o hesap silinmiştir aga emin ol
+- `17:11:10` **Makness**: levo sıkıldı burdan gezesi var :D
+- `17:11:13` **srazg0w**: keselim
+- `17:11:16` **amasra**: [emote:6406323:collectiblesPeepoGangster]
+- `17:11:25` **MiraccDemir**: geliyorum ben
+- `17:11:28` **theVuqe**: okçu olsa olurdu da asasla gereksiz bence
+- `17:11:31` **bulldozer94**: troll mafyası 😂
+- `17:11:32` **pNk4ize**: beramustaydı ama hiçbir şey hatırlamıyorum kdasl
+- `17:11:33` **Cengizhan_By**: ne kadar gb kastınız
+- `17:11:33` **emree231**: seri dönmez ama
+- `17:11:36` **bedovski**: bi darkmare patlar
+- `17:11:38` **RinneTensei**: alkdsjaslkdjsalkdjasd
+- `17:11:39` **enexius**: [emote:37226:KEKW]
+- `17:11:40` **Fostuqfa**: [emote:37226:KEKW]
+- `17:11:41` **xSqueeZZy**: [emote:5747996:collectiblesGoldenKEKW]
+- `17:11:42` **TurkOgluTurk34**: [emote:37226:KEKW]
+- `17:11:43` **1Hektor1**: 0 a 0 dönüyor şuan slot mob öldüğünde direkt yenisi doğuyor
+- `17:11:43` **susarmisin**: [emote:37226:KEKW]
+- `17:11:43` **AhmtMrvn**: 80 ne zaman gelecek her hangi bir bilgi var mı chat ?
+- `17:11:44` **ANONIMUZ**: [emote:37226:KEKW]
+- `17:11:44` **y0reLL**: [emote:5747887:collectiblesICANT]
+- `17:11:46` **ozreborn**: onlar da haklı gibi biraz reis hasdhfashdf
+- `17:11:46` **AlgernooNn**: çök çökk siktiret
+- `17:11:50` **MarsUuxD**: ama o 18 saat içinde hep glave attı 0 wb ama full glave attı
+- `17:11:50` **JRwizaRd**: [emote:5747996:collectiblesGoldenKEKW]
+- `17:11:54` **Cemonidas**: Levo Farm işine girse 20 yıllık farmerım diyen adamdan fazla kazanır kafa zehir maşallah
+- `17:11:59` **KenzeiZ**: Slotların efendisi
+- `17:12:02` **amasra**: forum da konu açarlarsa şaşırmam slot mafyası levo diye
+- `17:12:04` **kavaracishey**: DM nasıl olur levo
+- `17:12:05` **Babush1606**: tam bir lokal firma müdürüne döndü :D
+- `17:12:05` **RinneTensei**: 70de db oynanır
+- `17:12:10` **ANL_34**: hangi hayat
+- `17:12:13` **VivaLaVidaCrypto**: pirist
+- `17:12:14` **sovalye117**: knight oynamam anlamam ama sarıyo senden izlemesi xd
+- `17:12:18` **ArcheLeus**: LEVO Rise geçmeyi düşünüyor musun
+- `17:12:20` **ShaFUCK**: heal 60 vercen bı kere
+- `17:12:22` **p4radoks**: 70 metasında ne priesti kafayı mı yemiş
+- `17:12:25` **RinneTensei**: tor aççan 10k aççan işte
+- `17:12:25` **xxs_extraextrasmall**: Levo aslında böyle 8 kişi farm yapabilir ama herkes 8 pc yapma derdinde
+- `17:12:26` **faxich**: ne kasıyoz biz burda sımdı
+- `17:12:30` **Cemonidas**: Levo dark mare dönemez misiniz
+- `17:12:35` **FurkyyTR**: [emote:5747996:collectiblesGoldenKEKW]
+- `17:12:36` **Azizzooo**: qweqwe
+- `17:12:38` **zombie_ee**: bi bitmediniz hı a.. diye girecek şimdi [emote:37226:KEKW]
+- `17:12:42` **konusamamsadecezeitnot**: [emote:5747887:collectiblesICANT]
+- `17:12:43` **y0reLL**: [emote:5747887:collectiblesICANT]
+- `17:12:44` **stonebreakerr**: [emote:5748018:collectiblesWideGooseJAM]
+- `17:12:46` **Kahire**: [emote:37226:KEKW]
+- `17:12:47` **TheSultaNn**: yok yaaw
+- `17:12:48` **rushifaofficial**: helis yokken bp bile oynanmaz :D
+- `17:12:48` **Dum_4n**: xd
+- `17:12:48` **juzkes**: int atağı 70 de oynamasın
+- `17:12:48` **Azizzooo**: [emote:37226:KEKW]
+- `17:12:50` **Troyce**: 10 damage
+- `17:12:52` **RinneTensei**: inti nabacan reis ya oynanmaz ki o
+- `17:12:53` **XAN_WOX_MJR_WiC_IMR_CLX**: int atack ne la
+- `17:12:58` **Bananaa2**: 250int
+- `17:12:59` **Evohesss**: seni farm atarken görmek ::D milattan önce video gibi 360p :D
+- `17:13:01` **y0reLL**: 72 olmadan int oynanmaz
+- `17:13:06` **JRwizaRd**: Google'a Youtube'a yazsan çıkar zaten
+- `17:13:06` **AREN_1**: ❄️
+- `17:13:10` **EerceE**: BamGüm :D:D
+- `17:13:11` **theduraann**: levo knight ile ilgili bildiğin en absürt bilgi ne acaba :)
+- `17:13:13` **ryniesta**: İTEM
+- `17:13:14` **p4radoks**: int bp nin hp olmuyor ki lupus hammer - trial gelmeden o iş yaş bayağa atak da yeterli değil 8 çitin yüzünden
+- `17:13:16` **Azizzooo**: eh iste
+- `17:13:19` **akifdacka**: sero pot basmıyor xd
+- `17:13:19` **xOliveRRx**: master 2 taş yiyor
+- `17:13:21` **RinneTensei**: int eziyet boşver oynama
+- `17:13:24` **dddoflamingo**: 62 kısmı hariç dogru
+- `17:13:25` **1Hektor1**: db olacak buffı dışardan yan charla alacak
+- `17:13:27` **Fuqara**: 62 taş istiyor
+- `17:13:27` **Bananaa2**: 107 atack 250int 57heal 60aura 3sprit 2master
+- `17:13:28` **4Jesse**: 62taşına çalışmada yanlış slotta kasıp
+- `17:13:31` **Dum_4n**: master 2 zarar yazar harsh'la falan vursun
+- `17:13:32` **p4radoks**: smite hammer harici item işe yaramaz o da çok pahalı 8 i
+- `17:13:38` **caglarFTW**: master 2 nin taşına sabancı yetşimez :d
+- `17:13:42` **TurkishNomad**: 51 - 51 - 43 - 43 vurucan 62 değil ama ap yetmiyor. 8 chitin set +7 smite ile tatlı oluyor
+- `17:13:49` **y0reLL**: ahahahahahahah yarıldım
+- `17:13:49` **KenzeiZ**: Levom sporu bıraktık mı
+- `17:13:52` **Cemonidas**: Levo dread mare dönseniz izlemesi de çok tatlı olur hep merak etmisimdir drobunu
+- `17:13:58` **Parex34**: atak barını açar mısın
+- `17:14:00` **Balbiyik**: Serro r atıyor sadece
+- `17:14:08` **PaladinLucie**: görev mace harika
+- `17:14:08` **viskivodkaa**: sero mana bıtmıs
+- `17:14:12` **BurakkStn**: aynen kral sana haber vermeeyı unuttu kusura bakma :D
+- `17:14:13` **Dum_4n**: high class silver bar shell türleri bes bus yan bus bol bol mana potu
+- `17:14:18` **Davsux**: levo poe 2 başlayınca ko yu unutursun çok sıkıcı şaun
+- `17:14:18` **Clumsu**: görev mace yeterli +6 olsa bile
+- `17:14:20` **zafergvn**: en güzeli genie farm
+- `17:14:22` **Degisik1**: 51-42-21
+- `17:14:23` **JartiyerliJanna**: 70 capte cok mantıklı değil int bp
+- `17:14:29` **serserikurbaga**: sero son 30dk farm parasını kesin
+- `17:14:29` **p4radoks**: 7 smite ile bu metada kurtarmaz levo ya. takı da alamayacak pahalı olacak bir de. kağıt gibi olacak o int bp
+- `17:14:37` **seco0o**: miraçıda trole yollayzlım
+- `17:14:46` **Emrea2**: İnt BP gerçekten test eden varmı harbı merak edıyorum su durumda nerede farmlanabılır heryer dolu
+- `17:14:50` **1Hektor1**: nmd klan isteği
+- `17:14:56` **zafergvn**: bu kickte abone olanların yorum yazarken simgesi farklı olmuyor sanırım
+- `17:14:59` **p4radoks**: int bp yapacak olan 6 ay sonra falan başlasın dizmeye item olur biraz smite lar piyasaya düşer vs
