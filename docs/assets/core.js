@@ -106,3 +106,40 @@ export function highlightHtml(text, query) {
   }
   return out + escapeHtml(text.slice(pos));
 }
+
+/**
+ * Bayt bütçeli LRU önbellek. `get` baytağırlığını yeniler (MRU),
+ * `set` bütçe aşıldığında en az kullanılanı bırakır; bütçe hiçbir şeye
+ * yetmezse tek öğe kuralı: yeni öğe yine de eklenir (diğerleri silinir).
+ * @param {{maxBytes: number}} options
+ * @returns {{get: (key: string) => any, set: (key: string, value: any, bytes: number) => void, totalBytes: number}}
+ */
+export function createByteCache({ maxBytes }) {
+  const store = new Map(); // insertion order = LRU sırası (eski → yeni)
+  let usedBytes = 0;
+  return {
+    get(key) {
+      const entry = store.get(key);
+      if (entry === undefined) return undefined;
+      store.delete(key);       // tazele: MRU sona taşınır
+      store.set(key, entry);
+      return entry.value;
+    },
+    set(key, value, bytes) {
+      const prev = store.get(key);
+      if (prev !== undefined) usedBytes -= prev.bytes; // aynı key: eski katkıyı çıkar
+      usedBytes += bytes;
+      store.delete(key);
+      // bütçe aşılırsa baştan (en eski) sil; döngü boşalmadan bitse bile yeni öğe eklenir
+      while (store.size > 0 && usedBytes > maxBytes) {
+        const oldest = store.keys().next().value;
+        usedBytes -= store.get(oldest).bytes;
+        store.delete(oldest);
+      }
+      store.set(key, { value, bytes });
+    },
+    get totalBytes() {
+      return usedBytes;
+    },
+  };
+}

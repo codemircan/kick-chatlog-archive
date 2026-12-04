@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { parseLogPath, extractLogFiles, buildRawUrl, formatTime, matchesQuery, highlightHtml } from "../docs/assets/core.js";
+import { parseLogPath, extractLogFiles, buildRawUrl, formatTime, matchesQuery, highlightHtml, createByteCache } from "../docs/assets/core.js";
 
 test("parseLogPath geçerli gün dosyasını ayrıştırır", () => {
   assert.deepEqual(parseLogPath("chatlogs/xqc/2026/12/03/messages.json"),
@@ -71,4 +71,43 @@ test("highlightHtml regex özel karakterlerini literal ele alır", () => {
 test("highlightHtml boş/regex kaçışı bozulmaz", () => {
   assert.equal(highlightHtml("selam", "selam"), "<mark>selam</mark>");
   assert.equal(highlightHtml("5 < 6 & 7 > 2", "5"), "<mark>5</mark> &lt; 6 &amp; 7 &gt; 2");
+});
+
+test("LRU bütçe aşıldığında en eski anahtarı bırakır", () => {
+  const c = createByteCache({ maxBytes: 100 });
+  c.set("a", "A", 60);
+  c.set("b", "B", 60);          // a bırakılmalı (60+60 > 100)
+  assert.equal(c.get("a"), undefined);
+  assert.equal(c.get("b"), "B");
+  assert.ok(c.totalBytes <= 100);
+});
+
+test("get baytağırlığını yeniler (MRU)", () => {
+  const c = createByteCache({ maxBytes: 100 });
+  c.set("a", "A", 50);
+  c.set("b", "B", 50);          // toplam 100 = bütçe, ikisi de kalır
+  c.get("a");                    // a tazelenir → kullanım sırası: b, a
+  c.set("c", "C", 50);          // 150 > 100 → LRU olan b bırakılır
+  assert.equal(c.get("b"), undefined, "tazelenmeyen b bırakılmalı");
+  assert.notEqual(c.get("a"), undefined, "tazelenen a kalmalı");
+  assert.equal(c.get("c"), "C");
+});
+
+test("aynı key tekrar set edilince bayt toplamı güncellenir", () => {
+  const c = createByteCache({ maxBytes: 100 });
+  c.set("a", "A", 80);
+  c.set("a", "AA", 10);
+  assert.equal(c.totalBytes, 10);
+  c.set("b", "B", 90);          // 10+90 = 100 = bütçe → kimse bırakılmaz
+  assert.equal(c.get("a"), "AA", "bütçe içinde kalmalı");
+  assert.equal(c.totalBytes, 100);
+});
+
+test("tek dosya bütçeden büyükse bile set edilir ama sonrakileri ezer", () => {
+  const c = createByteCache({ maxBytes: 100 });
+  c.set("big", "X", 500);       // kural: tek öğe her zaman sığar
+  assert.equal(c.get("big"), "X");
+  c.set("next", "Y", 100);      // big bırakılır
+  assert.equal(c.get("big"), undefined);
+  assert.equal(c.get("next"), "Y");
 });
