@@ -143,3 +143,75 @@ export function createByteCache({ maxBytes }) {
     },
   };
 }
+
+const SEARCH_BATCH_SIZE = 8;
+
+/**
+ * Arşiv dosyalarının tamamı üzerinde akışlı (streaming) arama.
+ *
+ * Dosyalar yeni→eski sırayla `SEARCH_BATCH_SIZE`'lık partilere bölünür; her
+ * parti `Promise.all` ile paralel çekilir (eşzamanlılık hiçbir zaman partiyi
+ * aşmaz) ve tamamlandığında **bir kez** yield edilir — sonuçlar kademeli akar,
+ * tüm arama birikmez. `channel` filtresi `start`'tan ÖNCE uygulanır.
+ *
+ * - Ham metin bayt bütçeli `cache`'te saklanır; yield edilen sonuçta yalnız
+ *   `matches` vardır (mesajlar dosyanın `channel`/`date` alanlarıyla zenginleştirilir).
+ * - Dosya başına fetch/JSON parse hatası `errors`'a eklenir, tarama sürer.
+ * - `signal.aborted` ise yeni fetch yapılmaz; parti sonunda (yield'ten ÖNCE)
+ *   `name === "AbortError"` fırlatılır.
+ * - `start`, süzülmüş listedeki ilk `start` dosyayı atlar (kesintiden devam);
+ *   `done` atlanan dosyaları da sayar, `total` süzülmüş listenin uzunluğudur.
+ *
+ * @param {Array<{channel: string, date: string, path: string, size: number}>} files `extractLogFiles` çıktısı (zaten yeni→eski)
+ * @param {{query: string, channel?: string, fetchJson: (url: string, opts?: object) => Promise<string>, cache: ReturnType<typeof createByteCache>, signal?: AbortSignal, start?: number, onProgress?: (p: {done: number, total: number}) => void}} options
+ * @returns {AsyncGenerator<{matches: object[], done: number, total: number, errors: number}>} her yield bir partinin sonucu
+ */
+export async function* searchAll(files, { query, channel, fetchJson, cache, signal, start = 0, onProgress }) {
+  const filtered = channel == null ? files : files.filter((f) => f.channel === channel);
+  const targets = filtered.slice(start); // channel süzgeci ÖNCE, start SONRA
+  const total = filtered.length;
+  const encoder = new TextEncoder();
+  let done = start;
+  let errors = 0;
+
+  /** Tek dosyayı önbellekten okur ya da çeker, eşleşen mesajları döner; hata → null. */
+  const loadMatches = async (file) => {
+    try {
+      let text = cache.get(file.path);
+      if (text === undefined) {
+        text = await fetchJson(buildRawUrl(file.path), { signal });
+        cache.set(file.path, text, encoder.encode(text).length);
+      }
+      return JSON.parse(text)
+        .filter((m) => matchesQuery(m, query))
+        .map((m) => ({ ...m, channel: file.channel, date: file.date }));
+    } catch {
+      return null; // fetch/parse hatası: dosya hata sayılır, parti devam eder
+    }
+  };
+
+  for (let i = 0; i < targets.length; i += SEARCH_BATCH_SIZE) {
+    if (signal?.aborted) throw abortError(); // yeni fetch yok
+    const batch = targets.slice(i, i + SEARCH_BATCH_SIZE);
+    const results = await Promise.all(batch.map(loadMatches));
+    if (signal?.aborted) throw abortError(); // henüz hiçbir şey yield edilmedi
+    const matches = [];
+    for (const r of results) {
+      if (r === null) errors++;
+      else matches.push(...r);
+    }
+    done += batch.length;
+    onProgress?.({ done, total });
+    yield { matches, done, total, errors };
+  }
+}
+
+/**
+ * AbortSignal için standart biçimli hata (`err.name === "AbortError"`).
+ * @returns {Error}
+ */
+function abortError() {
+  const err = new Error("İptal edildi (AbortError)");
+  err.name = "AbortError";
+  return err;
+}

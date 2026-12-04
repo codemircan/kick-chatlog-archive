@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { parseLogPath, extractLogFiles, buildRawUrl, formatTime, matchesQuery, highlightHtml, createByteCache } from "../docs/assets/core.js";
+import { parseLogPath, extractLogFiles, buildRawUrl, formatTime, matchesQuery, highlightHtml, createByteCache, searchAll } from "../docs/assets/core.js";
 
 test("parseLogPath geçerli gün dosyasını ayrıştırır", () => {
   assert.deepEqual(parseLogPath("chatlogs/xqc/2026/12/03/messages.json"),
@@ -110,4 +110,117 @@ test("tek dosya bütçeden büyükse bile set edilir ama sonrakileri ezer", () =
   c.set("next", "Y", 100);      // big bırakılır
   assert.equal(c.get("big"), undefined);
   assert.equal(c.get("next"), "Y");
+});
+
+const files = (n) => Array.from({ length: n }, (_, i) => ({
+  channel: "a", date: `2026-12-${String(n - i).padStart(2, "0")}`,  // yeni→eski
+  path: `chatlogs/a/2026/12/${String(n - i).padStart(2, "0")}/messages.json`, size: 1,
+}));
+
+function mockFetch(log, { failAt = new Set(), content = () => "[]" } = {}) {
+  return async (url) => {
+    log.push(url);
+    const day = url.match(/(\d{2})\/messages\.json$/)[1];
+    if (failAt.has(day)) throw new Error("ağ hatası");
+    return content(url);
+  };
+}
+
+test("arama batch'ler halinde, eşzamanlılık 8'i aşmaz, sonuçları kademeli yield eder", async () => {
+  let inFlight = 0, maxInFlight = 0;
+  const fetchJson = async (url) => {
+    inFlight++; maxInFlight = Math.max(maxInFlight, inFlight);
+    await new Promise((r) => setTimeout(r, 1));
+    inFlight--;
+    return JSON.stringify([{ user: "u", message: "kelime araması", timestamp: "2026-12-01T00:00:00Z", reply: null, channel: "a" }]);
+  };
+  const cache = createByteCache({ maxBytes: 1_000_000 });
+  const yields = [];
+  for await (const y of searchAll(files(20), { query: "kelime", fetchJson, cache })) yields.push(y);
+
+  assert.ok(maxInFlight <= 8, `eşzamanlılık ${maxInFlight} > 8`);
+  assert.equal(yields.length, 3, "20 dosya → 8+8+4 = 3 batch");
+  assert.equal(yields[0].done, 8);
+  assert.equal(yields[2].done, 20);
+  assert.equal(yields[0].total, 20);
+  assert.equal(yields[0].matches.length, 8, "ilk batch hemen yield edildi (kademeli)");
+  assert.equal(yields[0].matches[0].date, "2026-12-20", "en yeni önce");
+});
+
+test("channel filtresi diğer kanalların fetch'ini hiç çağırmaz", async () => {
+  const log = [];
+  const mixed = [
+    { channel: "a", date: "2026-12-02", path: "chatlogs/a/2026/12/02/messages.json", size: 1 },
+    { channel: "b", date: "2026-12-01", path: "chatlogs/b/2026/12/01/messages.json", size: 1 },
+  ];
+  const cache = createByteCache({ maxBytes: 1_000_000 });
+  let count = 0;
+  for await (const _ of searchAll(mixed, {
+    query: "x", channel: "a", cache,
+    fetchJson: async (u) => { count++; log.push(u); return "[]"; },
+  })) { /* */ }
+  assert.equal(count, 1);
+  assert.ok(log[0].includes("/chatlogs/a/"));
+});
+
+test("kesintiden devam (start) ve hatalı dosya taramayı durdurmaz", async () => {
+  const cache = createByteCache({ maxBytes: 1_000_000 });
+  const failAt = new Set(["02"]); // ikinci dosya hatalı
+  const fetchJson = mockFetch([], { failAt });
+  const yields = [];
+  for await (const y of searchAll(files(10), { query: "x", fetchJson, cache, start: 0 })) yields.push(y);
+  const last = yields.at(-1);
+  assert.equal(last.done, 10, "hata taramayı durdurmaz, sonuna kadar gider");
+  assert.equal(last.errors, 1, "hata sayılır ve raporlanır");
+
+  // start=8 ile devam: ilk 8 dosyaya hiç dokunulmaz (taze önbellek —
+  // ilk turda önbelleğe giren dosyalar fetch'i gizlemesin)
+  const log2 = [];
+  const cache2 = createByteCache({ maxBytes: 1_000_000 });
+  for await (const _ of searchAll(files(10), {
+    query: "x", cache: cache2, start: 8,
+    fetchJson: async (u) => { log2.push(u); return "[]"; },
+  })) { /* */ }
+  assert.equal(log2.length, 2, "yalnız kalan 2 dosya çekilir");
+});
+
+test("aynı dosya ikinci aramada önbellekten gelir (fetch çağrılmaz)", async () => {
+  const cache = createByteCache({ maxBytes: 1_000_000 });
+  const body = JSON.stringify([{ user: "u", message: "a", timestamp: "2026-12-01T00:00:00Z", reply: null, channel: "a" }]);
+  let calls = 0;
+  const fetchJson = async () => { calls++; return body; };
+  for await (const _ of searchAll(files(3), { query: "a", fetchJson, cache })) { /* */ }
+  assert.equal(calls, 3);
+  for await (const _ of searchAll(files(3), { query: "a", fetchJson, cache })) { /* */ }
+  assert.equal(calls, 3, "ikinci turda yeni fetch yok");
+});
+
+test("tarama sonrası önbellek bütçeyi aşmaz (150 MB senaryosunun küçük modeli)", async () => {
+  const maxBytes = 10_000;  // tek dosya (~6.7 KB) bütçeye sığmalı, 40 dosya (~268 KB) sığmamalı
+  const cache = createByteCache({ maxBytes });
+  const bigBody = JSON.stringify(Array.from({ length: 50 }, (_, i) => ({ user: "u", message: "m".repeat(40), timestamp: "2026-12-01T00:00:00Z", reply: null, channel: "a", i })));
+  const fetchJson = async () => bigBody;  // dosya başına ~6.7 KB, 40 dosya = ~268 KB >> 10 KB
+  for await (const _ of searchAll(files(40), { query: "m", fetchJson, cache })) { /* */ }
+  assert.ok(cache.totalBytes <= maxBytes, `bütçe aşıldı: ${cache.totalBytes}`);
+});
+
+test("abort sonrası yeni fetch çağrılmaz", async () => {
+  const cache = createByteCache({ maxBytes: 1_000_000 });
+  const ac = new AbortController();
+  let calls = 0;
+  const fetchJson = async () => {
+    calls++;
+    if (calls === 8) ac.abort();  // ilk batch tamamlanınca iptal
+    return "[]";
+  };
+  const yields = [];
+  let aborted = false;
+  try {
+    for await (const y of searchAll(files(40), { query: "x", fetchJson, cache, signal: ac.signal })) yields.push(y);
+  } catch (err) {
+    aborted = err?.name === "AbortError";
+  }
+  assert.ok(aborted, "abort sinyali AbortError ile sonuçlanmalı");
+  assert.equal(yields.length, 0, "iptalden sonra batch yield edilmemeli");
+  assert.ok(calls <= 9, `iptal sonrası çağrı ${calls} — ilk batch + belki 1 kontrol`);
 });
