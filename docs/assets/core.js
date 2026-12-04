@@ -53,3 +53,56 @@ export function formatTime(iso) {
   const mm = String(d.getUTCMinutes()).padStart(2, "0");
   return `${hh}:${mm}`;
 }
+
+/**
+ * HTML özel karakterlerini kaçışlar (& < > ").
+ * @param {string} s
+ * @returns {string}
+ */
+function escapeHtml(s) {
+  return s
+    .replaceAll("&", "&amp;")
+    .replaceAll("<", "&lt;")
+    .replaceAll(">", "&gt;")
+    .replaceAll('"', "&quot;");
+}
+
+/**
+ * Mesajın user/message/reply alanlarında (reply null değilse) büyük/küçük harf duyarsız arama.
+ * @param {{user: string, message: string, reply?: string|null}} msg
+ * @param {string} query
+ * @returns {boolean}
+ */
+export function matchesQuery(msg, query) {
+  const q = query.toLowerCase();
+  return [msg.user, msg.message, msg.reply].some(
+    (v) => v != null && v.toLowerCase().includes(q)
+  );
+}
+
+/**
+ * Metni HTML kaçışlar ve query eşleşmelerini <mark> ile sarar.
+ * Eşleşme birebir (literal) aranır — regex joker karakterleri yok; arama kaçıştan ÖNCE yapılır.
+ * @param {string} text
+ * @param {string} query
+ * @returns {string}
+ */
+export function highlightHtml(text, query) {
+  const lowerText = text.toLowerCase();
+  const lowerQuery = query.toLowerCase();
+  const ranges = [];
+  if (lowerQuery !== "") {
+    for (let i = lowerText.indexOf(lowerQuery); i !== -1;
+      i = lowerText.indexOf(lowerQuery, i + lowerQuery.length)) {
+      ranges.push([i, i + lowerQuery.length]);
+    }
+  }
+  let out = "";
+  let pos = 0;
+  for (const [start, end] of ranges) {
+    out += escapeHtml(text.slice(pos, start)) +
+      "<mark>" + escapeHtml(text.slice(start, end)) + "</mark>";
+    pos = end;
+  }
+  return out + escapeHtml(text.slice(pos));
+}

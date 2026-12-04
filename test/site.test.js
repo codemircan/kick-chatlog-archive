@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { parseLogPath, extractLogFiles, buildRawUrl, formatTime } from "../docs/assets/core.js";
+import { parseLogPath, extractLogFiles, buildRawUrl, formatTime, matchesQuery, highlightHtml } from "../docs/assets/core.js";
 
 test("parseLogPath geçerli gün dosyasını ayrıştırır", () => {
   assert.deepEqual(parseLogPath("chatlogs/xqc/2026/12/03/messages.json"),
@@ -43,4 +43,32 @@ test("buildRawUrl tam URL üretir", () => {
 test("formatTime UTC HH:MM döner (yerel saat değil)", () => {
   assert.equal(formatTime("2026-12-03T23:05:00.000Z"), "23:05");
   assert.equal(formatTime("2026-12-03T00:00:00.000Z"), "00:00");
+});
+
+test("matchesQuery user/message/reply üzerinde case-insensitive çalışır", () => {
+  const msg = { user: "xQc", message: "Bir LUL daha", reply: "Haklısın" };
+  assert.equal(matchesQuery(msg, "lul"), true);
+  assert.equal(matchesQuery(msg, "XQC"), true);
+  assert.equal(matchesQuery(msg, "haklısın"), true);   // reply dahil
+  assert.equal(matchesQuery(msg, "yokboylebirsey"), false);
+  assert.equal(matchesQuery({ ...msg, reply: null }, "haklısın"), false);
+});
+
+test("highlightHtml etiketleri escape eder (XSS) ve eşleşmeyi sarar", () => {
+  const out = highlightHtml('<img src=x onerror="alert(1)"> LUL', "lul");
+  assert.ok(!out.includes("<img"), "ham etiket geçmemeli");
+  assert.ok(out.includes("&lt;img"), "escape edilmiş metin görünür");
+  assert.ok(out.includes("<mark>LUL</mark>"), "eşleşme sarılır");
+});
+
+test("highlightHtml regex özel karakterlerini literal ele alır", () => {
+  assert.equal(highlightHtml("a.b aab", "a.b"), "<mark>a.b</mark> aab",
+    "tüm eşleşme sarılır; nokta joker değil literal");
+  assert.equal(highlightHtml("axb a.b", "a.b"), "axb <mark>a.b</mark>",
+    "'.' 'x'i eşleştirmez — joker değil");
+});
+
+test("highlightHtml boş/regex kaçışı bozulmaz", () => {
+  assert.equal(highlightHtml("selam", "selam"), "<mark>selam</mark>");
+  assert.equal(highlightHtml("5 < 6 & 7 > 2", "5"), "<mark>5</mark> &lt; 6 &amp; 7 &gt; 2");
 });
