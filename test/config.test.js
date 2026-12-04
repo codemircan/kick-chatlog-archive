@@ -3,6 +3,8 @@ import assert from "node:assert/strict";
 import { mkdtempSync, writeFileSync, readFileSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
+// Dosya kapsamında import — dotenv bir kez, beforeEach'lerden önce çalışır
+import { loadConfig } from "../src/config/index.js";
 
 // Test ortamı için geçici dizin oluştur
 let tmpDir;
@@ -29,7 +31,6 @@ afterEach(() => {
 
 describe("config module", () => {
   test("eksik zorunlu alanlarla hata fırlatır", async () => {
-    const { loadConfig } = await import("../src/config/index.js");
     assert.throws(
       () => loadConfig(),
       /Eksik yapılandırma alanları: GITHUB_TOKEN, GITHUB_REPO_OWNER, GITHUB_REPO_NAME/
@@ -38,7 +39,6 @@ describe("config module", () => {
 
   test("kısmi eksiklikte hangi alanların eksik olduğunu söyler", async () => {
     process.env.GITHUB_TOKEN = "test-token";
-    const { loadConfig } = await import("../src/config/index.js");
     assert.throws(
       () => loadConfig(),
       /Eksik yapılandırma alanları: GITHUB_REPO_OWNER, GITHUB_REPO_NAME/
@@ -48,7 +48,6 @@ describe("config module", () => {
   test("boş string değerleri eksik sayar", async () => {
     process.env.GITHUB_TOKEN = "";
     process.env.GITHUB_REPO_OWNER = "  ";
-    const { loadConfig } = await import("../src/config/index.js");
     assert.throws(
       () => loadConfig(),
       /Eksik yapılandırma alanları: GITHUB_TOKEN, GITHUB_REPO_OWNER, GITHUB_REPO_NAME/
@@ -60,7 +59,6 @@ describe("config module", () => {
     process.env.GITHUB_REPO_OWNER = "testuser";
     process.env.GITHUB_REPO_NAME = "chatlogs";
 
-    const { loadConfig } = await import("../src/config/index.js");
     const config = loadConfig();
 
     assert.equal(config.githubToken, "ghp_test123");
@@ -73,7 +71,6 @@ describe("config module", () => {
     process.env.GITHUB_REPO_OWNER = "testuser";
     process.env.GITHUB_REPO_NAME = "chatlogs";
 
-    const { loadConfig } = await import("../src/config/index.js");
     const config = loadConfig();
 
     assert.equal(config.pushIntervalMinutes, 15);
@@ -87,7 +84,6 @@ describe("config module", () => {
     process.env.PUSH_INTERVAL_MINUTES = "30";
     process.env.MIN_FOLLOWERS = "5000";
 
-    const { loadConfig } = await import("../src/config/index.js");
     const config = loadConfig();
 
     assert.equal(config.pushIntervalMinutes, 30);
@@ -99,7 +95,6 @@ describe("config module", () => {
     process.env.GITHUB_REPO_OWNER = "testuser";
     process.env.GITHUB_REPO_NAME = "chatlogs";
 
-    const { loadConfig } = await import("../src/config/index.js");
     const config = loadConfig();
 
     assert.ok(Array.isArray(config.streamers));
@@ -118,7 +113,6 @@ describe("config module", () => {
       process.env.GITHUB_REPO_OWNER = "testuser";
       process.env.GITHUB_REPO_NAME = "chatlogs";
 
-      const { loadConfig } = await import("../src/config/index.js");
       assert.throws(() => loadConfig(), /streamers.*array olmalı/);
     } finally {
       // Orijinali geri yükle
@@ -137,7 +131,6 @@ describe("config module", () => {
       process.env.GITHUB_REPO_OWNER = "testuser";
       process.env.GITHUB_REPO_NAME = "chatlogs";
 
-      const { loadConfig } = await import("../src/config/index.js");
       assert.throws(() => loadConfig(), /Streamers dosyası bulunamadı/);
     } finally {
       // Orijinali geri yükle
@@ -149,7 +142,6 @@ describe("config module", () => {
     process.env.GITHUB_TOKEN = "ghp_test123";
     process.env.GITHUB_REPO_OWNER = "testuser";
     process.env.GITHUB_REPO_NAME = "chatlogs";
-    const { loadConfig } = await import("../src/config/index.js");
 
     for (const bad of ["abc", "0", "60", "15.5", "-1", "  "]) {
       process.env.PUSH_INTERVAL_MINUTES = bad;
@@ -164,7 +156,6 @@ describe("config module", () => {
     process.env.GITHUB_TOKEN = "ghp_test123";
     process.env.GITHUB_REPO_OWNER = "testuser";
     process.env.GITHUB_REPO_NAME = "chatlogs";
-    const { loadConfig } = await import("../src/config/index.js");
 
     for (const bad of ["abc", "-5", "3.5", "1e3"]) {
       process.env.MIN_FOLLOWERS = bad;
