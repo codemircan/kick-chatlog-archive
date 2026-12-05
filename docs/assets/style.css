@@ -48,6 +48,11 @@ mark {
   font-size: 0.9rem;
 }
 
+/* Yazar CSS'i UA'nın [hidden] kuralını ezmesin — rozet yalnız uyarı varken görünsün */
+.badge[hidden] {
+  display: none;
+}
+
 .stats {
   color: #9aa4b2;
   font-size: 0.9rem;
