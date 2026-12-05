@@ -406,7 +406,11 @@ function startSearchScan(session, start) {
 function renderSearch(route, seq) {
   const rawQuery = route.query.get("s");
   const query = (rawQuery ?? "").trim();
-  const channel = route.query.get("kanal") ?? "";
+  const channels = [...new Set(state.files.map((f) => f.channel))].sort((a, b) =>
+    a.localeCompare(b)
+  );
+  const rawChannel = route.query.get("kanal") ?? "";
+  const channel = channels.includes(rawChannel) ? rawChannel : ""; // bilinmeyen kanal → Tümü
 
   // Form: arama kutusu + kanal seçimi ("Tümü") + Ara + İptal
   const form = document.createElement("form");
@@ -426,17 +430,13 @@ function renderSearch(route, seq) {
   optAll.value = "";
   optAll.textContent = "Tümü";
   select.append(optAll);
-  const channels = [...new Set(state.files.map((f) => f.channel))].sort((a, b) =>
-    a.localeCompare(b)
-  );
   for (const ch of channels) {
     const opt = document.createElement("option");
     opt.value = ch;
     opt.textContent = ch;
     select.append(opt);
   }
-  select.value = channel;
-  if (select.value !== channel) select.value = ""; // bilinmeyen kanal parametresi → Tümü
+  select.value = channel; // çözümlenmiş değer: select ve tarama aynı kanalı görür
   const submitBtn = el("button", "btn", "Ara");
   submitBtn.type = "submit";
   const cancelBtn = el("button", "btn", "İptal");
@@ -457,7 +457,13 @@ function renderSearch(route, seq) {
     const kanal = String(data.get("kanal") ?? "");
     const params = new URLSearchParams({ s: q });
     if (kanal) params.set("kanal", kanal); // URL durumu: #/ara?s=<q>&kanal=<ad>
-    location.hash = `#/ara?${params.toString()}`;
+    warning.hidden = true; // geçerli sorgu: eski uyarı kalksın
+    const newHash = `#/ara?${params.toString()}`;
+    if (location.hash === newHash) {
+      render(); // aynı hash: hashchange tetiklenmez → doğrudan yeniden tara (aynı-sorgu tekrarı)
+    } else {
+      location.hash = newHash;
+    }
   });
   viewEl.append(form, warning);
 
@@ -509,7 +515,20 @@ function renderSearch(route, seq) {
   });
   continueBtn.addEventListener("click", () => {
     if (session.running) return;
-    startSearchScan(session, session.done); // start = done: taranan kısım korunur
+    // Tamamlanmış-ama-hatalı tarama: baştan dene (başarısız dosyalar taze çekilir,
+    // başarılılar önbellekten); sayaç yeniden denemeyi yansıtsın diye sıfırlanır.
+    // Diğer kesintilerde brief'in start = done davranışı değişmez.
+    const completedWithErrors =
+      session.done >= session.total &&
+      session.errors > 0 &&
+      !session.aborted &&
+      !session.scanError;
+    if (completedWithErrors) {
+      session.errors = 0;
+      startSearchScan(session, 0);
+    } else {
+      startSearchScan(session, session.done);
+    }
   });
 
   startSearchScan(session, 0);
