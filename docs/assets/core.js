@@ -144,6 +144,19 @@ export function createByteCache({ maxBytes }) {
   };
 }
 
+/**
+ * Tree önbellek girdisinin taze olup olmadığını kararlaştırır (saf).
+ * @param {{ts: number}|null} entry `localStorage` girdisi `{etag, ts, files}` ya da null
+ * @param {number} now şu anki epoch ms
+ * @param {number} ttlMs tazelik süresi (ms) — örn. 600_000 = 10 dk
+ * @returns {boolean} giriş varsa ve `now - ts` ttl içindeyse true
+ */
+export function isTreeCacheFresh(entry, now, ttlMs) {
+  return entry != null &&
+    typeof entry.ts === "number" &&
+    now - entry.ts < ttlMs;
+}
+
 const SEARCH_BATCH_SIZE = 8;
 
 /**

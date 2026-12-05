@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { parseLogPath, extractLogFiles, buildRawUrl, formatTime, matchesQuery, highlightHtml, createByteCache, searchAll } from "../docs/assets/core.js";
+import { parseLogPath, extractLogFiles, buildRawUrl, formatTime, matchesQuery, highlightHtml, createByteCache, searchAll, isTreeCacheFresh } from "../docs/assets/core.js";
 
 test("parseLogPath geçerli gün dosyasını ayrıştırır", () => {
   assert.deepEqual(parseLogPath("chatlogs/xqc/2026/12/03/messages.json"),
@@ -202,6 +202,13 @@ test("tarama sonrası önbellek bütçeyi aşmaz (150 MB senaryosunun küçük m
   const fetchJson = async () => bigBody;  // dosya başına ~6.7 KB, 40 dosya = ~268 KB >> 10 KB
   for await (const _ of searchAll(files(40), { query: "m", fetchJson, cache })) { /* */ }
   assert.ok(cache.totalBytes <= maxBytes, `bütçe aşıldı: ${cache.totalBytes}`);
+});
+
+test("isTreeCacheFresh TTL içinde true, dışında false, giriş yoksa false", () => {
+  const now = 1_000_000_000_000, ttl = 600_000; // 10 dk
+  assert.equal(isTreeCacheFresh({ ts: now - 599_000 }, now, ttl), true);
+  assert.equal(isTreeCacheFresh({ ts: now - 601_000 }, now, ttl), false);
+  assert.equal(isTreeCacheFresh(null, now, ttl), false);
 });
 
 test("abort sonrası yeni fetch çağrılmaz", async () => {
