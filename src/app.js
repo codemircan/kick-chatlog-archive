@@ -126,7 +126,11 @@ export function createApp({
     const batch = buffer;
     buffer = [];
     try {
-      const res = await writeMessages(batch, { baseDir, logger });
+      const res = await writeMessages(batch, {
+        baseDir,
+        logger,
+        writeMarkdown: config.enableMarkdown ?? false,
+      });
       stats.flushes++;
       stats.flushedMessages += res?.total ?? batch.length;
       logger.log?.(`💾 ${res?.total ?? batch.length} mesaj diske yazıldı (${res?.files?.length ?? "?"} dosya)`);

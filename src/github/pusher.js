@@ -181,16 +181,31 @@ function parseJsonArray(text, side) {
  * @param {object[]} local
  * @returns {object[]}
  */
+function messageKey(m) {
+  if (Array.isArray(m)) {
+    const [t, u, msg, r] = m;
+    return JSON.stringify([t ?? "", u ?? "", msg ?? "", r ?? null]);
+  }
+  if (m && typeof m === "object") {
+    const ts =
+      typeof m.timestamp === "string" && m.timestamp.length >= 19
+        ? m.timestamp.substring(11, 19)
+        : (m.timestamp ?? "");
+    return JSON.stringify([ts, m.user ?? "", m.message ?? "", m.reply ?? null]);
+  }
+  return JSON.stringify(m);
+}
+
 function unionMessages(remote, local) {
-  const key = (m) => JSON.stringify(m);
   const counts = new Map();
   const merged = [...remote];
   for (const m of remote) {
-    counts.set(key(m), (counts.get(key(m)) ?? 0) + 1);
+    const k = messageKey(m);
+    counts.set(k, (counts.get(k) ?? 0) + 1);
   }
   const localSeen = new Map();
   for (const m of local) {
-    const k = key(m);
+    const k = messageKey(m);
     const seen = localSeen.get(k) ?? 0;
     localSeen.set(k, seen + 1);
     const remoteCount = counts.get(k) ?? 0;
@@ -204,7 +219,7 @@ function unionMessages(remote, local) {
 }
 
 /**
- * messages.json birleşimi: uzak ∪ yerel (çoklu birleşim), pretty-print.
+ * messages.json birleşimi: uzak ∪ yerel (çoklu birleşim), sıkıştırılmış (minify) JSON.
  *
  * @param {string} remoteText
  * @param {string} localText
@@ -213,7 +228,11 @@ function unionMessages(remote, local) {
 function mergeJsonContent(remoteText, localText) {
   const remote = parseJsonArray(remoteText, "uzak");
   const local = parseJsonArray(localText, "yerel");
-  return `${JSON.stringify(unionMessages(remote, local), null, 2)}\n`;
+  const merged = unionMessages(remote, local);
+  if (merged.length === remote.length) {
+    return remoteText; // yerelde yeni mesaj yok → gereksiz PUT atlanır
+  }
+  return `${JSON.stringify(merged)}\n`;
 }
 
 /** Metni satırlara böler (trailing newline artefactı hariç). */

@@ -6,6 +6,7 @@ import {
   formatTime,
   highlightHtml,
   isTreeCacheFresh,
+  normalizeStoredMessage,
   searchAll,
   createByteCache,
 } from "./core.js";
@@ -187,7 +188,9 @@ async function renderDayMessages(file, container, seq) {
     return;
   }
   const frag = document.createDocumentFragment();
-  for (const msg of messages) frag.append(buildMsgLine(msg));
+  for (const entry of messages) {
+    frag.append(buildMsgLine(normalizeStoredMessage(entry, { channel: file.channel, date: file.date })));
+  }
   container.append(frag); // 26k satır tek seferde DOM'a eklenir
 }
 

@@ -43,15 +43,48 @@ export function buildRawUrl(path) {
 }
 
 /**
- * ISO zaman damgasını UTC HH:MM olarak biçimlendirir (asla yerel saat).
+ * ISO zaman damgasını veya HH:MM:SS metnini UTC HH:MM olarak biçimlendirir (asla yerel saat).
  * @param {string} iso
  * @returns {string}
  */
 export function formatTime(iso) {
+  if (typeof iso === "string" && /^\d{2}:\d{2}(:\d{2})?$/.test(iso)) {
+    return iso.slice(0, 5);
+  }
   const d = new Date(iso);
   const hh = String(d.getUTCHours()).padStart(2, "0");
   const mm = String(d.getUTCMinutes()).padStart(2, "0");
   return `${hh}:${mm}`;
+}
+
+/**
+ * Arşivdeki bir mesaj girdisini (kompakt tuple veya eski obje) standart
+ * mesaj objesine çevirir.
+ *
+ * @param {Array|object} entry
+ * @param {{channel?: string, date?: string}} [ctx]
+ * @returns {{channel: string, user: string, message: string, timestamp: string, reply: string|null}}
+ */
+export function normalizeStoredMessage(entry, { channel, date } = {}) {
+  if (Array.isArray(entry)) {
+    const [time, user, message, reply] = entry;
+    const timestamp =
+      typeof time === "string" && /^\d{2}:\d{2}:\d{2}$/.test(time) && date
+        ? `${date}T${time}.000Z`
+        : String(time ?? "");
+    return {
+      channel: channel ?? "",
+      user: String(user ?? "unknown"),
+      message: String(message ?? ""),
+      timestamp,
+      reply: typeof reply === "string" && reply.length > 0 ? reply : null,
+    };
+  }
+  return {
+    ...entry,
+    channel: entry.channel ?? channel ?? "",
+    reply: entry.reply ?? null,
+  };
 }
 
 /**
@@ -196,8 +229,11 @@ export async function* searchAll(files, { query, channel, fetchJson, cache, sign
         cache.set(file.path, text, encoder.encode(text).length);
       }
       return JSON.parse(text)
-        .filter((m) => matchesQuery(m, query))
-        .map((m) => ({ ...m, channel: file.channel, date: file.date }));
+        .map((entry) => ({
+          ...normalizeStoredMessage(entry, { channel: file.channel, date: file.date }),
+          date: file.date,
+        }))
+        .filter((m) => matchesQuery(m, query));
     } catch {
       return null; // fetch/parse hatası: dosya hata sayılır, parti devam eder
     }

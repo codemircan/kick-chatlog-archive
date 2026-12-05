@@ -16,6 +16,7 @@ const REQUIRED = ["GITHUB_TOKEN", "GITHUB_REPO_OWNER", "GITHUB_REPO_NAME"];
 const DEFAULTS = {
   PUSH_INTERVAL_MINUTES: 15,
   MIN_FOLLOWERS: 10000,
+  ENABLE_MARKDOWN: false,
 };
 
 /**
@@ -74,7 +75,7 @@ function parseIntEnv(key, raw, fallback, min, max) {
 /**
  * Yapılandırmayı yükle ve doğrula
  * @throws {Error} Eksik zorunlu alan varsa veya sayısal alanlar geçersizse
- * @returns {{ githubToken: string, repoOwner: string, repoName: string, pushIntervalMinutes: number, minFollowers: number, streamers: string[] }}
+ * @returns {{ githubToken: string, repoOwner: string, repoName: string, pushIntervalMinutes: number, minFollowers: number, enableMarkdown: boolean, streamers: string[] }}
  */
 export function loadConfig() {
   const missing = findMissing();
@@ -99,6 +100,10 @@ export function loadConfig() {
     // MIN_FOLLOWERS bilgi amaçlıdır: uygulama filtreleme yapmaz
     // (sabit streamers.json listesi dinlenir) — bkz. PHASES.md Faz 10 kararı
     minFollowers: parseIntEnv("MIN_FOLLOWERS", process.env.MIN_FOLLOWERS, DEFAULTS.MIN_FOLLOWERS, 0, null),
+    enableMarkdown:
+      process.env.ENABLE_MARKDOWN != null
+        ? String(process.env.ENABLE_MARKDOWN).trim().toLowerCase() === "true"
+        : DEFAULTS.ENABLE_MARKDOWN,
     streamers: loadStreamers(),
   };
 }

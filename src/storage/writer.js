@@ -1,8 +1,8 @@
 // Faz 5: Storage — normalize edilmiş mesajları yerel diske yazar.
 //
 // Yol yapısı: <baseDir>/chatlogs/<username>/<year>/<month>/<day>/
-//   messages.json → mesaj dizisi (JSON array, pretty-print, append)
-//   messages.md   → human-readable markdown günlüğü
+//   messages.json → kompakt tuple dizisi: [HH:MM:SS, user, message] veya [HH:MM:SS, user, message, reply]
+//   messages.md   → isteğe bağlı human-readable markdown günlüğü (writeMarkdown: true)
 //
 // Tarih mesajın timestamp'inden (UTC) türetilir.
 
@@ -52,6 +52,54 @@ export function buildLogDir(channel, timestamp, baseDir = DEFAULT_BASE_DIR) {
   const month = String(date.getUTCMonth() + 1).padStart(2, "0");
   const day = String(date.getUTCDate()).padStart(2, "0");
   return join(baseDir, channel, year, month, day);
+}
+
+/**
+ * Tek bir mesajı kompakt tuple'a çevirir: [HH:MM:SS, user, message] veya
+ * reply varsa [HH:MM:SS, user, message, reply].
+ *
+ * @param {object} msg - KickMessage
+ * @returns {Array<string>}
+ */
+function toCompactTuple(msg) {
+  const date = new Date(msg.timestamp);
+  const time = date.toISOString().substring(11, 19);
+  const tuple = [time, msg.user, msg.message];
+  if (typeof msg.reply === "string" && msg.reply.length > 0) {
+    tuple.push(msg.reply);
+  }
+  return tuple;
+}
+
+/**
+ * Kayıtlı girdiyi (kompakt tuple veya eski obje formatı) tam KickMessage objesine çevirir.
+ *
+ * @param {Array|object} entry
+ * @param {{ channel: string, dateStr: string }} ctx
+ * @returns {object}
+ */
+function fromStoredEntry(entry, { channel, dateStr }) {
+  if (Array.isArray(entry)) {
+    const [time, user, message, reply] = entry;
+    const timestamp =
+      typeof time === "string" && /^\d{2}:\d{2}:\d{2}$/.test(time)
+        ? `${dateStr}T${time}.000Z`
+        : String(time ?? "");
+    return {
+      channel,
+      user: String(user ?? "unknown"),
+      message: String(message ?? ""),
+      timestamp,
+      reply: typeof reply === "string" && reply.length > 0 ? reply : null,
+    };
+  }
+  return {
+    channel: entry.channel ?? channel,
+    user: entry.user,
+    message: entry.message,
+    timestamp: entry.timestamp,
+    reply: entry.reply ?? null,
+  };
 }
 
 /**
@@ -160,6 +208,7 @@ async function readExistingMessages(jsonPath, logger) {
  * @param {object} [options]
  * @param {string} [options.baseDir] - staging kök dizini
  * @param {object} [options.logger] - karantina/uyarı logları için
+ * @param {boolean} [options.writeMarkdown=false] - messages.md de yazılsın mı
  * @returns {Promise<{ total: number, files: Array<{channel: string, date: string, dir: string}> }>}
  * @throws {Error} messages bir array değilse veya bir mesaj geçersizse.
  *   Kısmi grup hatasında hata `writtenMessages` (başarıyla yazılan) ve
@@ -168,6 +217,7 @@ async function readExistingMessages(jsonPath, logger) {
 export async function appendMessages(messages, options = {}) {
   const baseDir = options.baseDir ?? DEFAULT_BASE_DIR;
   const logger = options.logger ?? console;
+  const writeMarkdown = options.writeMarkdown ?? false;
 
   if (!Array.isArray(messages)) {
     throw new Error("messages bir array olmalı");
@@ -195,31 +245,37 @@ export async function appendMessages(messages, options = {}) {
     for (const group of groups.values()) {
       await mkdir(group.dir, { recursive: true });
 
-      // messages.json: mevcut diziyi oku (bozuksa karantina), ekle, atomik yaz
+      // messages.json: mevcut diziyi oku (bozuksa karantina), kompakt tuple'a çevir, ekle, atomik minify yaz
       const jsonPath = join(group.dir, "messages.json");
-      const existing = await readExistingMessages(jsonPath, logger);
-      await atomicWrite(jsonPath, `${JSON.stringify([...existing, ...group.messages], null, 2)}\n`);
+      const existingRaw = await readExistingMessages(jsonPath, logger);
+      const existingTuples = existingRaw.map((entry) =>
+        Array.isArray(entry) ? entry : toCompactTuple(entry)
+      );
+      const newTuples = group.messages.map(toCompactTuple);
+      await atomicWrite(jsonPath, `${JSON.stringify([...existingTuples, ...newTuples])}\n`);
       writtenMessages.push(...group.messages); // grup buradan itibaren "yazıldı"
 
-      // messages.md türetilmiş bir görüntüdür: hatası loglanır, append'i
-      // durdurmaz (json = tek doğruluk kaynağı; tersi çoğalmaya yol açardı)
-      try {
-        const mdPath = join(group.dir, "messages.md");
-        let mdContent = "";
+      // messages.md türetilmiş ve isteğe bağlı bir görüntüdür (varsayılan kapalı):
+      // hatası loglanır, append'i durdurmaz (json = tek doğruluk kaynağı)
+      if (writeMarkdown) {
         try {
-          mdContent = await readFile(mdPath, "utf-8");
+          const mdPath = join(group.dir, "messages.md");
+          let mdContent = "";
+          try {
+            mdContent = await readFile(mdPath, "utf-8");
+          } catch (err) {
+            if (err.code !== "ENOENT") throw err;
+          }
+          if (mdContent.length === 0) {
+            mdContent = `# ${group.channel} — ${group.dateStr}\n\n`;
+          }
+          mdContent += `${group.messages.map(toMarkdownLine).join("\n")}\n`;
+          await atomicWrite(mdPath, mdContent);
         } catch (err) {
-          if (err.code !== "ENOENT") throw err;
+          logger.error?.(
+            `⚠️ messages.md yazılamadı (${group.dir}): ${err.message} — json güncellendi, md bir sonraki eklemeyi bekler`
+          );
         }
-        if (mdContent.length === 0) {
-          mdContent = `# ${group.channel} — ${group.dateStr}\n\n`;
-        }
-        mdContent += `${group.messages.map(toMarkdownLine).join("\n")}\n`;
-        await atomicWrite(mdPath, mdContent);
-      } catch (err) {
-        logger.error?.(
-          `⚠️ messages.md yazılamadı (${group.dir}): ${err.message} — json güncellendi, md bir sonraki eklemeyi bekler`
-        );
       }
 
       files.push({ channel: group.channel, date: group.dateStr, dir: group.dir });
@@ -248,14 +304,16 @@ export async function appendMessages(messages, options = {}) {
  */
 export async function readMessages(channel, timestamp, options = {}) {
   const baseDir = options.baseDir ?? DEFAULT_BASE_DIR;
-  const jsonPath = join(buildLogDir(channel, timestamp, baseDir), "messages.json");
+  const dir = buildLogDir(channel, timestamp, baseDir);
+  const dateStr = new Date(timestamp).toISOString().substring(0, 10);
+  const jsonPath = join(dir, "messages.json");
   try {
     const raw = await readFile(jsonPath, "utf-8");
     const data = JSON.parse(raw);
     if (!Array.isArray(data)) {
       throw new Error(`${jsonPath} içindeki veri bir array değil`);
     }
-    return data;
+    return data.map((entry) => fromStoredEntry(entry, { channel, dateStr }));
   } catch (err) {
     if (err.code === "ENOENT") return [];
     throw err;

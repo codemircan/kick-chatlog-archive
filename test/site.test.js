@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { parseLogPath, extractLogFiles, buildRawUrl, formatTime, matchesQuery, highlightHtml, createByteCache, searchAll, isTreeCacheFresh } from "../docs/assets/core.js";
+import { parseLogPath, extractLogFiles, buildRawUrl, formatTime, matchesQuery, highlightHtml, createByteCache, normalizeStoredMessage, searchAll, isTreeCacheFresh } from "../docs/assets/core.js";
 
 test("parseLogPath geçerli gün dosyasını ayrıştırır", () => {
   assert.deepEqual(parseLogPath("chatlogs/xqc/2026/12/03/messages.json"),
@@ -43,6 +43,43 @@ test("buildRawUrl tam URL üretir", () => {
 test("formatTime UTC HH:MM döner (yerel saat değil)", () => {
   assert.equal(formatTime("2026-12-03T23:05:00.000Z"), "23:05");
   assert.equal(formatTime("2026-12-03T00:00:00.000Z"), "00:00");
+  assert.equal(formatTime("16:13:46"), "16:13");
+});
+
+test("normalizeStoredMessage kompakt tuple ve eski obje formatlarını normalize eder", () => {
+  assert.deepEqual(
+    normalizeStoredMessage(["16:13:46", "Iuent", "tuhaf bi durum"], { channel: "eray", date: "2026-12-03" }),
+    {
+      channel: "eray",
+      user: "Iuent",
+      message: "tuhaf bi durum",
+      timestamp: "2026-12-03T16:13:46.000Z",
+      reply: null,
+    }
+  );
+  assert.deepEqual(
+    normalizeStoredMessage(["16:14:00", "u2", "selam", "yanıt metni"], { channel: "eray", date: "2026-12-03" }),
+    {
+      channel: "eray",
+      user: "u2",
+      message: "selam",
+      timestamp: "2026-12-03T16:14:00.000Z",
+      reply: "yanıt metni",
+    }
+  );
+  assert.deepEqual(
+    normalizeStoredMessage(
+      { channel: "eray", user: "u1", message: "eski", timestamp: "2026-12-03T10:00:00.000Z", reply: null },
+      { channel: "eray", date: "2026-12-03" }
+    ),
+    {
+      channel: "eray",
+      user: "u1",
+      message: "eski",
+      timestamp: "2026-12-03T10:00:00.000Z",
+      reply: null,
+    }
+  );
 });
 
 test("matchesQuery user/message/reply üzerinde case-insensitive çalışır", () => {

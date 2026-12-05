@@ -80,13 +80,18 @@ describe("appendMessages", () => {
 
     const dir = join(base, "paymoneywubby", "2026", "12", "02");
 
-    // messages.json
+    // messages.json (kompakt tuple + minify)
     const jsonRaw = await readFile(join(dir, "messages.json"), "utf-8");
     const parsed = JSON.parse(jsonRaw);
     assert.equal(parsed.length, 1);
-    assert.deepEqual(parsed[0], MSG);
+    assert.deepEqual(parsed[0], ["16:55:33", "flovaar", "i feel a tension"]);
+    assert.ok(!jsonRaw.includes("\n  "), "pretty-print boşlukları olmamalı");
 
-    // messages.md
+    // varsayılan olarak messages.md yazılmaz
+    await assert.rejects(stat(join(dir, "messages.md")), { code: "ENOENT" });
+
+    // writeMarkdown: true ile messages.md yazılır
+    await appendMessages([MSG], { baseDir: base, writeMarkdown: true });
     const mdRaw = await readFile(join(dir, "messages.md"), "utf-8");
     assert.ok(mdRaw.startsWith("# paymoneywubby — 2026-12-02"));
     assert.ok(mdRaw.includes("`16:55:33` **flovaar**: i feel a tension"));
@@ -115,16 +120,16 @@ describe("appendMessages", () => {
     const jsonRaw = await readFile(join(base, "paymoneywubby", "2026", "12", "02", "messages.json"), "utf-8");
     const parsed = JSON.parse(jsonRaw);
     assert.equal(parsed.length, 2);
-    assert.equal(parsed[0].user, "flovaar");
-    assert.equal(parsed[1].user, "second");
+    assert.equal(parsed[0][1], "flovaar");
+    assert.equal(parsed[1][1], "second");
   });
 
   test("append: markdown'e satır ekler, başlık tekrarlanmaz", async () => {
     const { appendMessages } = await import("../src/storage/writer.js");
     const base = await makeTempBase();
 
-    await appendMessages([MSG], { baseDir: base });
-    await appendMessages([{ ...MSG, user: "second", message: "hello" }], { baseDir: base });
+    await appendMessages([MSG], { baseDir: base, writeMarkdown: true });
+    await appendMessages([{ ...MSG, user: "second", message: "hello" }], { baseDir: base, writeMarkdown: true });
 
     const mdRaw = await readFile(join(base, "paymoneywubby", "2026", "12", "02", "messages.md"), "utf-8");
     const headers = mdRaw.split("\n").filter((l) => l.startsWith("# "));
@@ -166,10 +171,15 @@ describe("appendMessages", () => {
     const { appendMessages } = await import("../src/storage/writer.js");
     const base = await makeTempBase();
 
-    await appendMessages([{ ...MSG, reply: "önceki mesaj" }], { baseDir: base });
+    await appendMessages([{ ...MSG, reply: "önceki mesaj" }], { baseDir: base, writeMarkdown: true });
 
     const mdRaw = await readFile(join(base, "paymoneywubby", "2026", "12", "02", "messages.md"), "utf-8");
     assert.ok(mdRaw.includes("(yanıt: önceki mesaj)"));
+
+    const jsonParsed = JSON.parse(
+      await readFile(join(base, "paymoneywubby", "2026", "12", "02", "messages.json"), "utf-8")
+    );
+    assert.deepEqual(jsonParsed[0], ["16:55:33", "flovaar", "i feel a tension", "önceki mesaj"]);
   });
 
   test("boş array → dosya oluşturmaz, hata fırlatmaz", async () => {
@@ -234,7 +244,7 @@ describe("appendMessages dayanıklılık (inceleme C1)", () => {
 
     assert.equal(result.total, 1);
     const parsed = JSON.parse(await readFile(join(dir, "messages.json"), "utf-8"));
-    assert.deepEqual(parsed, [MSG], "append temiz array ile devam etmeli");
+    assert.deepEqual(parsed, [["16:55:33", "flovaar", "i feel a tension"]], "append temiz array ile devam etmeli");
 
     const entries = await readdir(dir);
     const quarantine = entries.find((f) => f.startsWith("messages.json.corrupt-"));
@@ -253,7 +263,7 @@ describe("appendMessages dayanıklılık (inceleme C1)", () => {
     await appendMessages([MSG], { baseDir: base, logger: silent });
 
     const parsed = JSON.parse(await readFile(join(dir, "messages.json"), "utf-8"));
-    assert.deepEqual(parsed, [MSG]);
+    assert.deepEqual(parsed, [["16:55:33", "flovaar", "i feel a tension"]]);
     const entries = await readdir(dir);
     assert.ok(
       entries.some((f) => f.startsWith("messages.json.corrupt-")),
@@ -298,7 +308,7 @@ describe("appendMessages dayanıklılık (inceleme C1)", () => {
   test("başarılı yazımda geçici (tmp) dosya kalmaz", async () => {
     const { appendMessages } = await import("../src/storage/writer.js");
     const base = await makeTempBase();
-    await appendMessages([MSG], { baseDir: base, logger: silent });
+    await appendMessages([MSG], { baseDir: base, logger: silent, writeMarkdown: true });
 
     const entries = await readdir(join(base, "paymoneywubby", "2026", "12", "02"));
     assert.deepEqual(entries.sort(), ["messages.json", "messages.md"]);
