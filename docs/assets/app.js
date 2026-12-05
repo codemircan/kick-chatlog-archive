@@ -525,6 +525,13 @@ function renderSearch(route, seq) {
       !session.scanError;
     if (completedWithErrors) {
       session.errors = 0;
+      // Yeniden başlangıç: taze render'ınki gibi sonuç durumunu ve DOM'u sıfırla
+      // (baştan tarama aynı eşleşmeleri yeniden üretir — yinelenen satır olmasın)
+      session.results = [];
+      session.rendered = 0;
+      session.groups = new Map();
+      session.limit = SEARCH_VISIBLE;
+      session.els.resultsEl.replaceChildren();
       startSearchScan(session, 0);
     } else {
       startSearchScan(session, session.done);
