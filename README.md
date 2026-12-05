@@ -33,6 +33,7 @@ Kod incelemesi düzeltmeleri: **[docs/CODE-REVIEW-FIXES.md](docs/CODE-REVIEW-FIX
 - **Çakışma önleme** — `noOverlap` + süreç-içi in-flight kilidi; flush ve
   push tek kuyrukta sıralanır; kısmi hata toleransı (bir dosya başarısız
   olsa bile diğerleri devam eder)
+- **Arşiv sitesi:** https://codemircan.github.io/kick-chatlog-archive/ (gezinti + tüm geçmişte arama)
 
 ## Mimari
 
