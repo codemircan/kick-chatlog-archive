@@ -6,6 +6,8 @@ import {
   formatTime,
   highlightHtml,
   isTreeCacheFresh,
+  searchAll,
+  createByteCache,
 } from "./core.js";
 
 const TREE_URL = "https://api.github.com/repos/codemircan/kick-chatlog-archive/git/trees/master?recursive=1";
@@ -107,8 +109,7 @@ function safeDecode(s) {
 
 /**
  * Hash'i rotaya ayrıştırır. Bilinmeyen rotalar → ana sayfa.
- * `#/ara` arama görünümü bu tabloya kaydedilmediği sürece ana sayfaya düşer
- * (Task 6 görünümü `views` nesnesine `search` anahtarıyla eklenir).
+ * `#/ara` → `{name: "search"}` (arama görünümü `views` tablosunda kayıtlı).
  */
 function parseRoute(hash) {
   const raw = (hash || "").replace(/^#/, "");
@@ -129,6 +130,7 @@ const views = {
   home: renderHome,
   channel: renderChannel,
   day: renderDay,
+  search: renderSearch,
 };
 
 // --- Yardımcılar ---
@@ -277,6 +279,242 @@ async function renderDay(route, seq) {
   await renderDayMessages(file, flow, seq);
 }
 
+// --- Arama görünümü (tüm geçmiş) ---
+
+const searchCache = createByteCache({ maxBytes: 32 * 1024 * 1024 }); // yaşam boyu tek önbellek (32 MB)
+const SEARCH_VISIBLE = 500; // ilk gösterilen sonuç; sonrası "Daha fazla göster" (DOM şişmesin)
+let searchScan = null; // etkin taramanın AbortController'ı (rota değişince iptal)
+
+/** raw dosyayı metin çeker — `searchAll`'ın fetchJson sözleşmesi (hata → dosya hatası sayılır). */
+async function fetchJson(url, opts) {
+  const res = await fetch(url, opts);
+  if (!res.ok) throw new Error(`Dosya alınamadı (HTTP ${res.status})`);
+  return res.text();
+}
+
+/** Tek arama sonucu satırı: HH:MM + kullanıcı + mesaj; query eşleşmeleri `<mark>` ile vurgulu. */
+function buildSearchRow(msg, query) {
+  const line = el("div", "msg");
+  line.append(el("span", "msg-time", formatTime(msg.timestamp)));
+  const user = el("span", "msg-user");
+  user.innerHTML = highlightHtml(String(msg.user ?? ""), query);
+  line.append(user);
+  const text = el("span", "msg-text");
+  text.innerHTML = highlightHtml(String(msg.message ?? ""), query);
+  line.append(text);
+  if (msg.reply) {
+    const reply = el("div", "msg-reply");
+    reply.innerHTML = highlightHtml(String(msg.reply), query);
+    line.append(reply);
+  }
+  return line;
+}
+
+/** Biriken sonuçları kanal — tarih grupları halinde akıtır; DOM yalnız `limit`'e kadar satır tutar. */
+function appendSearchRows(session) {
+  const upto = Math.min(session.results.length, session.limit);
+  for (let i = session.rendered; i < upto; i++) {
+    const m = session.results[i];
+    const key = `${m.channel}/${m.date}`; // kanal "/" içeremez (yol segmenti)
+    let body = session.groups.get(key);
+    if (!body) {
+      const group = el("div", "result-group");
+      group.append(el("h3", null, `${m.channel} — ${m.date} (UTC)`));
+      body = el("div", "chat");
+      group.append(body);
+      session.els.resultsEl.append(group);
+      session.groups.set(key, body);
+    }
+    const a = document.createElement("a");
+    a.href = `#/kanal/${encodeURIComponent(m.channel)}/${m.date}`;
+    a.style.display = "block"; // satırın tamamı gün görünümüne gider
+    a.append(buildSearchRow(m, session.query));
+    body.append(a);
+  }
+  session.rendered = upto;
+}
+
+/** İlerleme, hata sayacı, İptal/Devam et/Daha fazla göster ve boş durum görünürlüğünü eşitler. */
+function updateSearchChrome(session) {
+  const els = session.els;
+  els.cancelBtn.disabled = !session.running;
+  els.errorBox.hidden = session.errors === 0;
+  if (session.errors > 0) els.errorP.textContent = `${session.errors} dosya okunamadı`;
+  // Kesinti/hata: taranan kısım korunur + "Devam et" (start = done ile sürer)
+  const interrupted =
+    !session.running &&
+    (session.errors > 0 || session.done < session.total || session.aborted || session.scanError != null);
+  els.continueBtn.hidden = !interrupted;
+  els.moreBtn.hidden = session.results.length <= session.limit;
+  els.empty.hidden = session.running || session.results.length > 0;
+}
+
+/** Taramayı `start`'tan sürdürür (kısmi sonuçlar + gruplar aynen kalır). */
+async function runScan(session, start) {
+  const els = session.els;
+  const baseErrors = session.errors; // önceki taramaların hataları sayıma dahil
+  session.running = true;
+  session.aborted = false;
+  session.scanError = null;
+  updateSearchChrome(session);
+  try {
+    for await (const y of searchAll(state.files, {
+      query: session.query,
+      channel: session.channel,
+      fetchJson,
+      cache: searchCache,
+      signal: session.controller.signal,
+      start,
+      onProgress: ({ done, total }) => {
+        session.done = done;
+        session.total = total;
+        els.progress.textContent = `${done}/${total} gün tarandı`;
+      },
+    })) {
+      if (session.seq !== renderSeq) return; // rota değişti
+      session.done = y.done;
+      session.total = y.total;
+      session.errors = baseErrors + y.errors;
+      for (const m of y.matches) session.results.push(m);
+      appendSearchRows(session);
+      updateSearchChrome(session);
+    }
+  } catch (err) {
+    if (session.seq !== renderSeq) return;
+    if (err?.name === "AbortError") session.aborted = true; // İptal: taranan kısım korunur
+    else session.scanError = err; // ağ/beklenmeyen hata: taranan kısım + Devam et
+  } finally {
+    session.running = false;
+    if (session.seq === renderSeq) {
+      els.progress.textContent = `${session.done}/${session.total} gün tarandı`;
+      updateSearchChrome(session);
+    }
+  }
+}
+
+/** Taramayı yeni AbortController ile başlatır; beklenmeyen çökme hata ekranına düşer. */
+function startSearchScan(session, start) {
+  session.controller = new AbortController();
+  searchScan = session.controller;
+  runScan(session, start).catch((err) => {
+    if (session.seq !== renderSeq) return;
+    state.error = err;
+    render();
+  });
+}
+
+function renderSearch(route, seq) {
+  const rawQuery = route.query.get("s");
+  const query = (rawQuery ?? "").trim();
+  const channel = route.query.get("kanal") ?? "";
+
+  // Form: arama kutusu + kanal seçimi ("Tümü") + Ara + İptal
+  const form = document.createElement("form");
+  form.className = "search-form";
+  const input = document.createElement("input");
+  input.type = "search";
+  input.name = "q";
+  input.placeholder = "Tüm geçmişte ara…";
+  input.setAttribute("aria-label", "Ara");
+  input.value = rawQuery ?? "";
+  const select = document.createElement("select");
+  select.name = "kanal";
+  select.setAttribute("aria-label", "Kanal");
+  select.style.cssText =
+    "background:#161a21;color:#e6e6e6;border:1px solid #2a2f3a;border-radius:6px;padding:0.5rem 0.65rem;font:inherit";
+  const optAll = document.createElement("option");
+  optAll.value = "";
+  optAll.textContent = "Tümü";
+  select.append(optAll);
+  const channels = [...new Set(state.files.map((f) => f.channel))].sort((a, b) =>
+    a.localeCompare(b)
+  );
+  for (const ch of channels) {
+    const opt = document.createElement("option");
+    opt.value = ch;
+    opt.textContent = ch;
+    select.append(opt);
+  }
+  select.value = channel;
+  if (select.value !== channel) select.value = ""; // bilinmeyen kanal parametresi → Tümü
+  const submitBtn = el("button", "btn", "Ara");
+  submitBtn.type = "submit";
+  const cancelBtn = el("button", "btn", "İptal");
+  cancelBtn.type = "button";
+  cancelBtn.disabled = true; // yalnız tarama sürerken etkin
+  form.append(input, select, submitBtn, cancelBtn);
+
+  const warning = el("p", "empty", "En az 2 karakter yazın");
+  warning.hidden = true;
+  form.addEventListener("submit", (e) => {
+    e.preventDefault();
+    const data = new FormData(form);
+    const q = String(data.get("q") ?? "").trim();
+    if (q.length < 2) {
+      warning.hidden = false; // kısa sorgu: uyarı, arama yok
+      return;
+    }
+    const kanal = String(data.get("kanal") ?? "");
+    const params = new URLSearchParams({ s: q });
+    if (kanal) params.set("kanal", kanal); // URL durumu: #/ara?s=<q>&kanal=<ad>
+    location.hash = `#/ara?${params.toString()}`;
+  });
+  viewEl.append(form, warning);
+
+  if (rawQuery == null) return; // s yok: yalnız form
+  if (query.length < 2) {
+    warning.hidden = false; // rota URL'den de kısa sorgu gelebilir: uyarı, arama yok
+    return;
+  }
+
+  // Sonuç alanı
+  viewEl.append(el("h2", null, `Arama: ${query}`));
+  const progress = el("p", "stats", "Taranıyor…");
+  const errorBox = el("div", "error");
+  const errorP = el("p", null, "");
+  errorBox.append(errorP);
+  errorBox.hidden = true;
+  const resultsEl = el("div", "results");
+  const empty = el("p", "empty", "Arama sonucu yok");
+  empty.hidden = true;
+  const moreBtn = el("button", "btn", "Daha fazla göster");
+  moreBtn.hidden = true;
+  const continueBtn = el("button", "btn", "Devam et");
+  continueBtn.hidden = true;
+  viewEl.append(progress, errorBox, resultsEl, empty, moreBtn, continueBtn);
+
+  const session = {
+    controller: null,
+    running: false,
+    aborted: false,
+    scanError: null,
+    done: 0,
+    total: 0,
+    errors: 0,
+    query,
+    channel: channel || null,
+    results: [],
+    limit: SEARCH_VISIBLE,
+    rendered: 0,
+    groups: new Map(),
+    seq,
+    els: { progress, errorBox, errorP, resultsEl, empty, moreBtn, continueBtn, cancelBtn },
+  };
+
+  cancelBtn.addEventListener("click", () => session.controller?.abort());
+  moreBtn.addEventListener("click", () => {
+    session.limit += SEARCH_VISIBLE;
+    appendSearchRows(session);
+    updateSearchChrome(session);
+  });
+  continueBtn.addEventListener("click", () => {
+    if (session.running) return;
+    startSearchScan(session, session.done); // start = done: taranan kısım korunur
+  });
+
+  startSearchScan(session, 0);
+}
+
 // --- Kabuk ve render döngüsü ---
 
 function initShell() {
@@ -303,6 +541,8 @@ function renderChrome() {
 
 async function render() {
   const seq = ++renderSeq;
+  searchScan?.abort(); // rota değişti: etkin arama taramasını iptal et
+  searchScan = null;
   renderChrome();
   viewEl.replaceChildren();
 
@@ -321,7 +561,13 @@ async function render() {
 
   const route = parseRoute(location.hash);
   const view = views[route.name] ?? views.home; // bilinmeyen rota → ana sayfa
-  await view(route, seq);
+  try {
+    await view(route, seq);
+  } catch (err) {
+    if (seq !== renderSeq) return; // rota değişti
+    state.error = err; // görünüm hatası → hata ekranı (Tekrar dene → boot)
+    render();
+  }
 }
 
 async function boot() {
