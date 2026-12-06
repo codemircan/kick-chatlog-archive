@@ -298,7 +298,7 @@ function mergeJsonContent(remoteText, localText) {
 /** Metni satırlara böler (trailing newline artefactı hariç). */
 function splitLines(text) {
   if (text === "") return [];
-  const lines = text.split("\n");
+  const lines = text.replace(/\r\n/g, "\n").split("\n");
   if (lines.at(-1) === "") lines.pop();
   return lines;
 }
@@ -344,16 +344,32 @@ function mergeMarkdownContent(remoteText, localText) {
 function mergeJsonLinesContent(remoteText, localText) {
   const remoteLines = splitLines(remoteText);
   const counts = new Map();
+  const seenIds = new Set();
   for (const line of remoteLines) {
     counts.set(line, (counts.get(line) ?? 0) + 1);
+    try {
+      const parsed = JSON.parse(line);
+      const id = entryId(parsed);
+      if (id) seenIds.add(id);
+    } catch {
+      // JSON olmayan satır
+    }
   }
   const merged = [...remoteLines];
   const localSeen = new Map();
   for (const line of splitLines(localText)) {
+    let id = null;
+    try {
+      id = entryId(JSON.parse(line));
+    } catch {
+      // yoksay
+    }
+    if (id && seenIds.has(id)) continue;
     const seen = localSeen.get(line) ?? 0;
     localSeen.set(line, seen + 1);
     const remoteCount = counts.get(line) ?? 0;
     if (seen >= remoteCount) {
+      if (id) seenIds.add(id);
       merged.push(line);
       counts.set(line, remoteCount + 1);
     }
@@ -585,15 +601,18 @@ export function createPusher({ token, owner, repo, octokit } = {}) {
 
     for (const f of files) {
       const remoteSha = remoteTreeMap.get(f.path);
-      let finalContent = f.content;
+      const normalizedLocal = f.path.endsWith(".jsonl") || f.path.endsWith(".json") || f.path.endsWith(".md")
+        ? f.content.replace(/\r\n/g, "\n")
+        : f.content;
+      let finalContent = normalizedLocal;
 
       if (remoteSha) {
-        if (remoteSha === gitBlobSha(f.content)) {
+        if (remoteSha === gitBlobSha(normalizedLocal)) {
           fileResults.push({ path: f.path, sha: remoteSha, skipped: true });
           continue;
         }
         const remoteText = await readRemoteContent(client, owner, repo, f.path, { sha: remoteSha });
-        finalContent = mergeContent(f.path, remoteText, f.content);
+        finalContent = mergeContent(f.path, remoteText, normalizedLocal);
         if (finalContent === remoteText) {
           fileResults.push({ path: f.path, sha: remoteSha, skipped: true });
           continue;
