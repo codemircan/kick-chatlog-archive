@@ -529,3 +529,43 @@ describe("stats", () => {
     assert.equal(app.stats.messages, 2);
   });
 });
+
+// ---- moderasyon & tekilleştirme -------------------------------------------
+
+describe("moderasyon ve id tekilleştirme", () => {
+  test("aynı id ve yıldızlı içerik duplicate oluşturmaz, orijinali korur", async () => {
+    const { app, deps } = await makeApp();
+    app.start();
+
+    app.handleMessage({ ...msg("xqc", "u1", "orijinal"), id: "id-1" });
+    app.handleMessage({ ...msg("xqc", "u1", "****"), id: "id-1" });
+    app.handleMessage({ ...msg("xqc", "u1", "tekrar"), id: "id-1" });
+
+    assert.equal(app.stats.messages, 1);
+    await app.flush();
+    assert.equal(deps.calls.write.length, 1);
+    assert.equal(deps.calls.write[0].msgs.length, 1);
+    assert.equal(deps.calls.write[0].msgs[0].message, "orijinal");
+  });
+
+  test("bufferdaki mesaj silinince orijinal içerik korunarak deleted işaretlenir", async () => {
+    const { app, deps } = await makeApp();
+    app.start();
+
+    app.handleMessage({ ...msg("xqc", "u1", "kötü söz"), id: "id-del" });
+    app.handleModeration({
+      type: "delete",
+      channel: "xqc",
+      messageId: "id-del",
+      deletedAt: "2026-12-03T12:01:00.000Z",
+      deletedBy: "mod",
+    });
+
+    await app.flush();
+    const written = deps.calls.write[0].msgs[0];
+    assert.equal(written.message, "kötü söz");
+    assert.equal(written.deleted, true);
+    assert.equal(written.deletedAt, "2026-12-03T12:01:00.000Z");
+    assert.equal(written.deletedBy, "mod");
+  });
+});

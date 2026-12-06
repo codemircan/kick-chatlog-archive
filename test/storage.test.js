@@ -80,12 +80,11 @@ describe("appendMessages", () => {
 
     const dir = join(base, "paymoneywubby", "2026", "12", "02");
 
-    // messages.json (kompakt tuple + minify)
-    const jsonRaw = await readFile(join(dir, "messages.json"), "utf-8");
-    const parsed = JSON.parse(jsonRaw);
-    assert.equal(parsed.length, 1);
-    assert.deepEqual(parsed[0], ["16:55:33", "flovaar", "i feel a tension"]);
-    assert.ok(!jsonRaw.includes("\n  "), "pretty-print boşlukları olmamalı");
+    // saatlik NDJSON (16.jsonl)
+    const jsonlRaw = await readFile(join(dir, "16.jsonl"), "utf-8");
+    const lines = jsonlRaw.trim().split("\n").map((l) => JSON.parse(l));
+    assert.equal(lines.length, 1);
+    assert.deepEqual(lines[0], ["16:55:33", "flovaar", "i feel a tension"]);
 
     // varsayılan olarak messages.md yazılmaz
     await assert.rejects(stat(join(dir, "messages.md")), { code: "ENOENT" });
@@ -117,8 +116,8 @@ describe("appendMessages", () => {
 
     assert.equal(result.total, 1);
 
-    const jsonRaw = await readFile(join(base, "paymoneywubby", "2026", "12", "02", "messages.json"), "utf-8");
-    const parsed = JSON.parse(jsonRaw);
+    const jsonlRaw = await readFile(join(base, "paymoneywubby", "2026", "12", "02", "16.jsonl"), "utf-8");
+    const parsed = jsonlRaw.trim().split("\n").map((l) => JSON.parse(l));
     assert.equal(parsed.length, 2);
     assert.equal(parsed[0][1], "flovaar");
     assert.equal(parsed[1][1], "second");
@@ -154,13 +153,15 @@ describe("appendMessages", () => {
     assert.equal(result.total, 3);
     assert.equal(result.files.length, 3);
 
-    const day1 = JSON.parse(
-      await readFile(join(base, "paymoneywubby", "2026", "12", "02", "messages.json"), "utf-8")
-    );
-    const day2 = JSON.parse(
-      await readFile(join(base, "paymoneywubby", "2026", "12", "03", "messages.json"), "utf-8")
-    );
-    const xqc = JSON.parse(await readFile(join(base, "xqc", "2026", "12", "02", "messages.json"), "utf-8"));
+    const day1 = (
+      await readFile(join(base, "paymoneywubby", "2026", "12", "02", "16.jsonl"), "utf-8")
+    ).trim().split("\n");
+    const day2 = (
+      await readFile(join(base, "paymoneywubby", "2026", "12", "03", "10.jsonl"), "utf-8")
+    ).trim().split("\n");
+    const xqc = (
+      await readFile(join(base, "xqc", "2026", "12", "02", "16.jsonl"), "utf-8")
+    ).trim().split("\n");
 
     assert.equal(day1.length, 1);
     assert.equal(day2.length, 1);
@@ -176,10 +177,9 @@ describe("appendMessages", () => {
     const mdRaw = await readFile(join(base, "paymoneywubby", "2026", "12", "02", "messages.md"), "utf-8");
     assert.ok(mdRaw.includes("(yanıt: önceki mesaj)"));
 
-    const jsonParsed = JSON.parse(
-      await readFile(join(base, "paymoneywubby", "2026", "12", "02", "messages.json"), "utf-8")
-    );
-    assert.deepEqual(jsonParsed[0], ["16:55:33", "flovaar", "i feel a tension", "önceki mesaj"]);
+    const jsonlRaw = await readFile(join(base, "paymoneywubby", "2026", "12", "02", "16.jsonl"), "utf-8");
+    const jsonParsed = JSON.parse(jsonlRaw.trim());
+    assert.deepEqual(jsonParsed, ["16:55:33", "flovaar", "i feel a tension", "önceki mesaj"]);
   });
 
   test("boş array → dosya oluşturmaz, hata fırlatmaz", async () => {
@@ -232,41 +232,43 @@ describe("appendMessages", () => {
 describe("appendMessages dayanıklılık (inceleme C1)", () => {
   const silent = { log() {}, error() {} };
 
-  test("bozuk messages.json karantinaya alınır, append sıfırdan devam eder", async () => {
-    const { appendMessages } = await import("../src/storage/writer.js");
+  test("bozuk moderation.json karantinaya alınır, append sıfırdan devam eder", async () => {
+    const { appendModerationEvents } = await import("../src/storage/writer.js");
     const base = await makeTempBase();
     const dir = join(base, "paymoneywubby", "2026", "12", "02");
     await mkdir(dir, { recursive: true });
     const corrupt = '{"yarım json';
-    await writeFile(join(dir, "messages.json"), corrupt, "utf-8");
+    await writeFile(join(dir, "moderation.json"), corrupt, "utf-8");
 
-    const result = await appendMessages([MSG], { baseDir: base, logger: silent });
+    const ev = { type: "ban", channel: "paymoneywubby", user: "troll", permanent: true, timestamp: "2026-12-02T16:55:33.000Z" };
+    await appendModerationEvents([ev], { baseDir: base, logger: silent });
 
-    assert.equal(result.total, 1);
-    const parsed = JSON.parse(await readFile(join(dir, "messages.json"), "utf-8"));
-    assert.deepEqual(parsed, [["16:55:33", "flovaar", "i feel a tension"]], "append temiz array ile devam etmeli");
+    const parsed = JSON.parse(await readFile(join(dir, "moderation.json"), "utf-8"));
+    assert.equal(parsed.length, 1);
+    assert.equal(parsed[0].user, "troll");
 
     const entries = await readdir(dir);
-    const quarantine = entries.find((f) => f.startsWith("messages.json.corrupt-"));
+    const quarantine = entries.find((f) => f.startsWith("moderation.json.corrupt-"));
     assert.ok(quarantine, `karantina dosyası beklenirdi: ${entries.join(", ")}`);
     assert.equal(await readFile(join(dir, quarantine), "utf-8"), corrupt, "orijinal içerik korunmalı");
   });
 
-  test("array olmayan messages.json da karantinaya alınır", async () => {
-    const { appendMessages } = await import("../src/storage/writer.js");
+  test("array olmayan moderation.json da karantinaya alınır", async () => {
+    const { appendModerationEvents } = await import("../src/storage/writer.js");
     const base = await makeTempBase();
     const dir = join(base, "paymoneywubby", "2026", "12", "02");
     await mkdir(dir, { recursive: true });
     const corrupt = '{"array_degil": true}';
-    await writeFile(join(dir, "messages.json"), corrupt, "utf-8");
+    await writeFile(join(dir, "moderation.json"), corrupt, "utf-8");
 
-    await appendMessages([MSG], { baseDir: base, logger: silent });
+    const ev = { type: "ban", channel: "paymoneywubby", user: "troll", permanent: true, timestamp: "2026-12-02T16:55:33.000Z" };
+    await appendModerationEvents([ev], { baseDir: base, logger: silent });
 
-    const parsed = JSON.parse(await readFile(join(dir, "messages.json"), "utf-8"));
-    assert.deepEqual(parsed, [["16:55:33", "flovaar", "i feel a tension"]]);
+    const parsed = JSON.parse(await readFile(join(dir, "moderation.json"), "utf-8"));
+    assert.equal(parsed.length, 1);
     const entries = await readdir(dir);
     assert.ok(
-      entries.some((f) => f.startsWith("messages.json.corrupt-")),
+      entries.some((f) => f.startsWith("moderation.json.corrupt-")),
       `karantina beklenirdi: ${entries.join(", ")}`
     );
   });
@@ -299,9 +301,9 @@ describe("appendMessages dayanıklılık (inceleme C1)", () => {
       }
     );
 
-    const first = JSON.parse(
-      await readFile(join(base, "paymoneywubby", "2026", "12", "02", "messages.json"), "utf-8")
-    );
+    const first = (
+      await readFile(join(base, "paymoneywubby", "2026", "12", "02", "16.jsonl"), "utf-8")
+    ).trim().split("\n");
     assert.equal(first.length, 1, "ilk grup gerçekten yazılmış olmalı");
   });
 
@@ -311,7 +313,7 @@ describe("appendMessages dayanıklılık (inceleme C1)", () => {
     await appendMessages([MSG], { baseDir: base, logger: silent, writeMarkdown: true });
 
     const entries = await readdir(join(base, "paymoneywubby", "2026", "12", "02"));
-    assert.deepEqual(entries.sort(), ["messages.json", "messages.md"]);
+    assert.deepEqual(entries.sort(), ["16.jsonl", "messages.md"]);
   });
 });
 
@@ -333,5 +335,100 @@ describe("readMessages", () => {
 
     const read = await readMessages("nobody", "2026-12-02T00:00:00Z", { baseDir: base });
     assert.deepEqual(read, []);
+  });
+});
+
+describe("moderasyon, id tekilleştirme, yıldız koruması ve indeks", () => {
+  test("aynı id iki kez veya yıldızlı içerikle gelirse duplicate/üzerine yazma olmaz", async () => {
+    const { appendMessages, readMessages, isStarredOnly } = await import("../src/storage/writer.js");
+    const base = await makeTempBase();
+
+    assert.equal(isStarredOnly("***"), true);
+    assert.equal(isStarredOnly("merhaba"), false);
+
+    const orig = { ...MSG, id: "msg-1", message: "orijinal metin" };
+    await appendMessages([orig], { baseDir: base });
+    await appendMessages([{ ...orig, message: "****" }, { ...orig, message: "tekrar" }], { baseDir: base });
+
+    const read = await readMessages("paymoneywubby", "2026-12-02T16:55:33.000Z", { baseDir: base });
+    assert.equal(read.length, 1);
+    assert.equal(read[0].message, "orijinal metin");
+    assert.equal(read[0].id, "msg-1");
+  });
+
+  test("markMessagesDeleted orijinal içeriği koruyarak deleted ve deletedAt ekler", async () => {
+    const { appendMessages, markMessagesDeleted, readMessages } = await import("../src/storage/writer.js");
+    const base = await makeTempBase();
+
+    await appendMessages([{ ...MSG, id: "msg-del-1", message: "silinecek mesaj" }], { baseDir: base });
+    const res = await markMessagesDeleted(
+      [
+        {
+          channel: "paymoneywubby",
+          dateStr: "2026-12-02",
+          messageId: "msg-del-1",
+          deletedAt: "2026-12-02T17:00:00.000Z",
+          deletedBy: "mod1",
+        },
+      ],
+      { baseDir: base }
+    );
+
+    assert.equal(res.updated, 1);
+    const read = await readMessages("paymoneywubby", "2026-12-02T16:55:33.000Z", { baseDir: base });
+    assert.equal(read.length, 1);
+    assert.equal(read[0].message, "silinecek mesaj");
+    assert.equal(read[0].deleted, true);
+    assert.equal(read[0].deletedAt, "2026-12-02T17:00:00.000Z");
+    assert.equal(read[0].deletedBy, "mod1");
+  });
+
+  test("appendModerationEvents moderation.json dosyasına yazar", async () => {
+    const { appendModerationEvents } = await import("../src/storage/writer.js");
+    const base = await makeTempBase();
+
+    await appendModerationEvents(
+      [
+        {
+          type: "timeout",
+          channel: "paymoneywubby",
+          user: "troll",
+          moderator: "mod1",
+          permanent: false,
+          duration: 600,
+          durationUnit: "seconds",
+          expiresAt: null,
+          timestamp: "2026-12-02T17:05:00.000Z",
+        },
+      ],
+      { baseDir: base }
+    );
+
+    const raw = await readFile(join(base, "paymoneywubby", "2026", "12", "02", "moderation.json"), "utf-8");
+    const parsed = JSON.parse(raw);
+    assert.equal(parsed.length, 1);
+    assert.equal(parsed[0].type, "timeout");
+    assert.equal(parsed[0].user, "troll");
+    assert.equal(parsed[0].duration, 600);
+  });
+
+  test("buildMessageIndex bugün ve dünün loglarından id indeksini kurar", async () => {
+    const { appendMessages, buildMessageIndex } = await import("../src/storage/writer.js");
+    const base = await makeTempBase();
+    const now = new Date("2026-12-03T12:00:00.000Z");
+
+    await appendMessages(
+      [
+        { ...MSG, id: "y-1", timestamp: "2026-12-02T16:00:00.000Z" },
+        { ...MSG, id: "t-1", timestamp: "2026-12-03T10:00:00.000Z" },
+        { ...MSG, id: "old-1", timestamp: "2026-12-01T10:00:00.000Z" },
+      ],
+      { baseDir: base }
+    );
+
+    const idx = await buildMessageIndex(base, { now });
+    assert.equal(idx.has("y-1"), true);
+    assert.equal(idx.has("t-1"), true);
+    assert.equal(idx.has("old-1"), false, "2 günden eski dosya taranmaz");
   });
 });

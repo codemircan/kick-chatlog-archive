@@ -48,13 +48,20 @@ export function normalizeMessage(channel, data) {
   const raw = data ?? {};
   const username = raw?.sender?.username;
   const content = raw?.content;
-  return {
+  const rawId = raw?.id;
+  const msg = {
     channel,
     user: typeof username === "string" && username.length > 0 ? username : "unknown",
     message: typeof content === "string" ? content : "",
     timestamp: toIso8601(raw?.created_at),
     reply: extractReply(raw),
   };
+  if (typeof rawId === "string" && rawId.length > 0) {
+    msg.id = rawId;
+  } else if (typeof rawId === "number") {
+    msg.id = String(rawId);
+  }
+  return msg;
 }
 
 /**

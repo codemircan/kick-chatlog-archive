@@ -1,13 +1,39 @@
 /* Kick Sohbet Arşivi — koyu tema, tek sayfa uygulaması. */
 
+:root {
+  --bg: #0f1115;
+  --surface: #161a21;
+  --border: #2a2f3a;
+  --text: #e6e6e6;
+  --muted: #9aa4b2;
+  --time: #7d8590;
+  --link: #6cb6ff;
+  --user: #f0a35e;
+  --chip-delete-bg: #262b35;
+  --chip-delete-fg: #b8c1ce;
+  --chip-delete-bd: #3d4554;
+  --chip-timeout-bg: #332312;
+  --chip-timeout-fg: #ffb35c;
+  --chip-timeout-bd: #734b1f;
+  --chip-ban-bg: #361618;
+  --chip-ban-fg: #ff7b72;
+  --chip-ban-bd: #7a2c30;
+  --chip-unban-bg: #122d1d;
+  --chip-unban-fg: #56d364;
+  --chip-unban-bd: #245c38;
+  --chip-hidden-bg: #242730;
+  --chip-hidden-fg: #9aa4b2;
+  --chip-hidden-bd: #3a404d;
+}
+
 * {
   box-sizing: border-box;
 }
 
 body {
   margin: 0;
-  background: #0f1115;
-  color: #e6e6e6;
+  background: var(--bg);
+  color: var(--text);
   font: 15px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif;
 }
 
@@ -190,4 +216,153 @@ h3 {
   .msg-reply {
     margin-left: 0;
   }
+}
+
+/* Moderasyon filtreleri */
+.search-filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.65rem;
+  margin: 0.5rem 0 1rem;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.filter-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  cursor: pointer;
+}
+
+.filter-select {
+  background: var(--surface);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 0.3rem 0.55rem;
+  font: inherit;
+}
+
+/* Moderasyon rozetleri (erişilebilir metin + renk) */
+.mod-chip {
+  display: inline-block;
+  margin-right: 0.4rem;
+  padding: 0.05rem 0.4rem;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  vertical-align: middle;
+  cursor: help;
+}
+
+.mod-chip--delete {
+  background: var(--chip-delete-bg);
+  color: var(--chip-delete-fg);
+  border-color: var(--chip-delete-bd);
+}
+
+.mod-chip--timeout {
+  background: var(--chip-timeout-bg);
+  color: var(--chip-timeout-fg);
+  border-color: var(--chip-timeout-bd);
+}
+
+.mod-chip--ban {
+  background: var(--chip-ban-bg);
+  color: var(--chip-ban-fg);
+  border-color: var(--chip-ban-bd);
+}
+
+.mod-chip--unban {
+  background: var(--chip-unban-bg);
+  color: var(--chip-unban-fg);
+  border-color: var(--chip-unban-bd);
+}
+
+.mod-chip--hidden {
+  background: var(--chip-hidden-bg);
+  color: var(--chip-hidden-fg);
+  border-color: var(--chip-hidden-bd);
+}
+
+.msg--deleted {
+  opacity: 0.58;
+}
+
+.msg--starred .msg-text {
+  font-style: italic;
+  opacity: 0.55;
+}
+
+/* Zaman sırasına karışan ban/timeout/unban satırı */
+.mod-event {
+  margin: 0.3rem 0;
+  padding: 0.2rem 0.5rem;
+  border-left: 3px solid var(--border);
+  color: var(--muted);
+  font-size: 0.88rem;
+}
+
+.mod-event--timeout {
+  border-left-color: var(--chip-timeout-bd);
+  color: var(--chip-timeout-fg);
+}
+
+.mod-event--ban {
+  border-left-color: var(--chip-ban-bd);
+  color: var(--chip-ban-fg);
+}
+
+.mod-event--unban {
+  border-left-color: var(--chip-unban-bd);
+  color: var(--chip-unban-fg);
+}
+
+/* Tıklanabilir kullanıcı adı + moderasyon geçmişi kutusu */
+.msg-user-btn {
+  background: none;
+  border: none;
+  padding: 0;
+  font: inherit;
+  color: inherit;
+  font-weight: inherit;
+  cursor: pointer;
+}
+
+.msg-user-btn:hover {
+  text-decoration: underline;
+}
+
+.user-history {
+  margin: 0.75rem 0 1rem;
+  padding: 0.75rem;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--surface);
+}
+
+.user-history-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.user-history-header h3 {
+  margin: 0;
+}
+
+.user-history ul {
+  margin: 0;
+  padding-left: 1.2rem;
+}
+
+.user-history li {
+  margin: 0.25rem 0;
+  font-size: 0.9rem;
 }

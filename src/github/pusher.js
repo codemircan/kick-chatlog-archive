@@ -6,6 +6,7 @@
 //
 // Repo yolu: chatlogs/<username>/<yyyy>/<mm>/<dd>/<file>
 
+import { createHash } from "node:crypto";
 import { Octokit } from "octokit";
 
 const PATH_SEGMENT_RE = /^[A-Za-z0-9._-]+$/;
@@ -196,15 +197,73 @@ function messageKey(m) {
   return JSON.stringify(m);
 }
 
+function entryId(m) {
+  if (Array.isArray(m)) {
+    const id = m[4]?.id;
+    return typeof id === "string" && id.length > 0 ? id : null;
+  }
+  if (m && typeof m === "object") {
+    return typeof m.id === "string" && m.id.length > 0 ? m.id : null;
+  }
+  return null;
+}
+
+function entryMeta(m) {
+  if (Array.isArray(m)) return m[4] ?? null;
+  return m && typeof m === "object" ? m : null;
+}
+
+function mergeDeletedMeta(target, srcMeta) {
+  if (!srcMeta || srcMeta.deleted !== true) return false;
+  if (Array.isArray(target)) {
+    const cur = target[4] ?? {};
+    if (cur.deleted === true && cur.deletedAt === srcMeta.deletedAt) return false;
+    target[4] = {
+      ...cur,
+      deleted: true,
+      ...(srcMeta.deletedAt ? { deletedAt: srcMeta.deletedAt } : {}),
+      ...(srcMeta.deletedBy ? { deletedBy: srcMeta.deletedBy } : {}),
+    };
+    return true;
+  }
+  if (target && typeof target === "object") {
+    if (target.deleted === true && target.deletedAt === srcMeta.deletedAt) return false;
+    target.deleted = true;
+    if (srcMeta.deletedAt) target.deletedAt = srcMeta.deletedAt;
+    if (srcMeta.deletedBy) target.deletedBy = srcMeta.deletedBy;
+    return true;
+  }
+  return false;
+}
+
 function unionMessages(remote, local) {
   const counts = new Map();
-  const merged = [...remote];
-  for (const m of remote) {
-    const k = messageKey(m);
-    counts.set(k, (counts.get(k) ?? 0) + 1);
+  const byId = new Map();
+  const merged = remote.map((m) => (Array.isArray(m) ? [...m] : m && typeof m === "object" ? { ...m } : m));
+  let mutated = false;
+
+  for (const m of merged) {
+    const id = entryId(m);
+    if (id) {
+      byId.set(id, m);
+    } else {
+      const k = messageKey(m);
+      counts.set(k, (counts.get(k) ?? 0) + 1);
+    }
   }
   const localSeen = new Map();
   for (const m of local) {
+    const id = entryId(m);
+    if (id) {
+      const existing = byId.get(id);
+      if (existing) {
+        if (mergeDeletedMeta(existing, entryMeta(m))) mutated = true;
+        continue;
+      }
+      byId.set(id, m);
+      merged.push(m);
+      continue;
+    }
     const k = messageKey(m);
     const seen = localSeen.get(k) ?? 0;
     localSeen.set(k, seen + 1);
@@ -215,6 +274,7 @@ function unionMessages(remote, local) {
       counts.set(k, remoteCount + 1);
     }
   }
+  merged._mutated = mutated;
   return merged;
 }
 
@@ -229,8 +289,8 @@ function mergeJsonContent(remoteText, localText) {
   const remote = parseJsonArray(remoteText, "uzak");
   const local = parseJsonArray(localText, "yerel");
   const merged = unionMessages(remote, local);
-  if (merged.length === remote.length) {
-    return remoteText; // yerelde yeni mesaj yok → gereksiz PUT atlanır
+  if (merged.length === remote.length && !merged._mutated) {
+    return remoteText; // yerelde yeni mesaj/silme yok → gereksiz PUT atlanır
   }
   return `${JSON.stringify(merged)}\n`;
 }
@@ -281,11 +341,42 @@ function mergeMarkdownContent(remoteText, localText) {
  * @param {string} localText
  * @returns {string}
  */
+function mergeJsonLinesContent(remoteText, localText) {
+  const remoteLines = splitLines(remoteText);
+  const counts = new Map();
+  for (const line of remoteLines) {
+    counts.set(line, (counts.get(line) ?? 0) + 1);
+  }
+  const merged = [...remoteLines];
+  const localSeen = new Map();
+  for (const line of splitLines(localText)) {
+    const seen = localSeen.get(line) ?? 0;
+    localSeen.set(line, seen + 1);
+    const remoteCount = counts.get(line) ?? 0;
+    if (seen >= remoteCount) {
+      merged.push(line);
+      counts.set(line, remoteCount + 1);
+    }
+  }
+  if (merged.length === remoteLines.length) return remoteText;
+  return merged.length > 0 ? `${merged.join("\n")}\n` : "";
+}
+
 function mergeContent(path, remoteText, localText) {
   const name = path.split("/").at(-1);
-  if (name === "messages.json") return mergeJsonContent(remoteText, localText);
+  if (name === "messages.json" || name === "moderation.json") {
+    return mergeJsonContent(remoteText, localText);
+  }
+  if (name.endsWith(".jsonl")) return mergeJsonLinesContent(remoteText, localText);
   if (name === "messages.md") return mergeMarkdownContent(remoteText, localText);
   return localText;
+}
+
+/** Git blob SHA-1 hesaplar (uzak tree SHA ile sıfır-ağ karşılaştırması için). */
+function gitBlobSha(content) {
+  const buf = Buffer.from(content, "utf-8");
+  const header = Buffer.from(`blob ${buf.length}\0`, "utf-8");
+  return createHash("sha1").update(header).update(buf).digest("hex");
 }
 
 /**
@@ -427,5 +518,141 @@ export function createPusher({ token, owner, repo, octokit } = {}) {
     return results;
   }
 
-  return { pushFile, pushFiles, getFileSha };
+  /**
+   * Birden fazla dosyayı Git Data API (Blobs → Tree → Commit → Ref) ile
+   * TEK bir commit altında toplu push eder (ücretsiz standart GitHub API).
+   * Değişmeyen dosyalar atlanır; hiç değişiklik yoksa commit oluşturulmaz.
+   *
+   * @param {Array<{path: string, content: string}>} files
+   * @param {string} message - tek toplu commit mesajı
+   * @param {object} [options]
+   * @param {string} [options.branch="master"]
+   * @returns {Promise<{ok: true, skipped: boolean, commitSha: string, files: Array<{path: string, sha: string, skipped: boolean}>}>}
+   */
+  async function pushBatch(files, message, options = {}) {
+    if (!Array.isArray(files)) {
+      throw new Error("files bir array olmalı");
+    }
+    if (typeof message !== "string" || message.length === 0) {
+      throw new Error("message bir string olmalı");
+    }
+    if (files.length === 0) {
+      return { ok: true, skipped: true, commitSha: "", files: [] };
+    }
+    for (const f of files) {
+      assertValidPath(f.path);
+      if (typeof f.content !== "string") {
+        throw new Error("content bir string olmalı");
+      }
+    }
+
+    const branch = options.branch ?? "master";
+    let baseCommitSha;
+    let baseTreeSha;
+    const remoteTreeMap = new Map();
+    try {
+      const { data: refData } = await client.request("GET /repos/{owner}/{repo}/git/ref/{ref}", {
+        owner,
+        repo,
+        ref: `heads/${branch}`,
+      });
+      baseCommitSha = refData.object.sha;
+
+      const { data: commitData } = await client.request("GET /repos/{owner}/{repo}/git/commits/{commit_sha}", {
+        owner,
+        repo,
+        commit_sha: baseCommitSha,
+      });
+      baseTreeSha = commitData.tree.sha;
+
+      const { data: treeData } = await client.request("GET /repos/{owner}/{repo}/git/trees/{tree_sha}", {
+        owner,
+        repo,
+        tree_sha: baseTreeSha,
+        recursive: "1",
+      });
+      for (const entry of treeData.tree ?? []) {
+        if (entry.type === "blob") {
+          remoteTreeMap.set(entry.path, entry.sha);
+        }
+      }
+    } catch (err) {
+      throw mapError(err);
+    }
+
+    const treeEntries = [];
+    const fileResults = [];
+
+    for (const f of files) {
+      const remoteSha = remoteTreeMap.get(f.path);
+      let finalContent = f.content;
+
+      if (remoteSha) {
+        if (remoteSha === gitBlobSha(f.content)) {
+          fileResults.push({ path: f.path, sha: remoteSha, skipped: true });
+          continue;
+        }
+        const remoteText = await readRemoteContent(client, owner, repo, f.path, { sha: remoteSha });
+        finalContent = mergeContent(f.path, remoteText, f.content);
+        if (finalContent === remoteText) {
+          fileResults.push({ path: f.path, sha: remoteSha, skipped: true });
+          continue;
+        }
+      }
+
+      try {
+        const { data: blobData } = await client.request("POST /repos/{owner}/{repo}/git/blobs", {
+          owner,
+          repo,
+          content: toBase64(finalContent),
+          encoding: "base64",
+        });
+        treeEntries.push({
+          path: f.path,
+          mode: "100644",
+          type: "blob",
+          sha: blobData.sha,
+        });
+        fileResults.push({ path: f.path, sha: blobData.sha, skipped: false });
+      } catch (err) {
+        throw mapError(err);
+      }
+    }
+
+    if (treeEntries.length === 0) {
+      return { ok: true, skipped: true, commitSha: "", files: fileResults };
+    }
+
+    try {
+      const { data: newTree } = await client.request("POST /repos/{owner}/{repo}/git/trees", {
+        owner,
+        repo,
+        base_tree: baseTreeSha,
+        tree: treeEntries,
+      });
+      const { data: newCommit } = await client.request("POST /repos/{owner}/{repo}/git/commits", {
+        owner,
+        repo,
+        message,
+        tree: newTree.sha,
+        parents: [baseCommitSha],
+      });
+      await client.request("PATCH /repos/{owner}/{repo}/git/refs/{ref}", {
+        owner,
+        repo,
+        ref: `heads/${branch}`,
+        sha: newCommit.sha,
+      });
+      return {
+        ok: true,
+        skipped: false,
+        commitSha: newCommit.sha,
+        files: fileResults,
+      };
+    } catch (err) {
+      throw mapError(err);
+    }
+  }
+
+  return { pushFile, pushFiles, pushBatch, getFileSha };
 }

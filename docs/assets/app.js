@@ -1,12 +1,17 @@
 // Site kabuğu: hash router + ağaç yükleme + görüntüleme görünümleri (DOM glue).
 // Saf mantık docs/assets/core.js içindedir; buradaki her şey tarayıcıda doğrulanır.
 import {
+  extractAuxFiles,
   extractLogFiles,
   buildRawUrl,
+  formatDuration,
   formatTime,
-  highlightHtml,
+  getModerationBadges,
+  isStarredContent,
   isTreeCacheFresh,
   normalizeStoredMessage,
+  parseLogText,
+  parseSearchQuery,
   searchAll,
   createByteCache,
 } from "./core.js";
@@ -20,9 +25,10 @@ const app = document.getElementById("app");
 // --- Uygulama durumu ---
 const state = {
   loading: false,
-  files: null,   // extractLogFiles çıktısı (yeni→eski)
-  warning: null, // bayat önbellek uyarısı (rozet metni)
-  error: null,   // ağaç listesi erişim hatası
+  files: null,     // extractLogFiles çıktısı (yeni→eski)
+  auxFiles: null,  // Map<channel|date, {deletionsPath, moderationPath}>
+  warning: null,   // bayat önbellek uyarısı (rozet metni)
+  error: null,     // ağaç listesi erişim hatası
 };
 let renderSeq = 0; // rota değişince eski (askıdaki) render yazmasın
 let badgeEl = null;
@@ -70,13 +76,18 @@ async function loadTree() {
   }
 
   if (res.status === 304 && entry) {
-    return { files: entry.files, warning: null };
+    return {
+      files: entry.files,
+      auxFiles: new Map(entry.aux ?? []),
+      warning: null,
+    };
   }
 
   if (res.status === 403) {
     if (entry && entry.files) {
       return {
         files: entry.files,
+        auxFiles: new Map(entry.aux ?? []),
         warning: "GitHub API limiti doldu — önbellekteki liste gösteriliyor",
       };
     }
@@ -94,8 +105,9 @@ async function loadTree() {
     throw new Error("Ağaç listesi geçersiz (JSON okunamadı)");
   }
   const files = extractLogFiles(data); // truncated ise Türkçe mesajıyla fırlatır
-  writeTreeCache({ etag: res.headers.get("etag"), ts: Date.now(), files });
-  return { files, warning: null };
+  const auxFiles = extractAuxFiles(data);
+  writeTreeCache({ etag: res.headers.get("etag"), ts: Date.now(), files, aux: [...auxFiles.entries()] });
+  return { files, auxFiles, warning: null };
 }
 
 // --- Router ---
@@ -152,46 +164,211 @@ function renderErrorScreen(container, err, retry) {
   container.replaceChildren(box);
 }
 
-/** Tek mesaj satırı: HH:MM (gri) + kullanıcı (renkli) + mesaj; reply tırnaklı alt satır. */
-function buildMsgLine(msg) {
+/** XSS-güvenli metin + `<mark>` vurgusu (innerHTML kullanmaz). */
+function appendHighlightedText(container, text, query) {
+  const s = String(text ?? "");
+  const q = String(query ?? "");
+  if (!q) {
+    container.append(document.createTextNode(s));
+    return;
+  }
+  const lowerS = s.toLowerCase();
+  const lowerQ = q.toLowerCase();
+  let pos = 0;
+  for (let idx = lowerS.indexOf(lowerQ); idx !== -1; idx = lowerS.indexOf(lowerQ, idx + lowerQ.length)) {
+    if (idx > pos) container.append(document.createTextNode(s.slice(pos, idx)));
+    const mark = document.createElement("mark");
+    mark.textContent = s.slice(idx, idx + q.length);
+    container.append(mark);
+    pos = idx + q.length;
+  }
+  if (pos < s.length) container.append(document.createTextNode(s.slice(pos)));
+}
+
+/** Tek moderasyon rozeti (chip) oluşturur; erişilebilir metin + tooltip içerir. */
+function buildModChip(badge) {
+  const chip = el("span", `mod-chip mod-chip--${badge.kind}`, badge.label);
+  chip.title = badge.tooltip;
+  chip.setAttribute("aria-label", `${badge.label}: ${badge.tooltip}`);
+  return chip;
+}
+
+/** Ban/timeout/unban eventini sohbet akışına karışan ayrı satır olarak çizer. */
+function buildModEventLine(ev, onUserClick) {
+  const modObj = ev.moderation ?? {};
+  const t = modObj.type;
+  const action =
+    t === "ban" ? "banlandı" : t === "timeout" ? "susturuldu" : t === "unban" ? "banı kaldırıldı" : "işlem gördü";
+  const dur = t === "timeout" ? formatDuration(modObj.duration) : "";
+  const details = [modObj.mod ? `mod: ${modObj.mod}` : null, dur || null].filter(Boolean).join(", ");
+
+  const line = el("div", `mod-event mod-event--${t}`);
+  line.append(el("span", "msg-time", formatTime(ev.timestamp || modObj.ts || "")));
+  line.append(document.createTextNode("— "));
+  if (onUserClick && ev.user) {
+    const btn = el("button", "msg-user-btn", ev.user);
+    btn.type = "button";
+    btn.addEventListener("click", (e) => {
+      e.preventDefault();
+      e.stopPropagation();
+      onUserClick(ev.user);
+    });
+    line.append(btn);
+  } else {
+    line.append(document.createTextNode(String(ev.user ?? "unknown")));
+  }
+  line.append(document.createTextNode(` ${action}${details ? ` (${details})` : ""} —`));
+  return line;
+}
+
+/** Kullanıcının ban/timeout/unban geçmişini zaman sırasıyla kutu içinde gösterir. */
+function renderUserHistoryPanel(container, username, items) {
+  const target = username.toLowerCase();
+  const events = items
+    .filter((m) => String(m.user ?? "").toLowerCase() === target && (m.kind === "event" || m.moderation || m.deleted || m.banned))
+    .sort((a, b) => String(a.timestamp ?? "").localeCompare(String(b.timestamp ?? "")));
+
+  const box = el("section", "user-history");
+  const header = el("div", "user-history-header");
+  header.append(el("h3", null, `${username} — Moderasyon Geçmişi (${events.length})`));
+  const closeBtn = el("button", "btn", "Kapat");
+  closeBtn.type = "button";
+  closeBtn.addEventListener("click", () => container.replaceChildren());
+  header.append(closeBtn);
+  box.append(header);
+
+  if (events.length === 0) {
+    box.append(el("p", "empty", "Bu görünümde kullanıcıya ait moderasyon kaydı yok."));
+  } else {
+    const ul = document.createElement("ul");
+    for (const ev of events) {
+      const li = document.createElement("li");
+      const badges = getModerationBadges(ev);
+      const time = formatTime(ev.timestamp || ev.moderation?.ts || "");
+      li.append(el("span", "msg-time", time));
+      for (const b of badges) li.append(buildModChip(b));
+      if (ev.message) {
+        li.append(document.createTextNode(ev.message));
+      } else if (ev.moderation?.mod) {
+        li.append(document.createTextNode(`Mod: ${ev.moderation.mod}`));
+      }
+      ul.append(li);
+    }
+    box.append(ul);
+  }
+  container.replaceChildren(box);
+}
+
+/** Tek mesaj satırı: HH:MM + rozetler + kullanıcı + mesaj; reply tırnaklı alt satır. */
+function buildMsgLine(msg, { query = "", onUserClick } = {}) {
+  if (msg.kind === "event") {
+    return buildModEventLine(msg, onUserClick);
+  }
   const line = el("div", "msg");
+  const isBannedOrDeleted = msg.deleted === true || msg.banned === true || msg.moderation?.type === "ban";
+  if (isBannedOrDeleted) line.classList.add("msg--deleted");
+  if (isStarredContent(msg.message)) line.classList.add("msg--starred");
+
   line.append(el("span", "msg-time", formatTime(msg.timestamp)));
+  for (const b of getModerationBadges(msg)) {
+    line.append(buildModChip(b));
+  }
+
   const user = el("span", "msg-user");
-  user.innerHTML = highlightHtml(String(msg.user ?? ""), "");
+  if (onUserClick && msg.user) {
+    const btn = el("button", "msg-user-btn");
+    btn.type = "button";
+    appendHighlightedText(btn, msg.user, query);
+    btn.addEventListener("click", (e) => {
+      e.preventDefault();
+      e.stopPropagation();
+      onUserClick(msg.user);
+    });
+    user.append(btn);
+  } else {
+    appendHighlightedText(user, msg.user ?? "", query);
+  }
   line.append(user);
+
   const text = el("span", "msg-text");
-  text.innerHTML = highlightHtml(String(msg.message ?? ""), "");
+  appendHighlightedText(text, msg.message ?? "", query);
   line.append(text);
+
   if (msg.reply) {
     const reply = el("div", "msg-reply");
-    reply.innerHTML = highlightHtml(String(msg.reply), "");
+    appendHighlightedText(reply, msg.reply, query);
     line.append(reply);
   }
   return line;
 }
 
-/** Gün dosyasını raw'dan çeker ve satırları tek `DocumentFragment` ile bir kez DOM'a ekler. */
-async function renderDayMessages(file, container, seq) {
-  let messages;
+/** Gün dosyasını (saatlik dosyalar + deletions.jsonl + moderation.json) raw'dan çeker ve ekler. */
+async function renderDayMessages(fileOrFiles, container, seq, { historyBox } = {}) {
+  const list = Array.isArray(fileOrFiles) ? fileOrFiles : [fileOrFiles];
+  const sorted = [...list].sort((a, b) => (a.hour ?? "").localeCompare(b.hour ?? ""));
+  const first = sorted[0];
+  const aux = first ? state.auxFiles?.get(`${first.channel}|${first.date}`) : null;
+
+  let messages = [];
   try {
-    const res = await fetch(buildRawUrl(file.path));
-    if (!res.ok) throw new Error(`Dosya alınamadı (HTTP ${res.status})`);
-    messages = await res.json();
+    const texts = await Promise.all(
+      sorted.map(async (f) => {
+        const res = await fetch(buildRawUrl(f.path));
+        if (!res.ok) throw new Error(`Dosya alınamadı (HTTP ${res.status})`);
+        return { file: f, text: await res.text() };
+      })
+    );
+    for (const { file, text } of texts) {
+      for (const entry of parseLogText(text)) {
+        messages.push(normalizeStoredMessage(entry, { channel: file.channel, date: file.date }));
+      }
+    }
+
+    if (aux?.deletionsPath) {
+      const delRes = await fetch(buildRawUrl(aux.deletionsPath)).catch(() => null);
+      if (delRes?.ok) {
+        const delMap = new Map();
+        for (const d of parseLogText(await delRes.text())) {
+          if (d?.id) delMap.set(d.id, d);
+        }
+        for (const m of messages) {
+          if (m.id && delMap.has(m.id)) {
+            const d = delMap.get(m.id);
+            m.deleted = true;
+            if (d.deletedAt) m.deletedAt = d.deletedAt;
+            if (d.deletedBy) m.deletedBy = d.deletedBy;
+          }
+        }
+      }
+    }
+
+    if (aux?.moderationPath) {
+      const modRes = await fetch(buildRawUrl(aux.moderationPath)).catch(() => null);
+      if (modRes?.ok) {
+        for (const ev of parseLogText(await modRes.text())) {
+          messages.push(normalizeStoredMessage(ev, { channel: first.channel, date: first.date }));
+        }
+        messages.sort((a, b) => String(a.timestamp ?? "").localeCompare(String(b.timestamp ?? "")));
+      }
+    }
   } catch (err) {
     if (seq !== renderSeq) return; // rota değişti
     renderErrorScreen(container, err, () => render());
     return;
   }
   if (seq !== renderSeq) return;
-  if (!Array.isArray(messages) || messages.length === 0) {
+  if (messages.length === 0) {
     container.append(el("p", "empty", "Bu gün için mesaj yok"));
     return;
   }
+  const onUserClick = historyBox
+    ? (username) => renderUserHistoryPanel(historyBox, username, messages)
+    : null;
   const frag = document.createDocumentFragment();
-  for (const entry of messages) {
-    frag.append(buildMsgLine(normalizeStoredMessage(entry, { channel: file.channel, date: file.date })));
+  for (const msg of messages) {
+    frag.append(buildMsgLine(msg, { onUserClick }));
   }
-  container.append(frag); // 26k satır tek seferde DOM'a eklenir
+  container.append(frag); // tek seferde DOM'a eklenir
 }
 
 // --- Görünümler ---
@@ -244,42 +421,47 @@ async function renderChannel(route, seq) {
     return;
   }
 
+  const dates = [...new Set(files.map((f) => f.date))];
   viewEl.append(el("h2", null, route.channel));
-  viewEl.append(el("p", "stats", `${files.length} gün`));
+  viewEl.append(el("p", "stats", `${dates.length} gün`));
 
   viewEl.append(el("h3", null, "Günler"));
   const list = document.createElement("ul");
   list.className = "day-list";
-  for (const f of files) {
+  for (const d of dates) {
     const li = document.createElement("li");
     const a = document.createElement("a");
-    a.href = `#/kanal/${encodeURIComponent(route.channel)}/${f.date}`;
-    a.textContent = f.date;
+    a.href = `#/kanal/${encodeURIComponent(route.channel)}/${d}`;
+    a.textContent = d;
     li.append(a);
     list.append(li);
   }
   viewEl.append(list);
 
   // En yeni günün akışı
-  viewEl.append(el("h3", null, `${files[0].date} (UTC)`));
+  const newestDate = dates[0];
+  const newestFiles = files.filter((f) => f.date === newestDate);
+  viewEl.append(el("h3", null, `${newestDate} (UTC)`));
+  const historyBox = el("div", "user-history-slot");
   const flow = el("div", "chat");
-  viewEl.append(flow);
-  await renderDayMessages(files[0], flow, seq);
+  viewEl.append(historyBox, flow);
+  await renderDayMessages(newestFiles, flow, seq, { historyBox });
 }
 
 async function renderDay(route, seq) {
-  const file = state.files.find(
+  const dayFiles = state.files.filter(
     (f) => f.channel === route.channel && f.date === route.date
   );
-  if (!file) {
+  if (dayFiles.length === 0) {
     const channelExists = state.files.some((f) => f.channel === route.channel);
     viewEl.append(el("p", "empty", channelExists ? "Gün bulunamadı" : "Kanal bulunamadı"));
     return;
   }
   viewEl.append(el("h2", null, `${route.channel} — ${route.date} (UTC)`));
+  const historyBox = el("div", "user-history-slot");
   const flow = el("div", "chat");
-  viewEl.append(flow);
-  await renderDayMessages(file, flow, seq);
+  viewEl.append(historyBox, flow);
+  await renderDayMessages(dayFiles, flow, seq, { historyBox });
 }
 
 // --- Arama görünümü (tüm geçmiş) ---
@@ -295,27 +477,18 @@ async function fetchJson(url, opts) {
   return res.text();
 }
 
-/** Tek arama sonucu satırı: HH:MM + kullanıcı + mesaj; query eşleşmeleri `<mark>` ile vurgulu. */
-function buildSearchRow(msg, query) {
-  const line = el("div", "msg");
-  line.append(el("span", "msg-time", formatTime(msg.timestamp)));
-  const user = el("span", "msg-user");
-  user.innerHTML = highlightHtml(String(msg.user ?? ""), query);
-  line.append(user);
-  const text = el("span", "msg-text");
-  text.innerHTML = highlightHtml(String(msg.message ?? ""), query);
-  line.append(text);
-  if (msg.reply) {
-    const reply = el("div", "msg-reply");
-    reply.innerHTML = highlightHtml(String(msg.reply), query);
-    line.append(reply);
-  }
-  return line;
+/** Tek arama sonucu satırı: HH:MM + moderasyon rozetleri + kullanıcı + mesaj. */
+function buildSearchRow(msg, query, onUserClick) {
+  const parsed = parseSearchQuery(query);
+  return buildMsgLine(msg, { query: parsed.text, onUserClick });
 }
 
 /** Biriken sonuçları kanal — tarih grupları halinde akıtır; DOM yalnız `limit`'e kadar satır tutar. */
 function appendSearchRows(session) {
   const upto = Math.min(session.results.length, session.limit);
+  const onUserClick = session.els.historyBox
+    ? (username) => renderUserHistoryPanel(session.els.historyBox, username, session.results)
+    : null;
   for (let i = session.rendered; i < upto; i++) {
     const m = session.results[i];
     const key = `${m.channel}/${m.date}`; // kanal "/" içeremez (yol segmenti)
@@ -331,7 +504,7 @@ function appendSearchRows(session) {
     const a = document.createElement("a");
     a.href = `#/kanal/${encodeURIComponent(m.channel)}/${m.date}`;
     a.style.display = "block"; // satırın tamamı gün görünümüne gider
-    a.append(buildSearchRow(m, session.query));
+    a.append(buildSearchRow(m, session.query, onUserClick));
     body.append(a);
   }
   session.rendered = upto;
@@ -364,6 +537,8 @@ async function runScan(session, start) {
     for await (const y of searchAll(state.files, {
       query: session.query,
       channel: session.channel,
+      onlyModeration: session.onlyModeration,
+      modType: session.modType,
       fetchJson,
       cache: searchCache,
       signal: session.controller.signal,
@@ -409,6 +584,8 @@ function startSearchScan(session, start) {
 function renderSearch(route, seq) {
   const rawQuery = route.query.get("s");
   const query = (rawQuery ?? "").trim();
+  const onlyModeration = route.query.get("onlyMod") === "1";
+  const modType = route.query.get("type") ?? "";
   const channels = [...new Set(state.files.map((f) => f.channel))].sort((a, b) =>
     a.localeCompare(b)
   );
@@ -421,14 +598,13 @@ function renderSearch(route, seq) {
   const input = document.createElement("input");
   input.type = "search";
   input.name = "q";
-  input.placeholder = "Tüm geçmişte ara…";
+  input.placeholder = "Ara… (örn. type:ban mod:isim)";
   input.setAttribute("aria-label", "Ara");
   input.value = rawQuery ?? "";
   const select = document.createElement("select");
   select.name = "kanal";
   select.setAttribute("aria-label", "Kanal");
-  select.style.cssText =
-    "background:#161a21;color:#e6e6e6;border:1px solid #2a2f3a;border-radius:6px;padding:0.5rem 0.65rem;font:inherit";
+  select.className = "filter-select";
   const optAll = document.createElement("option");
   optAll.value = "";
   optAll.textContent = "Tümü";
@@ -447,19 +623,53 @@ function renderSearch(route, seq) {
   cancelBtn.disabled = true; // yalnız tarama sürerken etkin
   form.append(input, select, submitBtn, cancelBtn);
 
+  // Moderasyon filtre satırı: toggle + tür seçimi
+  const filters = el("div", "search-filters");
+  const toggleLabel = el("label", "filter-toggle");
+  const modCheck = document.createElement("input");
+  modCheck.type = "checkbox";
+  modCheck.name = "onlyMod";
+  modCheck.checked = onlyModeration;
+  toggleLabel.append(modCheck, document.createTextNode(" Sadece moderasyon alanlar"));
+
+  const typeSelect = document.createElement("select");
+  typeSelect.name = "type";
+  typeSelect.className = "filter-select";
+  typeSelect.setAttribute("aria-label", "Moderasyon türü");
+  for (const [val, label] of [
+    ["", "Tüm türler"],
+    ["delete", "Silindi"],
+    ["timeout", "Timeout"],
+    ["ban", "Ban"],
+    ["unban", "Ban kalktı"],
+  ]) {
+    const o = document.createElement("option");
+    o.value = val;
+    o.textContent = label;
+    typeSelect.append(o);
+  }
+  typeSelect.value = modType;
+  filters.append(toggleLabel, typeSelect);
+  form.append(filters);
+
   const warning = el("p", "empty", "En az 2 karakter yazın");
   warning.hidden = true;
   form.addEventListener("submit", (e) => {
     e.preventDefault();
     const data = new FormData(form);
     const q = String(data.get("q") ?? "").trim();
-    if (q.length < 2) {
+    const isOnlyMod = modCheck.checked;
+    const selectedType = typeSelect.value;
+    if (q.length < 2 && !isOnlyMod && !selectedType) {
       warning.hidden = false; // kısa sorgu: uyarı, arama yok
       return;
     }
     const kanal = String(data.get("kanal") ?? "");
-    const params = new URLSearchParams({ s: q });
-    if (kanal) params.set("kanal", kanal); // URL durumu: #/ara?s=<q>&kanal=<ad>
+    const params = new URLSearchParams();
+    if (q) params.set("s", q);
+    if (kanal) params.set("kanal", kanal);
+    if (isOnlyMod) params.set("onlyMod", "1");
+    if (selectedType) params.set("type", selectedType);
     warning.hidden = true; // geçerli sorgu: eski uyarı kalksın
     const newHash = `#/ara?${params.toString()}`;
     if (location.hash === newHash) {
@@ -470,14 +680,15 @@ function renderSearch(route, seq) {
   });
   viewEl.append(form, warning);
 
-  if (rawQuery == null) return; // s yok: yalnız form
-  if (query.length < 2) {
+  if (rawQuery == null && !onlyModeration && !modType) return; // filtre/sorgu yok: yalnız form
+  if (query.length < 2 && !onlyModeration && !modType) {
     warning.hidden = false; // rota URL'den de kısa sorgu gelebilir: uyarı, arama yok
     return;
   }
 
   // Sonuç alanı
-  viewEl.append(el("h2", null, `Arama: ${query}`));
+  viewEl.append(el("h2", null, query ? `Arama: ${query}` : "Moderasyon Kayıtları"));
+  const historyBox = el("div", "user-history-slot");
   const progress = el("p", "stats", "Taranıyor…");
   const errorBox = el("div", "error");
   const errorP = el("p", null, "");
@@ -490,7 +701,7 @@ function renderSearch(route, seq) {
   moreBtn.hidden = true;
   const continueBtn = el("button", "btn", "Devam et");
   continueBtn.hidden = true;
-  viewEl.append(progress, errorBox, resultsEl, empty, moreBtn, continueBtn);
+  viewEl.append(historyBox, progress, errorBox, resultsEl, empty, moreBtn, continueBtn);
 
   const session = {
     controller: null,
@@ -502,12 +713,14 @@ function renderSearch(route, seq) {
     errors: 0,
     query,
     channel: channel || null,
+    onlyModeration,
+    modType,
     results: [],
     limit: SEARCH_VISIBLE,
     rendered: 0,
     groups: new Map(),
     seq,
-    els: { progress, errorBox, errorP, resultsEl, empty, moreBtn, continueBtn, cancelBtn },
+    els: { progress, errorBox, errorP, resultsEl, empty, moreBtn, continueBtn, cancelBtn, historyBox },
   };
 
   cancelBtn.addEventListener("click", () => session.controller?.abort());
@@ -606,8 +819,9 @@ async function boot() {
   state.warning = null;
   render(); // yükleniyor ekranı
   try {
-    const { files, warning } = await loadTree();
+    const { files, auxFiles, warning } = await loadTree();
     state.files = files;
+    state.auxFiles = auxFiles;
     state.warning = warning;
   } catch (err) {
     state.error = err;

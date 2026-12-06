@@ -1,5 +1,5 @@
 import { Centrifuge } from "centrifuge";
-import { normalizeMessage } from "../collector/index.js";
+import { normalizeMessage, toIso8601 } from "../collector/index.js";
 
 // Normalizasyon tek kaynaktan: src/collector/index.js
 export { normalizeMessage };
@@ -14,6 +14,67 @@ const BROWSER_UA =
   "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36";
 
 const CHAT_MESSAGE_EVENT = "App\\Events\\ChatMessageEvent";
+const MESSAGE_DELETED_EVENT = "App\\Events\\MessageDeletedEvent";
+const USER_BANNED_EVENT = "App\\Events\\UserBannedEvent";
+const USER_UNBANNED_EVENT = "App\\Events\\UserUnbannedEvent";
+
+/**
+ * Kick moderasyon event'ini normalize eder (silme / ban / timeout / unban).
+ * Desteklenmeyen event ise null döner.
+ *
+ * @param {string} channel
+ * @param {string} eventName
+ * @param {object} rawData
+ * @returns {object|null}
+ */
+export function normalizeModerationEvent(channel, eventName, rawData) {
+  const data = rawData ?? {};
+  if (eventName === MESSAGE_DELETED_EVENT) {
+    const rawId = data?.message?.id ?? data?.id;
+    const messageId = typeof rawId === "string" ? rawId : typeof rawId === "number" ? String(rawId) : "";
+    if (!messageId) return null;
+    const deletedBy = data?.deleted_by?.username ?? data?.moderator?.username ?? null;
+    return {
+      type: "delete",
+      channel,
+      messageId,
+      deletedAt: toIso8601(data?.created_at ?? data?.deleted_at),
+      deletedBy: typeof deletedBy === "string" && deletedBy.length > 0 ? deletedBy : null,
+    };
+  }
+  if (eventName === USER_BANNED_EVENT) {
+    const permanent = Boolean(data?.permanent);
+    const username = data?.user?.username;
+    const mod = data?.banned_by?.username;
+    return {
+      type: permanent ? "ban" : "timeout",
+      channel,
+      user: typeof username === "string" && username.length > 0 ? username : "unknown",
+      moderator: typeof mod === "string" && mod.length > 0 ? mod : null,
+      permanent,
+      duration: data?.duration ?? null,
+      durationUnit: data?.duration_unit ?? null,
+      expiresAt: data?.expires_at ? toIso8601(data.expires_at) : null,
+      timestamp: toIso8601(data?.created_at),
+    };
+  }
+  if (eventName === USER_UNBANNED_EVENT) {
+    const username = data?.user?.username;
+    const mod = data?.unbanned_by?.username ?? data?.banned_by?.username;
+    return {
+      type: "unban",
+      channel,
+      user: typeof username === "string" && username.length > 0 ? username : "unknown",
+      moderator: typeof mod === "string" && mod.length > 0 ? mod : null,
+      permanent: false,
+      duration: null,
+      durationUnit: null,
+      expiresAt: null,
+      timestamp: toIso8601(data?.created_at),
+    };
+  }
+  return null;
+}
 
 /**
  * Kanal bilgisini çeker (id, chatroom.id, followers_count, livestream).
@@ -151,10 +212,18 @@ async function connectStreamer(username, onMessage, options = {}) {
   sub.on("publication", (ctx) => {
     try {
       const payload = ctx?.data;
-      if (payload?.event !== CHAT_MESSAGE_EVENT) return; // diğer event'leri yoksay
+      const eventName = payload?.event;
+      if (!eventName) return;
       const rawData = typeof payload.data === "string" ? JSON.parse(payload.data) : payload.data;
-      const msg = normalizeMessage(username, rawData);
-      onMessage(msg);
+      if (eventName === CHAT_MESSAGE_EVENT) {
+        const msg = normalizeMessage(username, rawData);
+        onMessage(msg);
+        return;
+      }
+      const modEvent = normalizeModerationEvent(username, eventName, rawData);
+      if (modEvent) {
+        options.onModeration?.(modEvent);
+      }
     } catch (err) {
       console.error(`⚠️  Mesaj işleme hatası (${username}):`, err.message);
     }

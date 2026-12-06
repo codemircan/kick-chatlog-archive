@@ -13,7 +13,14 @@
 import { createListener } from "./kick/listener.js";
 import { createPusher } from "./github/pusher.js";
 import { createScheduler, pushPendingLogs, intervalToCron } from "./scheduler/index.js";
-import { appendMessages, DEFAULT_BASE_DIR } from "./storage/writer.js";
+import {
+  appendMessages,
+  appendModerationEvents,
+  buildMessageIndex,
+  DEFAULT_BASE_DIR,
+  isStarredOnly,
+  markMessagesDeleted,
+} from "./storage/writer.js";
 
 /**
  * Config'i doğrular (erken ve açıklayıcı hata için).
@@ -60,6 +67,9 @@ export function createApp({
   pusherFactory = createPusher,
   schedulerFactory = createScheduler,
   writeMessages = appendMessages,
+  markDeleted = markMessagesDeleted,
+  writeModeration = appendModerationEvents,
+  buildIndex = buildMessageIndex,
   pushLogs = pushPendingLogs,
   baseDir = DEFAULT_BASE_DIR,
   logger = console,
@@ -89,11 +99,36 @@ export function createApp({
   };
 
   let buffer = [];
+  let pendingDeletions = [];
+  let pendingModeration = [];
+  const messageIndex = new Map();
+  let indexPromise = null;
   let listener = null;
   let scheduler = null;
   let flushTimer = null;
   let lastPush = null;
   let started = false;
+
+  /** Bugün ve dünün loglarından id -> kayıt indeksini bir kez kurar. */
+  function ensureIndex() {
+    if (!indexPromise) {
+      indexPromise = Promise.resolve()
+        .then(() => buildIndex(baseDir, { logger }))
+        .then((diskIndex) => {
+          if (diskIndex instanceof Map) {
+            for (const [id, entry] of diskIndex) {
+              if (!messageIndex.has(id)) {
+                messageIndex.set(id, entry);
+              }
+            }
+          }
+        })
+        .catch((err) => {
+          logger.error?.(`⚠️ Mesaj indeksi kurulamadı: ${err.message}`);
+        });
+    }
+    return indexPromise;
+  }
 
   // Flush ve push TEK kuyrukta sıralanır: timer + pushJob + stop aynı anda
   // koşamaz (appendMessages read-modify-write → eşzamanlı yazım kaybı olmasın;
@@ -120,36 +155,77 @@ export function createApp({
    * @returns {Promise<{total: number, files: Array}>}
    */
   async function doFlush() {
-    if (buffer.length === 0) {
+    if (buffer.length === 0 && pendingDeletions.length === 0 && pendingModeration.length === 0) {
       return { total: 0, files: [] };
     }
-    const batch = buffer;
-    buffer = [];
-    try {
-      const res = await writeMessages(batch, {
-        baseDir,
-        logger,
-        writeMarkdown: config.enableMarkdown ?? false,
-      });
-      stats.flushes++;
-      stats.flushedMessages += res?.total ?? batch.length;
-      logger.log?.(`💾 ${res?.total ?? batch.length} mesaj diske yazıldı (${res?.files?.length ?? "?"} dosya)`);
-      return res;
-    } catch (err) {
-      const pending = Array.isArray(err.pendingMessages) ? err.pendingMessages : batch;
-      const writtenCount = batch.length - pending.length;
-      buffer = pending.concat(buffer); // sıra korunarak geri al
-      stats.writeErrors++;
-      if (writtenCount > 0) {
-        stats.flushedMessages += writtenCount;
-        logger.error?.(
-          `✖ Kısmi yazım: ${writtenCount} mesaj yazıldı, ${pending.length} mesaj buffer'a geri alındı: ${err.message}`
-        );
-      } else {
-        logger.error?.(`✖ Yazım hatası (${batch.length} mesaj buffer'a geri alındı): ${err.message}`);
+
+    let res = { total: 0, files: [] };
+    if (buffer.length > 0) {
+      const batch = buffer;
+      buffer = [];
+      try {
+        res = await writeMessages(batch, {
+          baseDir,
+          logger,
+          writeMarkdown: config.enableMarkdown ?? false,
+        });
+        stats.flushes++;
+        stats.flushedMessages += res?.total ?? batch.length;
+        logger.log?.(`💾 ${res?.total ?? batch.length} mesaj diske yazıldı (${res?.files?.length ?? "?"} dosya)`);
+      } catch (err) {
+        const pending = Array.isArray(err.pendingMessages) ? err.pendingMessages : batch;
+        const writtenCount = batch.length - pending.length;
+        buffer = pending.concat(buffer); // sıra korunarak geri al
+        stats.writeErrors++;
+        if (writtenCount > 0) {
+          stats.flushedMessages += writtenCount;
+          logger.error?.(
+            `✖ Kısmi yazım: ${writtenCount} mesaj yazıldı, ${pending.length} mesaj buffer'a geri alındı: ${err.message}`
+          );
+        } else {
+          logger.error?.(`✖ Yazım hatası (${batch.length} mesaj buffer'a geri alındı): ${err.message}`);
+        }
+        throw err;
       }
-      throw err;
     }
+
+    if (pendingDeletions.length > 0) {
+      await ensureIndex();
+      const delBatch = pendingDeletions;
+      pendingDeletions = [];
+      try {
+        const resolved = delBatch.map((d) => {
+          const indexed = messageIndex.get(d.messageId);
+          if (indexed) {
+            indexed.record.deleted = true;
+            indexed.record.deletedAt = d.deletedAt;
+            if (d.deletedBy) indexed.record.deletedBy = d.deletedBy;
+          }
+          return {
+            ...d,
+            channel: indexed?.channel ?? d.channel,
+            dateStr: indexed?.dateStr ?? d.deletedAt.substring(0, 10),
+          };
+        });
+        await markDeleted(resolved, { baseDir, logger });
+      } catch (err) {
+        pendingDeletions = delBatch.concat(pendingDeletions);
+        logger.error?.(`✖ Silme işaretleme hatası: ${err.message}`);
+      }
+    }
+
+    if (pendingModeration.length > 0) {
+      const modBatch = pendingModeration;
+      pendingModeration = [];
+      try {
+        await writeModeration(modBatch, { baseDir, logger });
+      } catch (err) {
+        pendingModeration = modBatch.concat(pendingModeration);
+        logger.error?.(`✖ Moderasyon logu yazım hatası: ${err.message}`);
+      }
+    }
+
+    return res;
   }
 
   /** Serialize edilmiş flush. */
@@ -192,6 +268,19 @@ export function createApp({
    */
   function handleMessage(msg) {
     if (!msg || typeof msg !== "object") return;
+    const id = typeof msg.id === "string" && msg.id.length > 0 ? msg.id : null;
+    if (id) {
+      if (messageIndex.has(id)) {
+        // Aynı ID zaten varsa (yıldızlı sansür veya duplicate) üzerine yazma
+        if (isStarredOnly(msg.message)) return;
+        return;
+      }
+      const dateStr =
+        typeof msg.timestamp === "string" && msg.timestamp.length >= 10
+          ? msg.timestamp.substring(0, 10)
+          : new Date().toISOString().substring(0, 10);
+      messageIndex.set(id, { channel: msg.channel, dateStr, record: msg });
+    }
     stats.messages++;
     buffer.push(msg);
     if (logMessages) {
@@ -199,6 +288,33 @@ export function createApp({
     }
     if (buffer.length >= messageLimit) {
       flush().catch(() => {}); // hata doFlush içinde loglandı
+    }
+  }
+
+  /**
+   * Dinleyiciden gelen moderasyon event'ini işler (silme, ban, timeout, unban).
+   * @param {object} event
+   */
+  function handleModeration(event) {
+    if (!event || typeof event !== "object") return;
+    if (event.type === "delete" && event.messageId) {
+      const buffered = buffer.find((m) => m.id === event.messageId);
+      if (buffered) {
+        buffered.deleted = true;
+        buffered.deletedAt = event.deletedAt;
+        if (event.deletedBy) buffered.deletedBy = event.deletedBy;
+        return;
+      }
+      pendingDeletions.push({
+        channel: event.channel,
+        messageId: event.messageId,
+        deletedAt: event.deletedAt,
+        deletedBy: event.deletedBy ?? null,
+      });
+      return;
+    }
+    if (event.type === "ban" || event.type === "timeout" || event.type === "unban") {
+      pendingModeration.push(event);
     }
   }
 
@@ -214,7 +330,11 @@ export function createApp({
     logger.log?.(`   Staging: ${baseDir}`);
 
     logger.log?.(`\n🔌 Kick'e bağlanılıyor (${config.streamers.length} kanal)...`);
-    listener = listenerFactory(config.streamers, handleMessage, { logger: true });
+    ensureIndex();
+    listener = listenerFactory(config.streamers, handleMessage, {
+      logger: true,
+      onModeration: handleModeration,
+    });
 
     scheduler = schedulerFactory({
       job: pushJob,
@@ -275,6 +395,7 @@ export function createApp({
     start,
     stop,
     handleMessage,
+    handleModeration,
     /** Test/acil: bir sonraki push çevrimini hemen çalıştırır. */
     runPush: () => pushJob(),
     /** Test: bekleyen buffer'ı hemen diske yazar. */

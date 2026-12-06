@@ -53,7 +53,16 @@ export async function collectPendingLogs(baseDir = DEFAULT_BASE_DIR) {
   const files = [];
   for (const dirent of dirents) {
     if (!dirent.isFile()) continue;
-    if (dirent.name !== "messages.json" && dirent.name !== "messages.md") continue;
+    const isHourlyJsonl = /^\d{2}\.jsonl$/.test(dirent.name);
+    if (
+      !isHourlyJsonl &&
+      dirent.name !== "deletions.jsonl" &&
+      dirent.name !== "messages.json" &&
+      dirent.name !== "messages.md" &&
+      dirent.name !== "moderation.json"
+    ) {
+      continue;
+    }
 
     const abs = join(dirent.parentPath, dirent.name);
     const segments = relative(baseDir, dirent.parentPath).split(sep);
@@ -119,26 +128,75 @@ export async function pushPendingLogs({ pusher, baseDir = DEFAULT_BASE_DIR, clea
 
   const todayStr = new Date().toISOString().substring(0, 10);
 
-  for (const f of files) {
-    const key = `${f.channel}|${f.date}`;
-    try {
-      const content = await readFile(f.abs, "utf-8");
-      const message = buildCommitMessage(f.channel, `${f.date}T00:00:00Z`);
-      const res = await pusher.pushFile(f.repoPath, content, message);
-      results.pushed++;
-      if (res?.skipped) {
-        results.skipped++;
-        logger.log?.(`⏭ Güncel, atlandı: ${f.repoPath}`);
-      } else {
-        results.files.push({ repoPath: f.repoPath, sha: res.sha, commitSha: res.commitSha });
-        logger.log?.(`📤 Push: ${f.repoPath}`);
+  if (typeof pusher.pushBatch === "function") {
+    const batch = [];
+    for (const f of files) {
+      try {
+        const content = await readFile(f.abs, "utf-8");
+        batch.push({ path: f.repoPath, content, file: f });
+      } catch (err) {
+        const key = `${f.channel}|${f.date}`;
+        results.failed++;
+        results.errors.push({ path: f.repoPath, error: err.message });
+        groups.get(key).ok = false;
+        logger.error?.(`✖ Dosya okuma hatası (${f.repoPath}): ${err.message}`);
       }
-      groups.get(key).pushedCount = (groups.get(key).pushedCount ?? 0) + 1;
-    } catch (err) {
-      results.failed++;
-      results.errors.push({ path: f.repoPath, error: err.message });
-      groups.get(key).ok = false;
-      logger.error?.(`✖ Push hatası (${f.repoPath}): ${err.message}`);
+    }
+
+    if (batch.length > 0) {
+      try {
+        const commitMsg = `chatlogs: toplu guncelleme (${todayStr})`;
+        const res = await pusher.pushBatch(
+          batch.map(({ path, content }) => ({ path, content })),
+          commitMsg
+        );
+        for (const item of res?.files ?? []) {
+          const matched = batch.find((b) => b.path === item.path);
+          if (matched) {
+            const key = `${matched.file.channel}|${matched.file.date}`;
+            groups.get(key).pushedCount = (groups.get(key).pushedCount ?? 0) + 1;
+          }
+          results.pushed++;
+          if (item.skipped) {
+            results.skipped++;
+            logger.log?.(`⏭ Güncel, atlandı: ${item.path}`);
+          } else {
+            results.files.push({ repoPath: item.path, sha: item.sha, commitSha: res.commitSha });
+            logger.log?.(`📤 Push (toplu commit): ${item.path}`);
+          }
+        }
+      } catch (err) {
+        for (const b of batch) {
+          const key = `${b.file.channel}|${b.file.date}`;
+          results.failed++;
+          results.errors.push({ path: b.path, error: err.message });
+          groups.get(key).ok = false;
+        }
+        logger.error?.(`✖ Toplu push hatası: ${err.message}`);
+      }
+    }
+  } else {
+    for (const f of files) {
+      const key = `${f.channel}|${f.date}`;
+      try {
+        const content = await readFile(f.abs, "utf-8");
+        const message = buildCommitMessage(f.channel, `${f.date}T00:00:00Z`);
+        const res = await pusher.pushFile(f.repoPath, content, message);
+        results.pushed++;
+        if (res?.skipped) {
+          results.skipped++;
+          logger.log?.(`⏭ Güncel, atlandı: ${f.repoPath}`);
+        } else {
+          results.files.push({ repoPath: f.repoPath, sha: res.sha, commitSha: res.commitSha });
+          logger.log?.(`📤 Push: ${f.repoPath}`);
+        }
+        groups.get(key).pushedCount = (groups.get(key).pushedCount ?? 0) + 1;
+      } catch (err) {
+        results.failed++;
+        results.errors.push({ path: f.repoPath, error: err.message });
+        groups.get(key).ok = false;
+        logger.error?.(`✖ Push hatası (${f.repoPath}): ${err.message}`);
+      }
     }
   }
 

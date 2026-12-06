@@ -1,10 +1,21 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { parseLogPath, extractLogFiles, buildRawUrl, formatTime, matchesQuery, highlightHtml, createByteCache, normalizeStoredMessage, searchAll, isTreeCacheFresh } from "../docs/assets/core.js";
+import { parseLogPath, extractLogFiles, extractAuxFiles, buildRawUrl, formatDuration, formatTime, getModerationBadges, isStarredContent, matchesQuery, matchesSearch, highlightHtml, createByteCache, normalizeStoredMessage, parseLogText, parseSearchQuery, searchAll, isTreeCacheFresh } from "../docs/assets/core.js";
 
-test("parseLogPath geçerli gün dosyasını ayrıştırır", () => {
+test("parseLogPath geçerli gün ve saat dosyalarını ayrıştırır", () => {
   assert.deepEqual(parseLogPath("chatlogs/xqc/2026/12/03/messages.json"),
     { channel: "xqc", date: "2026-12-03" });
+  assert.deepEqual(parseLogPath("chatlogs/xqc/2026/12/03/16.jsonl"),
+    { channel: "xqc", date: "2026-12-03", hour: "16" });
+});
+
+test("parseLogText hem JSON dizisi hem tek/çok satırlı JSONL parse eder", () => {
+  assert.deepEqual(parseLogText('[{"user":"a","message":"1"}]'), [{ user: "a", message: "1" }]);
+  assert.deepEqual(parseLogText('["16:00:00","a","1"]'), [["16:00:00", "a", "1"]]);
+  assert.deepEqual(parseLogText('["16:00:00","a","1"]\n["16:00:01","b","2"]\n'), [
+    ["16:00:00", "a", "1"],
+    ["16:00:01", "b", "2"],
+  ]);
 });
 
 test("parseLogPath geçersiz yolları null döner", () => {
@@ -267,4 +278,51 @@ test("abort sonrası yeni fetch çağrılmaz", async () => {
   assert.ok(aborted, "abort sinyali AbortError ile sonuçlanmalı");
   assert.equal(yields.length, 0, "iptalden sonra batch yield edilmemeli");
   assert.ok(calls <= 9, `iptal sonrası çağrı ${calls} — ilk batch + belki 1 kontrol`);
+});
+
+test("moderasyon yardımcıları: formatDuration, isStarredContent, getModerationBadges", () => {
+  assert.equal(formatDuration(600), "10dk");
+  assert.equal(formatDuration(45), "45sn");
+  assert.equal(formatDuration(3600), "1sa");
+  assert.equal(isStarredContent("***"), true);
+  assert.equal(isStarredContent("selam"), false);
+
+  const badges = getModerationBadges({
+    deleted: true,
+    deletedAt: "2026-12-03T16:00:00Z",
+    message: "****",
+    moderation: { type: "timeout", mod: "abc", duration: 600, ts: "2026-12-03T16:00:00Z" },
+  });
+  assert.deepEqual(badges.map((b) => b.label), ["SİLİNDİ", "TIMEOUT 10dk", "GİZLENDİ"]);
+  assert.ok(badges[1].tooltip.includes("abc") && badges[1].tooltip.includes("10dk"));
+});
+
+test("parseSearchQuery ve matchesSearch type:/mod: operatörlerini ve toggle'ı destekler", () => {
+  const parsed = parseSearchQuery("type:timeout mod:Abc merhaba");
+  assert.deepEqual(parsed, { text: "merhaba", type: "timeout", mod: "abc" });
+
+  const msg = {
+    user: "xuser",
+    message: "merhaba chat",
+    moderation: { type: "timeout", mod: "AbcMod", duration: 600 },
+  };
+  const plain = { user: "yuser", message: "merhaba chat" };
+
+  assert.equal(matchesSearch(msg, parsed), true);
+  assert.equal(matchesSearch(plain, parsed), false);
+  assert.equal(matchesSearch(plain, { text: "merhaba", type: "", mod: "" }, { onlyModeration: true }), false);
+  assert.equal(matchesSearch(msg, { text: "", type: "", mod: "" }, { onlyModeration: true, modType: "timeout" }), true);
+});
+
+test("extractAuxFiles deletions.jsonl ve moderation.json yollarını eşler", () => {
+  const aux = extractAuxFiles({
+    tree: [
+      { path: "chatlogs/eray/2026/12/03/deletions.jsonl" },
+      { path: "chatlogs/eray/2026/12/03/moderation.json" },
+    ],
+  });
+  assert.deepEqual(aux.get("eray|2026-12-03"), {
+    deletionsPath: "chatlogs/eray/2026/12/03/deletions.jsonl",
+    moderationPath: "chatlogs/eray/2026/12/03/moderation.json",
+  });
 });

@@ -73,7 +73,7 @@ describe("config module", () => {
 
     const config = loadConfig();
 
-    assert.equal(config.pushIntervalMinutes, 15);
+    assert.equal(config.pushIntervalMinutes, 30);
     assert.equal(config.minFollowers, 10000);
   });
 
