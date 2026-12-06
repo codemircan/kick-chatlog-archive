@@ -57,6 +57,7 @@ export async function collectPendingLogs(baseDir = DEFAULT_BASE_DIR) {
     if (
       !isHourlyJsonl &&
       dirent.name !== "deletions.jsonl" &&
+      dirent.name !== "viewers.jsonl" &&
       dirent.name !== "messages.json" &&
       dirent.name !== "messages.md" &&
       dirent.name !== "moderation.json"

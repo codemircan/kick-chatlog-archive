@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { parseLogPath, extractLogFiles, extractAuxFiles, buildRawUrl, formatDuration, formatTime, getModerationBadges, isStarredContent, matchesQuery, matchesSearch, highlightHtml, createByteCache, normalizeStoredMessage, parseLogText, parseSearchQuery, searchAll, isTreeCacheFresh } from "../docs/assets/core.js";
+import { computeDayAnalytics, detectEngagementAnomalies, parseLogPath, extractLogFiles, extractAuxFiles, buildRawUrl, formatDuration, formatTime, getModerationBadges, isStarredContent, matchesQuery, matchesSearch, highlightHtml, createByteCache, normalizeStoredMessage, parseLogText, parseSearchQuery, parseViewerText, searchAll, isTreeCacheFresh } from "../docs/assets/core.js";
 
 test("parseLogPath geçerli gün ve saat dosyalarını ayrıştırır", () => {
   assert.deepEqual(parseLogPath("chatlogs/xqc/2026/12/03/messages.json"),
@@ -325,4 +325,69 @@ test("extractAuxFiles deletions.jsonl ve moderation.json yollarını eşler", ()
     deletionsPath: "chatlogs/eray/2026/12/03/deletions.jsonl",
     moderationPath: "chatlogs/eray/2026/12/03/moderation.json",
   });
+});
+
+test("computeDayAnalytics ve detectEngagementAnomalies izleyici sıçraması + düşük chatter anomalisini yakalar", () => {
+  const viewerSamples = [
+    ...parseViewerText('["16:00",1000]\n["16:05",1050]\n["16:10",980]\n["16:15",3200]\n["16:20",3400]\n'),
+  ];
+  const messages = [];
+  // İlk 3 pencerede 20'şer benzersiz chatter (~%2), son 2 pencerede izleyici 3.2x artarken chatter 5'e düşer (~%0.15)
+  for (const [hhmm, n] of [["16:01", 20], ["16:06", 20], ["16:11", 20], ["16:16", 5], ["16:21", 5]]) {
+    for (let i = 0; i < n; i++) {
+      messages.push({
+        user: `u${i}`,
+        message: i === 0 ? "[emote:123:KEKW] selam" : "selam",
+        timestamp: `2026-12-06T${hhmm}:00.000Z`,
+      });
+    }
+  }
+
+  const analytics = computeDayAnalytics(messages, viewerSamples);
+  assert.equal(analytics.totalMessages, 70);
+  assert.equal(analytics.peakViewers, 3400);
+  assert.equal(analytics.topEmotes[0].name, "KEKW");
+  assert.equal(analytics.topEmotes[0].count, 5);
+  assert.equal(analytics.anomalies.length, 1);
+  assert.equal(analytics.anomalies[0].startTime, "16:15");
+  assert.equal(analytics.anomalies[0].endTime, "16:20");
+});
+
+test("raid ve room_mode olayları grafik işaretçilerine ve anomali açıklamasına eklenir", async () => {
+  const { normalizeModerationEvent } = await import("../src/kick/listener.js");
+
+  const raidEv = normalizeModerationEvent("eray", "App\\Events\\StreamHostEvent", {
+    host_username: "jahrein",
+    number_viewers: 2500,
+    optional_message: "iyi yayınlar",
+    created_at: "2026-12-06T16:15:30Z",
+  });
+  assert.equal(raidEv.type, "raid");
+  assert.equal(raidEv.user, "jahrein");
+  assert.equal(raidEv.viewers, 2500);
+
+  const modeEv = normalizeModerationEvent("eray", "App\\Events\\ChatroomUpdatedEvent", {
+    subscribers_mode: { enabled: true },
+    emotes_mode: { enabled: false },
+    created_at: "2026-12-06T16:16:00Z",
+  });
+  assert.equal(modeEv.type, "room_mode");
+  assert.equal(modeEv.subMode, true);
+  assert.equal(modeEv.emoteMode, false);
+
+  const viewerSamples = parseViewerText('["16:00",1000]\n["16:05",1050]\n["16:10",980]\n["16:15",3200]\n');
+  const msgs = [
+    ...Array.from({ length: 20 }, (_, i) => ({ user: `u${i}`, message: "a", timestamp: "2026-12-06T16:01:00Z" })),
+    ...Array.from({ length: 20 }, (_, i) => ({ user: `u${i}`, message: "a", timestamp: "2026-12-06T16:06:00Z" })),
+    ...Array.from({ length: 20 }, (_, i) => ({ user: `u${i}`, message: "a", timestamp: "2026-12-06T16:11:00Z" })),
+    ...Array.from({ length: 5 }, (_, i) => ({ user: `u${i}`, message: "a", timestamp: "2026-12-06T16:16:00Z" })),
+    normalizeStoredMessage(raidEv, { channel: "eray", date: "2026-12-06" }),
+    normalizeStoredMessage(modeEv, { channel: "eray", date: "2026-12-06" }),
+  ];
+
+  const analytics = computeDayAnalytics(msgs, viewerSamples);
+  assert.equal(analytics.markers.length, 2);
+  assert.equal(analytics.markers[0].label, "RAID +2500");
+  assert.equal(analytics.markers[1].label, "SUB AÇIK");
+  assert.equal(analytics.anomalies[0].explainedBy, "raid");
 });

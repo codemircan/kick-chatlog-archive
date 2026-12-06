@@ -322,6 +322,16 @@ h3 {
   color: var(--chip-unban-fg);
 }
 
+.mod-event--raid {
+  border-left-color: #6cb6ff;
+  color: #6cb6ff;
+}
+
+.mod-event--room_mode {
+  border-left-color: #a371f7;
+  color: #c9a8ff;
+}
+
 /* Tıklanabilir kullanıcı adı + moderasyon geçmişi kutusu */
 .msg-user-btn {
   background: none;
@@ -365,4 +375,114 @@ h3 {
 .user-history li {
   margin: 0.25rem 0;
   font-size: 0.9rem;
+}
+
+/* Özet & Analiz paneli */
+.analytics-panel {
+  margin: 0.75rem 0 1rem;
+  padding: 0.75rem;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--surface);
+}
+
+.analytics-panel summary {
+  cursor: pointer;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.analytics-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 0.5rem;
+  margin: 0.75rem 0;
+}
+
+.analytics-card {
+  padding: 0.5rem 0.65rem;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--bg);
+}
+
+.analytics-card-label {
+  display: block;
+  font-size: 0.78rem;
+  color: var(--muted);
+}
+
+.analytics-card-val {
+  font-size: 1.05rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.analytics-chart-wrap {
+  margin: 0.5rem 0;
+}
+
+.analytics-chart {
+  width: 100%;
+  height: auto;
+  display: block;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+}
+
+.analytics-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 0.35rem;
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+
+.legend-dot {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 2px;
+  margin-right: 0.3rem;
+  vertical-align: middle;
+}
+
+.anomaly-notes {
+  margin: 0.65rem 0;
+  padding: 0.55rem 0.75rem;
+  border: 1px solid var(--chip-timeout-bd);
+  border-radius: 6px;
+  background: var(--chip-timeout-bg);
+  color: var(--chip-timeout-fg);
+  font-size: 0.86rem;
+}
+
+.anomaly-notes ul {
+  margin: 0.3rem 0 0;
+  padding-left: 1.2rem;
+}
+
+.analytics-lists {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 0.75rem;
+  margin-top: 0.65rem;
+  font-size: 0.88rem;
+}
+
+.analytics-lists h4 {
+  margin: 0 0 0.35rem;
+  font-size: 0.88rem;
+  color: var(--muted);
+}
+
+.analytics-lists ol {
+  margin: 0;
+  padding-left: 1.25rem;
+}
+
+.analytics-lists li {
+  margin: 0.18rem 0;
 }

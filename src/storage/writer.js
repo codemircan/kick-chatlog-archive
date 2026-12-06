@@ -577,6 +577,76 @@ export async function appendModerationEvents(events, options = {}) {
 }
 
 /**
+ * Canlı izleyici örneklemlerini günlük viewers.jsonl dosyasına O(1) append ile yazar.
+ * Satır biçimi: ["HH:MM", viewerCount]
+ *
+ * @param {Array<{channel: string, viewerCount: number, timestamp?: string}>} samples
+ * @param {object} [options]
+ * @param {string} [options.baseDir]
+ * @returns {Promise<{ total: number }>}
+ */
+export async function appendViewerSamples(samples, options = {}) {
+  if (!Array.isArray(samples) || samples.length === 0) {
+    return { total: 0 };
+  }
+  const baseDir = options.baseDir ?? DEFAULT_BASE_DIR;
+  const groups = new Map();
+
+  for (const s of samples) {
+    if (!s?.channel || typeof s.viewerCount !== "number" || !Number.isFinite(s.viewerCount)) continue;
+    assertValidChannel(s.channel);
+    const date = new Date(s.timestamp ?? Date.now());
+    if (Number.isNaN(date.getTime())) continue;
+    const iso = date.toISOString();
+    const dateStr = iso.substring(0, 10);
+    const hhmm = iso.substring(11, 16);
+    const key = `${s.channel}|${dateStr}`;
+    if (!groups.has(key)) {
+      groups.set(key, {
+        dir: buildLogDir(s.channel, date, baseDir),
+        lines: [],
+      });
+    }
+    groups.get(key).lines.push(JSON.stringify([hhmm, Math.max(0, Math.round(s.viewerCount))]));
+  }
+
+  let total = 0;
+  for (const group of groups.values()) {
+    await mkdir(group.dir, { recursive: true });
+    await appendFile(join(group.dir, "viewers.jsonl"), `${group.lines.join("\n")}\n`, "utf-8");
+    total += group.lines.length;
+  }
+  return { total };
+}
+
+/**
+ * Bir günün viewers.jsonl dosyasını okur.
+ * @param {string} channel
+ * @param {string|Date|number} timestamp
+ * @param {object} [options]
+ * @param {string} [options.baseDir]
+ * @returns {Promise<Array<{channel: string, timestamp: string, viewerCount: number}>>}
+ */
+export async function readViewerSamples(channel, timestamp, options = {}) {
+  const baseDir = options.baseDir ?? DEFAULT_BASE_DIR;
+  const dir = buildLogDir(channel, timestamp, baseDir);
+  const dateStr = new Date(timestamp).toISOString().substring(0, 10);
+  const lines = await readJsonLines(join(dir, "viewers.jsonl"));
+  const out = [];
+  for (const entry of lines) {
+    if (!Array.isArray(entry) || entry.length < 2) continue;
+    const [hhmm, count] = entry;
+    if (typeof hhmm !== "string" || typeof count !== "number") continue;
+    out.push({
+      channel,
+      timestamp: `${dateStr}T${hhmm}:00.000Z`,
+      viewerCount: count,
+    });
+  }
+  return out;
+}
+
+/**
  * Bugünün ve dünün (UTC) log dosyalarından bellek içi `id -> kayıt` indeksini kurar.
  *
  * @param {string} [baseDir]

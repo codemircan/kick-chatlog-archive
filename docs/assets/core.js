@@ -1,7 +1,7 @@
 // Site için saf yardımcı fonksiyonlar (DOM/ ağ yok) — GitHub Pages arşiv arayüzü.
 
 const LOG_PATH_RE = /^chatlogs\/([^/]+)\/(\d{4})\/(\d{2})\/(\d{2})\/(messages\.json|(\d{2})\.jsonl)$/;
-const AUX_PATH_RE = /^chatlogs\/([^/]+)\/(\d{4})\/(\d{2})\/(\d{2})\/(deletions\.jsonl|moderation\.json)$/;
+const AUX_PATH_RE = /^chatlogs\/([^/]+)\/(\d{4})\/(\d{2})\/(\d{2})\/(deletions\.jsonl|moderation\.json|viewers\.jsonl)$/;
 const RAW_BASE = "https://raw.githubusercontent.com/codemircan/kick-chatlog-archive/master/";
 
 /**
@@ -57,6 +57,7 @@ export function extractAuxFiles(treeResponse) {
     const item = map.get(key);
     if (name === "deletions.jsonl") item.deletionsPath = entry.path;
     else if (name === "moderation.json") item.moderationPath = entry.path;
+    else if (name === "viewers.jsonl") item.viewersPath = entry.path;
   }
   return map;
 }
@@ -137,6 +138,279 @@ export function formatDuration(seconds) {
   return `${Math.round(s / 86400)}g`;
 }
 
+const EMOTE_RE = /\[emote:(\d+):([^\]]+)\]/g;
+
+/**
+ * viewers.jsonl satırlarını (["HH:MM", viewerCount]) ayrıştırır.
+ * @param {string} text
+ * @returns {Array<{time: string, viewerCount: number}>}
+ */
+export function parseViewerText(text) {
+  const out = [];
+  for (const line of String(text ?? "").split("\n")) {
+    const trimmed = line.trim();
+    if (!trimmed) continue;
+    try {
+      const entry = JSON.parse(trimmed);
+      if (Array.isArray(entry) && typeof entry[0] === "string" && typeof entry[1] === "number") {
+        out.push({ time: entry[0], viewerCount: entry[1] });
+      }
+    } catch {
+      // bozuk satırı atla
+    }
+  }
+  return out;
+}
+
+function median(nums) {
+  if (nums.length === 0) return 0;
+  const s = [...nums].sort((a, b) => a - b);
+  const mid = Math.floor(s.length / 2);
+  return s.length % 2 === 0 ? (s[mid - 1] + s[mid]) / 2 : s[mid];
+}
+
+function toBucketKey(hhmm, bucketMinutes) {
+  const m = /^(\d{2}):(\d{2})/.exec(String(hhmm ?? ""));
+  if (!m) return null;
+  const hh = m[1];
+  const mm = Math.floor(Number(m[2]) / bucketMinutes) * bucketMinutes;
+  return `${hh}:${String(mm).padStart(2, "0")}`;
+}
+
+/**
+ * Etkileşim anomalilerini (izleyici sıçraması + düşük aktif chatter oranı) tespit eder.
+ * Kesin "bot kanıtı" değil, istatistiksel uyarı üretir.
+ *
+ * @param {Array<{time: string, uniqueChatters: number, viewerCount: number|null, chatterRate: number|null}>} buckets
+ * @returns {Array<{startTime: string, endTime: string, peakViewers: number, minRate: number, baselineRate: number, reason: string}>}
+ */
+export function detectEngagementAnomalies(buckets, { markers = [] } = {}) {
+  const valid = buckets.filter((b) => typeof b.viewerCount === "number" && b.viewerCount >= 50);
+  if (valid.length < 3) return [];
+
+  const medViewers = median(valid.map((b) => b.viewerCount));
+  const medRate = median(valid.map((b) => b.chatterRate ?? 0));
+  const flagged = new Set();
+
+  for (let i = 0; i < buckets.length; i++) {
+    const b = buckets[i];
+    if (typeof b.viewerCount !== "number" || b.viewerCount < 50) continue;
+    const rate = b.chatterRate ?? 0;
+    const prev = i > 0 ? buckets[i - 1] : null;
+    const vsBaseline =
+      medViewers > 0 &&
+      medRate > 0 &&
+      b.viewerCount >= medViewers * 1.8 &&
+      rate <= medRate * 0.55;
+    const vsPrev =
+      prev &&
+      typeof prev.viewerCount === "number" &&
+      prev.viewerCount >= 50 &&
+      b.viewerCount >= prev.viewerCount * 1.6 &&
+      rate < 0.6 &&
+      rate <= (prev.chatterRate ?? 0) * 0.65;
+    if (vsBaseline || vsPrev) flagged.add(i);
+  }
+
+  const anomalies = [];
+  let cur = null;
+  for (let i = 0; i < buckets.length; i++) {
+    if (!flagged.has(i)) {
+      if (cur) {
+        anomalies.push(cur);
+        cur = null;
+      }
+      continue;
+    }
+    const b = buckets[i];
+    const rate = Number((b.chatterRate ?? 0).toFixed(2));
+    if (!cur) {
+      cur = {
+        startTime: b.time,
+        endTime: b.time,
+        peakViewers: b.viewerCount,
+        minRate: rate,
+        baselineRate: Number(medRate.toFixed(2)),
+      };
+    } else {
+      cur.endTime = b.time;
+      cur.peakViewers = Math.max(cur.peakViewers, b.viewerCount);
+      cur.minRate = Math.min(cur.minRate, rate);
+    }
+  }
+  if (cur) anomalies.push(cur);
+
+  return anomalies.map((a) => {
+    const overlapping = markers.filter((mk) => mk.bucketTime >= a.startTime && mk.bucketTime <= a.endTime);
+    const hasRaid = overlapping.some((mk) => mk.type === "raid");
+    const hasMode = overlapping.some((mk) => mk.type === "room_mode");
+    const explanation = hasRaid
+      ? "bu aralıkta raid kaydedildi (organik sıçrama olabilir)"
+      : hasMode
+        ? "bu aralıkta oda kısıtlaması (Sub/Emote/Slow) değişti"
+        : "olası yapay trafik, raid veya slow-mode";
+    return {
+      ...a,
+      explainedBy: hasRaid ? "raid" : hasMode ? "room_mode" : null,
+      reason: `${a.startTime}–${a.endTime} UTC: İzleyici ${a.peakViewers.toLocaleString("en-US")} seviyesine çıktı, aktif chatter oranı %${a.minRate}'e düştü (medyan %${a.baselineRate}) — ${explanation}`,
+    };
+  });
+}
+
+/**
+ * Günlük mesajlar ve izleyici örneklemleri üzerinden O(N) analiz özeti üretir.
+ *
+ * @param {Array<object>} messages
+ * @param {Array<{time: string, viewerCount: number}>} [viewerSamples]
+ * @param {{bucketMinutes?: number}} [options]
+ * @returns {{
+ *   totalMessages: number,
+ *   uniqueUsers: number,
+ *   totalModEvents: number,
+ *   peakViewers: number|null,
+ *   buckets: Array<{time: string, msgCount: number, uniqueChatters: number, modCount: number, viewerCount: number|null, chatterRate: number|null}>,
+ *   topChatters: Array<{user: string, count: number}>,
+ *   topEmotes: Array<{id: string, name: string, count: number}>,
+ *   anomalies: Array<object>
+ * }}
+ */
+export function computeDayAnalytics(messages, viewerSamples = [], { bucketMinutes = 5 } = {}) {
+  const bucketMap = new Map();
+  const userCounts = new Map();
+  const emoteCounts = new Map();
+  const markers = [];
+  let totalMessages = 0;
+  let totalModEvents = 0;
+
+  const ensureBucket = (key) => {
+    if (!bucketMap.has(key)) {
+      bucketMap.set(key, { time: key, msgCount: 0, users: new Set(), modCount: 0, viewers: [] });
+    }
+    return bucketMap.get(key);
+  };
+
+  for (const m of messages) {
+    const hhmm = formatTime(m.timestamp || m.moderation?.ts || "");
+    const key = toBucketKey(hhmm, bucketMinutes);
+    const b = key ? ensureBucket(key) : null;
+
+    if (m.kind === "event") {
+      const t = m.moderation?.type;
+      if (t === "raid") {
+        if (key) {
+          markers.push({
+            type: "raid",
+            bucketTime: key,
+            time: hhmm,
+            label: `RAID +${m.moderation.viewers ?? 0}`,
+            tooltip: `${m.user} tarafından raid (+${m.moderation.viewers ?? 0} izleyici)`,
+          });
+        }
+      } else if (t === "room_mode") {
+        if (key) {
+          const parts = [];
+          if (m.moderation.subMode !== null && m.moderation.subMode !== undefined) {
+            parts.push(`SUB ${m.moderation.subMode ? "AÇIK" : "KAPALI"}`);
+          }
+          if (m.moderation.emoteMode !== null && m.moderation.emoteMode !== undefined) {
+            parts.push(`EMOTE ${m.moderation.emoteMode ? "AÇIK" : "KAPALI"}`);
+          }
+          if (m.moderation.slowMode !== null && m.moderation.slowMode !== undefined) {
+            parts.push(`SLOW ${m.moderation.slowMode ? "AÇIK" : "KAPALI"}`);
+          }
+          if (parts.length > 0) {
+            markers.push({
+              type: "room_mode",
+              bucketTime: key,
+              time: hhmm,
+              label: parts[0],
+              tooltip: `${hhmm} UTC · ${parts.join(", ")}`,
+            });
+          }
+        }
+      } else {
+        totalModEvents++;
+        if (b) b.modCount++;
+      }
+      continue;
+    }
+
+    totalMessages++;
+    if (m.deleted || m.moderation) totalModEvents++;
+    const user = String(m.user ?? "unknown");
+    userCounts.set(user, (userCounts.get(user) ?? 0) + 1);
+    if (b) {
+      b.msgCount++;
+      b.users.add(user);
+      if (m.deleted || m.moderation) b.modCount++;
+    }
+
+    const text = String(m.message ?? "");
+    EMOTE_RE.lastIndex = 0;
+    let em;
+    while ((em = EMOTE_RE.exec(text)) !== null) {
+      const eKey = `${em[1]}:${em[2]}`;
+      const prev = emoteCounts.get(eKey);
+      if (prev) prev.count++;
+      else emoteCounts.set(eKey, { id: em[1], name: em[2], count: 1 });
+    }
+  }
+
+  let peakViewers = null;
+  for (const s of viewerSamples) {
+    const key = toBucketKey(s.time, bucketMinutes);
+    if (!key) continue;
+    const b = ensureBucket(key);
+    b.viewers.push(s.viewerCount);
+    if (peakViewers === null || s.viewerCount > peakViewers) {
+      peakViewers = s.viewerCount;
+    }
+  }
+
+  const buckets = [...bucketMap.values()]
+    .sort((a, b) => a.time.localeCompare(b.time))
+    .map((b) => {
+      const uniqueChatters = b.users.size;
+      const viewerCount =
+        b.viewers.length > 0
+          ? Math.round(b.viewers.reduce((acc, v) => acc + v, 0) / b.viewers.length)
+          : null;
+      const chatterRate =
+        viewerCount != null && viewerCount > 0 ? (uniqueChatters / viewerCount) * 100 : null;
+      return {
+        time: b.time,
+        msgCount: b.msgCount,
+        uniqueChatters,
+        modCount: b.modCount,
+        viewerCount,
+        chatterRate,
+      };
+    });
+
+  const topChatters = [...userCounts.entries()]
+    .sort((a, b) => b[1] - a[1])
+    .slice(0, 8)
+    .map(([user, count]) => ({ user, count }));
+
+  const topEmotes = [...emoteCounts.values()]
+    .sort((a, b) => b.count - a.count)
+    .slice(0, 8);
+
+  const anomalies = detectEngagementAnomalies(buckets, { markers });
+
+  return {
+    totalMessages,
+    uniqueUsers: userCounts.size,
+    totalModEvents,
+    peakViewers,
+    buckets,
+    markers,
+    topChatters,
+    topEmotes,
+    anomalies,
+  };
+}
+
 /**
  * Arşivdeki bir mesaj girdisini (kompakt tuple veya eski obje) standart
  * mesaj objesine çevirir.
@@ -177,13 +451,19 @@ export function normalizeStoredMessage(entry, { channel, date } = {}) {
     timestamp: entry.timestamp ?? entry.ts ?? "",
     reply: entry.reply ?? null,
   };
-  if (!out.moderation && entry.type && ["delete", "timeout", "ban", "unban"].includes(entry.type)) {
+  if (!out.moderation && entry.type && ["delete", "timeout", "ban", "unban", "raid", "room_mode"].includes(entry.type)) {
     out.kind = "event";
     out.moderation = {
       type: entry.type,
       mod: entry.mod ?? entry.moderator ?? null,
       duration: entry.duration ?? null,
       expiresAt: entry.expiresAt ?? null,
+      viewers: entry.viewers ?? null,
+      message: entry.message ?? null,
+      subMode: entry.subMode ?? null,
+      emoteMode: entry.emoteMode ?? null,
+      slowMode: entry.slowMode ?? null,
+      slowInterval: entry.slowInterval ?? null,
       ts: entry.ts ?? entry.timestamp ?? null,
     };
   }

@@ -10,12 +10,13 @@
 // Test edilebilirlik: tüm fabrikalar (listener/pusher/scheduler) ve
 // fonksiyonlar (writeMessages/pushLogs) bağımlılık olarak enjekte edilir.
 
-import { createListener } from "./kick/listener.js";
+import { createListener, createViewerSampler } from "./kick/listener.js";
 import { createPusher } from "./github/pusher.js";
 import { createScheduler, pushPendingLogs, intervalToCron } from "./scheduler/index.js";
 import {
   appendMessages,
   appendModerationEvents,
+  appendViewerSamples,
   buildMessageIndex,
   DEFAULT_BASE_DIR,
   isStarredOnly,
@@ -64,11 +65,13 @@ function assertConfig(config) {
 export function createApp({
   config,
   listenerFactory = createListener,
+  viewerSamplerFactory = createViewerSampler,
   pusherFactory = createPusher,
   schedulerFactory = createScheduler,
   writeMessages = appendMessages,
   markDeleted = markMessagesDeleted,
   writeModeration = appendModerationEvents,
+  writeViewers = appendViewerSamples,
   buildIndex = buildMessageIndex,
   pushLogs = pushPendingLogs,
   baseDir = DEFAULT_BASE_DIR,
@@ -101,9 +104,11 @@ export function createApp({
   let buffer = [];
   let pendingDeletions = [];
   let pendingModeration = [];
+  let pendingViewers = [];
   const messageIndex = new Map();
   let indexPromise = null;
   let listener = null;
+  let viewerSampler = null;
   let scheduler = null;
   let flushTimer = null;
   let lastPush = null;
@@ -155,7 +160,12 @@ export function createApp({
    * @returns {Promise<{total: number, files: Array}>}
    */
   async function doFlush() {
-    if (buffer.length === 0 && pendingDeletions.length === 0 && pendingModeration.length === 0) {
+    if (
+      buffer.length === 0 &&
+      pendingDeletions.length === 0 &&
+      pendingModeration.length === 0 &&
+      pendingViewers.length === 0
+    ) {
       return { total: 0, files: [] };
     }
 
@@ -222,6 +232,17 @@ export function createApp({
       } catch (err) {
         pendingModeration = modBatch.concat(pendingModeration);
         logger.error?.(`✖ Moderasyon logu yazım hatası: ${err.message}`);
+      }
+    }
+
+    if (pendingViewers.length > 0) {
+      const viewerBatch = pendingViewers;
+      pendingViewers = [];
+      try {
+        await writeViewers(viewerBatch, { baseDir });
+      } catch (err) {
+        pendingViewers = viewerBatch.concat(pendingViewers);
+        logger.error?.(`✖ İzleyici örneklemi yazım hatası: ${err.message}`);
       }
     }
 
@@ -313,7 +334,13 @@ export function createApp({
       });
       return;
     }
-    if (event.type === "ban" || event.type === "timeout" || event.type === "unban") {
+    if (
+      event.type === "ban" ||
+      event.type === "timeout" ||
+      event.type === "unban" ||
+      event.type === "raid" ||
+      event.type === "room_mode"
+    ) {
       pendingModeration.push(event);
     }
   }
@@ -334,6 +361,9 @@ export function createApp({
     listener = listenerFactory(config.streamers, handleMessage, {
       logger: true,
       onModeration: handleModeration,
+    });
+    viewerSampler = viewerSamplerFactory(config.streamers, (sample) => {
+      if (sample) pendingViewers.push(sample);
     });
 
     scheduler = schedulerFactory({
@@ -385,6 +415,8 @@ export function createApp({
       // doFlush logladı; veri buffer'da duruyor
     }
 
+    viewerSampler?.stop();
+    viewerSampler = null;
     listener?.disconnect();
     listener = null;
     started = false;

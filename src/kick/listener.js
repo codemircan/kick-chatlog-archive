@@ -17,6 +17,8 @@ const CHAT_MESSAGE_EVENT = "App\\Events\\ChatMessageEvent";
 const MESSAGE_DELETED_EVENT = "App\\Events\\MessageDeletedEvent";
 const USER_BANNED_EVENT = "App\\Events\\UserBannedEvent";
 const USER_UNBANNED_EVENT = "App\\Events\\UserUnbannedEvent";
+const STREAM_HOST_EVENT = "App\\Events\\StreamHostEvent";
+const CHATROOM_UPDATED_EVENT = "App\\Events\\ChatroomUpdatedEvent";
 
 /**
  * Kick moderasyon event'ini normalize eder (silme / ban / timeout / unban).
@@ -70,6 +72,36 @@ export function normalizeModerationEvent(channel, eventName, rawData) {
       duration: null,
       durationUnit: null,
       expiresAt: null,
+      timestamp: toIso8601(data?.created_at),
+    };
+  }
+  if (eventName === STREAM_HOST_EVENT) {
+    const hostUser = data?.host_username ?? data?.user?.username ?? "unknown";
+    const viewers = Number(data?.number_viewers ?? 0);
+    return {
+      type: "raid",
+      channel,
+      user: typeof hostUser === "string" && hostUser.length > 0 ? hostUser : "unknown",
+      viewers: Number.isFinite(viewers) ? viewers : 0,
+      message: typeof data?.optional_message === "string" && data.optional_message.length > 0 ? data.optional_message : null,
+      timestamp: toIso8601(data?.created_at),
+    };
+  }
+  if (eventName === CHATROOM_UPDATED_EVENT) {
+    const subMode = data?.subscribers_mode?.enabled;
+    const emoteMode = data?.emotes_mode?.enabled ?? data?.emote_mode?.enabled;
+    const slowMode = data?.slow_mode?.enabled;
+    const slowInterval = data?.slow_mode?.message_interval ?? null;
+    if (subMode === undefined && emoteMode === undefined && slowMode === undefined) {
+      return null;
+    }
+    return {
+      type: "room_mode",
+      channel,
+      subMode: subMode === undefined ? null : Boolean(subMode),
+      emoteMode: emoteMode === undefined ? null : Boolean(emoteMode),
+      slowMode: slowMode === undefined ? null : Boolean(slowMode),
+      slowInterval: typeof slowInterval === "number" ? slowInterval : null,
       timestamp: toIso8601(data?.created_at),
     };
   }
@@ -363,6 +395,51 @@ export function createListener(streamers, onMessage, options = {}) {
         }
       }
       handles.length = 0;
+    },
+  };
+}
+
+/**
+ * Periyodik olarak kanalların canlı izleyici sayısını (viewer_count) örnekler.
+ * Ücretsiz Kick kanal API'sini kullanır; yayın kapalıysa örnek üretmez.
+ *
+ * @param {string[]} streamers
+ * @param {(sample: {channel: string, viewerCount: number, timestamp: string}) => void} onSample
+ * @param {object} [options]
+ * @param {number} [options.intervalMs=180000] - örnekleme aralığı (varsayılan 3 dk)
+ * @param {Function} [options.fetchInfo=fetchChannelInfo]
+ * @returns {{ pollOnce: () => Promise<void>, stop: () => void }}
+ */
+export function createViewerSampler(streamers, onSample, options = {}) {
+  const intervalMs = options.intervalMs ?? 180_000;
+  const fetchInfo = options.fetchInfo ?? fetchChannelInfo;
+  let stopped = false;
+
+  async function pollOnce() {
+    if (stopped) return;
+    const ts = new Date().toISOString();
+    await Promise.allSettled(
+      streamers.map(async (username) => {
+        if (stopped) return;
+        const info = await fetchInfo(username);
+        const count = info?.livestream?.viewer_count;
+        if (info?.livestream && typeof count === "number" && Number.isFinite(count)) {
+          onSample({ channel: username, viewerCount: count, timestamp: ts });
+        }
+      })
+    );
+  }
+
+  const timer = setInterval(() => {
+    pollOnce().catch(() => {});
+  }, intervalMs);
+  timer.unref?.();
+
+  return {
+    pollOnce,
+    stop() {
+      stopped = true;
+      clearInterval(timer);
     },
   };
 }

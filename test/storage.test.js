@@ -431,4 +431,22 @@ describe("moderasyon, id tekilleştirme, yıldız koruması ve indeks", () => {
     assert.equal(idx.has("t-1"), true);
     assert.equal(idx.has("old-1"), false, "2 günden eski dosya taranmaz");
   });
+
+  test("appendViewerSamples ve readViewerSamples viewers.jsonl yazar ve okur", async () => {
+    const { appendViewerSamples, readViewerSamples } = await import("../src/storage/writer.js");
+    const base = await makeTempBase();
+
+    await appendViewerSamples(
+      [
+        { channel: "eray", viewerCount: 1500, timestamp: "2026-12-06T16:10:00.000Z" },
+        { channel: "eray", viewerCount: 4200, timestamp: "2026-12-06T16:15:00.000Z" },
+      ],
+      { baseDir: base }
+    );
+
+    const read = await readViewerSamples("eray", "2026-12-06T00:00:00Z", { baseDir: base });
+    assert.equal(read.length, 2);
+    assert.equal(read[0].viewerCount, 1500);
+    assert.equal(read[1].viewerCount, 4200);
+  });
 });

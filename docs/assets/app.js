@@ -1,6 +1,7 @@
 // Site kabuğu: hash router + ağaç yükleme + görüntüleme görünümleri (DOM glue).
 // Saf mantık docs/assets/core.js içindedir; buradaki her şey tarayıcıda doğrulanır.
 import {
+  computeDayAnalytics,
   extractAuxFiles,
   extractLogFiles,
   buildRawUrl,
@@ -12,6 +13,7 @@ import {
   normalizeStoredMessage,
   parseLogText,
   parseSearchQuery,
+  parseViewerText,
   searchAll,
   createByteCache,
 } from "./core.js";
@@ -193,17 +195,36 @@ function buildModChip(badge) {
   return chip;
 }
 
-/** Ban/timeout/unban eventini sohbet akışına karışan ayrı satır olarak çizer. */
+/** Ban/timeout/unban/raid/oda modu eventini sohbet akışına karışan ayrı satır olarak çizer. */
 function buildModEventLine(ev, onUserClick) {
   const modObj = ev.moderation ?? {};
   const t = modObj.type;
+  const line = el("div", `mod-event mod-event--${t}`);
+  line.append(el("span", "msg-time", formatTime(ev.timestamp || modObj.ts || "")));
+
+  if (t === "raid") {
+    const vStr = typeof modObj.viewers === "number" ? ` (+${modObj.viewers.toLocaleString("tr-TR")} izleyici)` : "";
+    const msgStr = modObj.message ? ` "${modObj.message}"` : "";
+    line.append(document.createTextNode(`— ${ev.user ?? "unknown"} raid attı${vStr}${msgStr} —`));
+    return line;
+  }
+  if (t === "room_mode") {
+    const parts = [];
+    if (modObj.subMode != null) parts.push(`Sub-Only: ${modObj.subMode ? "AÇIK" : "KAPALI"}`);
+    if (modObj.emoteMode != null) parts.push(`Emote-Only: ${modObj.emoteMode ? "AÇIK" : "KAPALI"}`);
+    if (modObj.slowMode != null) {
+      const iv = modObj.slowInterval ? ` (${modObj.slowInterval}sn)` : "";
+      parts.push(`Slow Mode: ${modObj.slowMode ? `AÇIK${iv}` : "KAPALI"}`);
+    }
+    line.append(document.createTextNode(`— Oda modu: ${parts.join(" · ") || "güncellendi"} —`));
+    return line;
+  }
+
   const action =
     t === "ban" ? "banlandı" : t === "timeout" ? "susturuldu" : t === "unban" ? "banı kaldırıldı" : "işlem gördü";
   const dur = t === "timeout" ? formatDuration(modObj.duration) : "";
   const details = [modObj.mod ? `mod: ${modObj.mod}` : null, dur || null].filter(Boolean).join(", ");
 
-  const line = el("div", `mod-event mod-event--${t}`);
-  line.append(el("span", "msg-time", formatTime(ev.timestamp || modObj.ts || "")));
   line.append(document.createTextNode("— "));
   if (onUserClick && ev.user) {
     const btn = el("button", "msg-user-btn", ev.user);
@@ -302,8 +323,244 @@ function buildMsgLine(msg, { query = "", onUserClick } = {}) {
   return line;
 }
 
-/** Gün dosyasını (saatlik dosyalar + deletions.jsonl + moderation.json) raw'dan çeker ve ekler. */
-async function renderDayMessages(fileOrFiles, container, seq, { historyBox } = {}) {
+const SVG_NS = "http://www.w3.org/2000/svg";
+
+function svgEl(tag, attrs = {}, text = null) {
+  const node = document.createElementNS(SVG_NS, tag);
+  for (const [k, v] of Object.entries(attrs)) {
+    if (v != null) node.setAttribute(k, String(v));
+  }
+  if (text != null) node.textContent = text;
+  return node;
+}
+
+/** Günlük özet, izleyici vs. chatter SVG grafiği ve anomali uyarı notlarını çizer. */
+function renderAnalyticsPanel(container, analytics, { onUserClick } = {}) {
+  const details = document.createElement("details");
+  details.className = "analytics-panel";
+  details.open = true;
+
+  const summary = document.createElement("summary");
+  summary.textContent = "Özet & Analiz";
+  details.append(summary);
+
+  // Özet kartları
+  const cards = el("div", "analytics-cards");
+  const cardItems = [
+    ["Toplam Mesaj", analytics.totalMessages.toLocaleString("tr-TR")],
+    ["Benzersiz Katılımcı", analytics.uniqueUsers.toLocaleString("tr-TR")],
+    ["Moderasyon İşlemi", analytics.totalModEvents.toLocaleString("tr-TR")],
+    ["Tepe İzleyici", analytics.peakViewers != null ? analytics.peakViewers.toLocaleString("tr-TR") : "Veri yok"],
+  ];
+  for (const [label, val] of cardItems) {
+    const card = el("div", "analytics-card");
+    card.append(el("span", "analytics-card-label", label), el("span", "analytics-card-val", val));
+    cards.append(card);
+  }
+  details.append(cards);
+
+  // Çift eksenli SVG grafik (5 dk pencereler)
+  const buckets = analytics.buckets;
+  if (buckets.length > 0) {
+    const W = 760;
+    const H = 200;
+    const padL = 42;
+    const padR = 48;
+    const padT = 14;
+    const padB = 26;
+    const plotW = W - padL - padR;
+    const plotH = H - padT - padB;
+
+    const maxChat = Math.max(1, ...buckets.map((b) => b.uniqueChatters));
+    const hasViewers = buckets.some((b) => b.viewerCount != null);
+    const maxViewers = hasViewers
+      ? Math.max(1, ...buckets.map((b) => b.viewerCount ?? 0))
+      : 1;
+
+    const svg = svgEl("svg", {
+      viewBox: `0 0 ${W} ${H}`,
+      class: "analytics-chart",
+      role: "img",
+      "aria-label": "Zaman bazlı aktif chatter ve izleyici grafiği",
+    });
+
+    const stepX = plotW / buckets.length;
+    const barW = Math.max(2, Math.min(18, stepX * 0.72));
+
+    // Anomali bölgelerini arkaya çiz
+    const anomalyTimes = new Set();
+    for (const a of analytics.anomalies) {
+      for (let i = 0; i < buckets.length; i++) {
+        if (buckets[i].time >= a.startTime && buckets[i].time <= a.endTime) {
+          anomalyTimes.add(i);
+        }
+      }
+    }
+    for (const idx of anomalyTimes) {
+      svg.append(
+        svgEl("rect", {
+          x: (padL + idx * stepX).toFixed(1),
+          y: padT,
+          width: Math.max(4, stepX).toFixed(1),
+          height: plotH,
+          fill: "rgba(255, 123, 114, 0.18)",
+        })
+      );
+    }
+
+    // Aktif chatter çubukları
+    for (let i = 0; i < buckets.length; i++) {
+      const b = buckets[i];
+      const bh = (b.uniqueChatters / maxChat) * plotH;
+      const x = padL + i * stepX + (stepX - barW) / 2;
+      const y = padT + plotH - bh;
+      const rect = svgEl("rect", {
+        x: x.toFixed(1),
+        y: y.toFixed(1),
+        width: barW.toFixed(1),
+        height: Math.max(1, bh).toFixed(1),
+        fill: "#2563eb",
+        opacity: "0.8",
+      });
+      const tip = `${b.time} UTC · ${b.uniqueChatters} aktif chatter (${b.msgCount} mesaj)` +
+        (b.viewerCount != null ? ` · ${b.viewerCount.toLocaleString("tr-TR")} izleyici (%${b.chatterRate.toFixed(2)})` : "");
+      rect.append(svgEl("title", {}, tip));
+      svg.append(rect);
+    }
+
+    // İzleyici çizgisi (varsa)
+    if (hasViewers) {
+      const pts = [];
+      for (let i = 0; i < buckets.length; i++) {
+        const v = buckets[i].viewerCount;
+        if (v == null) continue;
+        const cx = padL + i * stepX + stepX / 2;
+        const cy = padT + plotH - (v / maxViewers) * plotH;
+        pts.push(`${cx.toFixed(1)},${cy.toFixed(1)}`);
+      }
+      if (pts.length > 1) {
+        svg.append(
+          svgEl("polyline", {
+            points: pts.join(" "),
+            fill: "none",
+            stroke: "#ffb35c",
+            "stroke-width": "2.2",
+          })
+        );
+      }
+    }
+
+    // Raid / Oda modu dikey işaretçileri
+    const bucketIdxByTime = new Map(buckets.map((b, i) => [b.time, i]));
+    for (const mk of analytics.markers ?? []) {
+      const idx = bucketIdxByTime.get(mk.bucketTime);
+      if (idx == null) continue;
+      const mx = padL + idx * stepX + stepX / 2;
+      const color = mk.type === "raid" ? "#6cb6ff" : "#c9a8ff";
+      const line = svgEl("line", {
+        x1: mx.toFixed(1),
+        y1: padT,
+        x2: mx.toFixed(1),
+        y2: padT + plotH,
+        stroke: color,
+        "stroke-width": "1.5",
+        "stroke-dasharray": "3 3",
+      });
+      line.append(svgEl("title", {}, mk.tooltip));
+      const label = svgEl(
+        "text",
+        { x: (mx + 2).toFixed(1), y: padT + 10, fill: color, "font-size": "9", "font-weight": "700" },
+        mk.label
+      );
+      label.append(svgEl("title", {}, mk.tooltip));
+      svg.append(line, label);
+    }
+
+    // Eksen etiketleri (min/max ve ilk/orta/son saat)
+    svg.append(svgEl("text", { x: 4, y: padT + 10, fill: "#9aa4b2", "font-size": "10" }, String(maxChat)));
+    svg.append(svgEl("text", { x: 4, y: padT + plotH, fill: "#9aa4b2", "font-size": "10" }, "0"));
+    if (hasViewers) {
+      svg.append(svgEl("text", { x: W - padR + 4, y: padT + 10, fill: "#ffb35c", "font-size": "10" }, String(maxViewers)));
+    }
+    const labelIdx = [...new Set([0, Math.floor(buckets.length / 2), buckets.length - 1])];
+    for (const i of labelIdx) {
+      const lx = padL + i * stepX + stepX / 2;
+      svg.append(
+        svgEl("text", { x: lx.toFixed(1), y: H - 6, fill: "#9aa4b2", "font-size": "10", "text-anchor": "middle" }, buckets[i].time)
+      );
+    }
+
+    const wrap = el("div", "analytics-chart-wrap");
+    wrap.append(svg);
+    const legend = el("div", "analytics-legend");
+    const l1 = el("span");
+    const d1 = el("span", "legend-dot");
+    d1.style.background = "#2563eb";
+    l1.append(d1, document.createTextNode("Aktif chatter (5 dk)"));
+    legend.append(l1);
+    if (hasViewers) {
+      const l2 = el("span");
+      const d2 = el("span", "legend-dot");
+      d2.style.background = "#ffb35c";
+      l2.append(d2, document.createTextNode("Canlı izleyici"));
+      legend.append(l2);
+    } else {
+      legend.append(el("span", null, "Canlı izleyici verisi (viewers.jsonl) bu gün için yok"));
+    }
+    wrap.append(legend);
+    details.append(wrap);
+  }
+
+  // Anomali uyarı notları
+  if (analytics.anomalies.length > 0) {
+    const warn = el("div", "anomaly-notes");
+    warn.append(el("strong", null, "Etkileşim Anomalisi Uyarıları:"));
+    const ul = document.createElement("ul");
+    for (const a of analytics.anomalies) {
+      ul.append(el("li", null, a.reason));
+    }
+    warn.append(ul);
+    details.append(warn);
+  }
+
+  // En aktif kullanıcılar + en çok kullanılan emote'lar
+  const lists = el("div", "analytics-lists");
+  if (analytics.topChatters.length > 0) {
+    const col = el("div");
+    col.append(el("h4", null, "En Aktif Kullanıcılar"));
+    const ol = document.createElement("ol");
+    for (const item of analytics.topChatters) {
+      const li = document.createElement("li");
+      if (onUserClick) {
+        const btn = el("button", "msg-user-btn", item.user);
+        btn.type = "button";
+        btn.addEventListener("click", () => onUserClick(item.user));
+        li.append(btn, document.createTextNode(` (${item.count})`));
+      } else {
+        li.textContent = `${item.user} (${item.count})`;
+      }
+      ol.append(li);
+    }
+    col.append(ol);
+    lists.append(col);
+  }
+  if (analytics.topEmotes.length > 0) {
+    const col = el("div");
+    col.append(el("h4", null, "En Çok Kullanılan Emote'lar"));
+    const ol = document.createElement("ol");
+    for (const em of analytics.topEmotes) {
+      ol.append(el("li", null, `${em.name} (${em.count})`));
+    }
+    col.append(ol);
+    lists.append(col);
+  }
+  if (lists.childElementCount > 0) details.append(lists);
+
+  container.replaceChildren(details);
+}
+
+/** Gün dosyasını (saatlik dosyalar + deletions.jsonl + moderation.json + viewers.jsonl) raw'dan çeker ve ekler. */
+async function renderDayMessages(fileOrFiles, container, seq, { historyBox, analyticsBox } = {}) {
   const list = Array.isArray(fileOrFiles) ? fileOrFiles : [fileOrFiles];
   const sorted = [...list].sort((a, b) => (a.hour ?? "").localeCompare(b.hour ?? ""));
   const first = sorted[0];
@@ -351,24 +608,36 @@ async function renderDayMessages(fileOrFiles, container, seq, { historyBox } = {
         messages.sort((a, b) => String(a.timestamp ?? "").localeCompare(String(b.timestamp ?? "")));
       }
     }
+    let viewerSamples = [];
+    if (aux?.viewersPath) {
+      const vRes = await fetch(buildRawUrl(aux.viewersPath)).catch(() => null);
+      if (vRes?.ok) {
+        viewerSamples = parseViewerText(await vRes.text());
+      }
+    }
+
+    if (seq !== renderSeq) return;
+    if (messages.length === 0) {
+      container.append(el("p", "empty", "Bu gün için mesaj yok"));
+      return;
+    }
+    const onUserClick = historyBox
+      ? (username) => renderUserHistoryPanel(historyBox, username, messages)
+      : null;
+    if (analyticsBox) {
+      const analytics = computeDayAnalytics(messages, viewerSamples);
+      renderAnalyticsPanel(analyticsBox, analytics, { onUserClick });
+    }
+    const frag = document.createDocumentFragment();
+    for (const msg of messages) {
+      frag.append(buildMsgLine(msg, { onUserClick }));
+    }
+    container.append(frag); // tek seferde DOM'a eklenir
   } catch (err) {
     if (seq !== renderSeq) return; // rota değişti
     renderErrorScreen(container, err, () => render());
     return;
   }
-  if (seq !== renderSeq) return;
-  if (messages.length === 0) {
-    container.append(el("p", "empty", "Bu gün için mesaj yok"));
-    return;
-  }
-  const onUserClick = historyBox
-    ? (username) => renderUserHistoryPanel(historyBox, username, messages)
-    : null;
-  const frag = document.createDocumentFragment();
-  for (const msg of messages) {
-    frag.append(buildMsgLine(msg, { onUserClick }));
-  }
-  container.append(frag); // tek seferde DOM'a eklenir
 }
 
 // --- Görünümler ---
@@ -442,10 +711,11 @@ async function renderChannel(route, seq) {
   const newestDate = dates[0];
   const newestFiles = files.filter((f) => f.date === newestDate);
   viewEl.append(el("h3", null, `${newestDate} (UTC)`));
+  const analyticsBox = el("div", "analytics-slot");
   const historyBox = el("div", "user-history-slot");
   const flow = el("div", "chat");
-  viewEl.append(historyBox, flow);
-  await renderDayMessages(newestFiles, flow, seq, { historyBox });
+  viewEl.append(analyticsBox, historyBox, flow);
+  await renderDayMessages(newestFiles, flow, seq, { historyBox, analyticsBox });
 }
 
 async function renderDay(route, seq) {
@@ -458,10 +728,11 @@ async function renderDay(route, seq) {
     return;
   }
   viewEl.append(el("h2", null, `${route.channel} — ${route.date} (UTC)`));
+  const analyticsBox = el("div", "analytics-slot");
   const historyBox = el("div", "user-history-slot");
   const flow = el("div", "chat");
-  viewEl.append(historyBox, flow);
-  await renderDayMessages(dayFiles, flow, seq, { historyBox });
+  viewEl.append(analyticsBox, historyBox, flow);
+  await renderDayMessages(dayFiles, flow, seq, { historyBox, analyticsBox });
 }
 
 // --- Arama görünümü (tüm geçmiş) ---
